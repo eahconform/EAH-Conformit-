@@ -7,12 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#243D30">
 
-<title>EAH Conformité — Votre identité digitale</title>
+<title>EAH Conformité — Le digital. Plus simple. Plus efficace.</title>
 
 <meta name="description" content="EAH Conformité : cartes NFC personnalisées, création de sites internet et plateformes digitales professionnelles.">
 
 <meta property="og:title" content="EAH Conformité">
-<meta property="og:description" content="Cartes NFC, sites internet et solutions digitales personnalisées.">
+<meta property="og:description" content="Le digital. Plus simple. Plus efficace. Cartes NFC, sites internet et solutions digitales personnalisées.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eah-conformit.pages.dev/">
 <meta property="og:image" content="https://eah-conformit.pages.dev/logo-EAH.jpg">
@@ -27,34 +27,25 @@
 ========================================= */
 
 :root{
-
     --green:#243d30;
     --green-dark:#142a21;
     --green-light:#43604a;
     --olive:#78836a;
-
     --beige:#dcd0bb;
     --beige-light:#e4dac8;
     --beige-dark:#cdbfa5;
-
     --pearl:#eae6dc;
     --pearl-light:#f0ede5;
-
     --gold:#b99a60;
     --gold-light:#e1c99b;
-
     --ink:#203126;
     --muted:#586457;
     --line:#c9c4b5;
-
     --radius:22px;
     --shadow:0 12px 35px rgba(20,42,33,.08);
-
 }
 
-*{
-    box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
 html{
     scroll-behavior:smooth;
@@ -68,32 +59,12 @@ body{
     font:16px/1.65 Arial,Helvetica,sans-serif;
 }
 
-a{
-    color:inherit;
-    text-decoration:none;
-}
-
-button,input,textarea,select{
-    font:inherit;
-}
-
-button{
-    cursor:pointer;
-}
-
-button:disabled{
-    cursor:not-allowed;
-    opacity:.6;
-}
-
-img,video{
-    display:block;
-    max-width:100%;
-}
-
-img[hidden]{
-    display:none;
-}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.6}
+img,video{display:block;max-width:100%}
+img[hidden]{display:none}
 
 button,a,input,select,textarea{
     touch-action:manipulation;
@@ -102,15 +73,13 @@ button,a,input,select,textarea{
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
-textarea:focus-visible,
-select:focus-visible{
+select:focus-visible,
+textarea:focus-visible{
     outline:3px solid var(--gold);
     outline-offset:3px;
 }
 
-h1,h2,h3,p{
-    margin:0 0 16px;
-}
+h1,h2,h3,p{margin:0 0 16px}
 
 h1,h2{
     font-family:Georgia,"Times New Roman",serif;
@@ -119,35 +88,18 @@ h1,h2{
     letter-spacing:-.04em;
 }
 
-h1{
-    font-size:clamp(44px,6.8vw,88px);
-}
-
-h2{
-    font-size:clamp(34px,4.7vw,58px);
-}
-
-h3{
-    font-size:22px;
-    line-height:1.25;
-}
-
-p{
-    color:var(--muted);
-}
-
-small{
-    font-size:12px;
-}
+h1{font-size:clamp(44px,6.8vw,88px)}
+h2{font-size:clamp(34px,4.7vw,58px)}
+h3{font-size:22px;line-height:1.25}
+p{color:var(--muted)}
+small{font-size:12px}
 
 .wrap{
     width:min(1220px,91%);
     margin:auto;
 }
 
-.section{
-    padding:80px 0;
-}
+.section{padding:80px 0}
 
 .beige{
     background:linear-gradient(135deg,#dcd0bb,#e8decb);
@@ -162,9 +114,7 @@ small{
     color:var(--pearl-light);
 }
 
-.green p{
-    color:#d5dfd1;
-}
+.green p{color:#d5dfd1}
 
 .intro{
     max-width:760px;
@@ -181,8 +131,7 @@ small{
     margin-bottom:18px;
 }
 
-.light,
-.green .eyebrow{
+.light,.green .eyebrow{
     color:var(--gold-light);
 }
 
@@ -212,13 +161,9 @@ small{
     box-shadow:var(--shadow);
 }
 
-.green .panel{
-    color:var(--ink);
-}
-
-.green .panel p{
-    color:var(--muted);
-}
+.green .panel{color:var(--ink)}
+.green .panel p{color:var(--muted)}
+.green .panel .eyebrow{color:#785d32}
 
 .btn{
     display:inline-flex;
@@ -257,9 +202,7 @@ small{
     color:var(--green-dark);
 }
 
-.btn.gold:hover{
-    background:var(--gold);
-}
+.btn.gold:hover{background:var(--gold)}
 
 .actions{
     display:flex;
@@ -400,8 +343,7 @@ header{
     box-shadow:0 20px 45px #142a2130;
 }
 
-.stage:before,
-.stage:after{
+.stage:before,.stage:after{
     content:"";
     position:absolute;
     width:450px;
@@ -488,14 +430,8 @@ header{
     font:22px Georgia,serif;
 }
 
-.phone strong{
-    font-size:13px;
-}
-
-.phone p{
-    font-size:10px;
-    margin:5px 0 12px;
-}
+.phone strong{font-size:13px}
+.phone p{font-size:10px;margin:5px 0 12px}
 
 .phone-line{
     display:block;
@@ -524,7 +460,9 @@ header{
     padding:20px;
     border-radius:13px;
     transform:rotate(-12deg);
-    background:linear-gradient(145deg,#53664b,#243d30 78%);
+    background:linear-gradient(
+        145deg,#53664b,#243d30 78%
+    );
     color:var(--gold-light);
     box-shadow:0 25px 45px #0006;
     display:flex;
@@ -548,10 +486,7 @@ header{
     justify-content:space-between;
 }
 
-.nfc-icon{
-    width:26px;
-    height:26px;
-}
+.nfc-icon{width:26px;height:26px}
 
 .demo-btn{
     background:transparent;
@@ -575,9 +510,7 @@ header{
     font-size:13px;
 }
 
-.strip b{
-    color:var(--gold-light);
-}
+.strip b{color:var(--gold-light)}
 
 /* =========================================
    OFFRES ET SERVICES
@@ -597,9 +530,7 @@ header{
     align-items:flex-start;
 }
 
-.offers .panel .actions{
-    margin-top:auto;
-}
+.offers .panel .actions{margin-top:auto}
 
 .offer-gold{
     color:var(--pearl);
@@ -607,13 +538,8 @@ header{
     background:linear-gradient(145deg,#344d38,#1d3428);
 }
 
-.offer-gold .eyebrow{
-    color:var(--gold-light);
-}
-
-.offer-gold p{
-    color:#d7e1d3;
-}
+.offer-gold .eyebrow{color:var(--gold-light)}
+.offer-gold p{color:#d7e1d3}
 
 .price{
     font:42px Georgia,serif;
@@ -645,21 +571,14 @@ header{
 }
 
 /* =========================================
-   CONFIGURATEUR
+   CONFIGURATEUR STARTER
 ========================================= */
 
 .config{
-    background:
-        linear-gradient(
-            135deg,
-            #cfc5ae,
-            #e1d8c6
-        );
+    background:linear-gradient(135deg,#cfc5ae,#e1d8c6);
 }
 
-.config .grid2{
-    align-items:start;
-}
+.config .grid2{align-items:start}
 
 .packs{
     display:grid;
@@ -690,14 +609,8 @@ header{
     accent-color:var(--green);
 }
 
-.pack b{
-    display:block;
-    font-size:25px;
-}
-
-.pack small{
-    color:var(--muted);
-}
+.pack b{display:block;font-size:25px}
+.pack small{color:var(--muted)}
 
 .option{
     display:flex;
@@ -709,8 +622,7 @@ header{
     cursor:pointer;
 }
 
-.option input,
-.consent input{
+.option input,.consent input{
     width:18px;
     height:18px;
     accent-color:var(--green);
@@ -729,9 +641,7 @@ header{
     color:var(--pearl);
 }
 
-.total small{
-    color:#d0ddcd;
-}
+.total small{color:#d0ddcd}
 
 .total strong{
     font:38px Georgia,serif;
@@ -739,7 +649,7 @@ header{
 }
 
 /* =========================================
-   FORMULAIRES
+   NOUVEAUX FORMULAIRES EAH
 ========================================= */
 
 .form-grid{
@@ -818,9 +728,7 @@ header{
     margin:15px 0 20px;
 }
 
-.consent a{
-    text-decoration:underline;
-}
+.consent a{text-decoration:underline}
 
 .submit-btn{
     width:100%;
@@ -842,20 +750,12 @@ header{
     overflow-wrap:anywhere;
 }
 
-.form-status:not(:empty){
-    display:block;
-}
+.form-status:not(:empty){display:block}
 
 .form-status.loading{
     background:#d8dac9;
     color:#344932;
     border:1px solid #aeb8a0;
-}
-
-.form-status.success{
-    background:#d0dfcb;
-    color:#24442b;
-    border:1px solid #98af91;
 }
 
 .form-status.error{
@@ -864,13 +764,54 @@ header{
     border:1px solid #c79d85;
 }
 
+.form-alternative{
+    text-align:center;
+    padding-top:15px;
+    font-size:12px;
+    color:var(--muted);
+}
+
+.form-alternative a,
+.form-alternative button{
+    color:var(--green);
+    text-decoration:underline;
+    font-weight:700;
+}
+
+.mail-button{
+    border:0;
+    background:transparent;
+    padding:5px;
+    font-size:12px;
+}
+
+.security-note{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    font-size:11px;
+    color:var(--muted);
+    margin-top:14px;
+}
+
+.security-note svg{
+    width:15px;
+    height:15px;
+    flex-shrink:0;
+}
+
+.form-divider{
+    height:1px;
+    background:var(--line);
+    margin:20px 0 5px;
+}
+
 /* =========================================
    GOLD
 ========================================= */
 
-.gold-grid{
-    align-items:center;
-}
+.gold-grid{align-items:center}
 
 .gold-visual{
     padding:32px;
@@ -880,9 +821,7 @@ header{
     box-shadow:var(--shadow);
 }
 
-.gold-visual>p{
-    color:#d7e1d3;
-}
+.gold-visual>p{color:#d7e1d3}
 
 .gold-visual .panel{
     color:var(--ink);
@@ -899,9 +838,7 @@ header{
     margin-bottom:14px;
 }
 
-.profile-head .eyebrow{
-    margin-bottom:9px;
-}
+.profile-head .eyebrow{margin-bottom:9px}
 
 .profile-photo{
     width:84px;
@@ -927,9 +864,7 @@ header{
     gap:12px;
 }
 
-.profile-packs .btn{
-    flex:1;
-}
+.profile-packs .btn{flex:1}
 
 /* =========================================
    RÉALISATIONS
@@ -966,9 +901,7 @@ header{
     margin-bottom:10px;
 }
 
-.project-body p{
-    font-size:14px;
-}
+.project-body p{font-size:14px}
 
 .project-body a{
     margin-top:auto;
@@ -977,9 +910,7 @@ header{
     font-weight:700;
 }
 
-.project-body a:hover{
-    text-decoration:underline;
-}
+.project-body a:hover{text-decoration:underline}
 
 /* =========================================
    VIDÉO
@@ -1019,7 +950,7 @@ header{
 }
 
 /* =========================================
-   CONTACT ET QUESTIONS FRÉQUENTES
+   CONTACT ET FAQ
 ========================================= */
 
 .contact-grid{
@@ -1034,9 +965,7 @@ header{
     overflow-wrap:anywhere;
 }
 
-.contact-details a{
-    color:var(--gold-light);
-}
+.contact-details a{color:var(--gold-light)}
 
 .contact-card{
     margin-top:25px;
@@ -1061,13 +990,8 @@ header{
     cursor:pointer;
 }
 
-.faq details p{
-    margin:15px 0 0;
-}
-
-.faq details a{
-    text-decoration:underline;
-}
+.faq details p{margin:15px 0 0}
+.faq details a{text-decoration:underline}
 
 footer{
     padding:35px 0;
@@ -1090,9 +1014,7 @@ footer{
     gap:16px;
 }
 
-.footer-links a{
-    text-decoration:underline;
-}
+.footer-links a{text-decoration:underline}
 
 dialog{
     width:min(580px,92%);
@@ -1105,9 +1027,7 @@ dialog{
     color:var(--ink);
 }
 
-dialog::backdrop{
-    background:#142a21bd;
-}
+dialog::backdrop{background:#142a21bd}
 
 .close{
     float:right;
@@ -1118,42 +1038,25 @@ dialog::backdrop{
 }
 
 /* =========================================
-   ADAPTATION TABLETTE ET TÉLÉPHONE
+   ADAPTATION MOBILE ET TABLETTE
 ========================================= */
 
 @media(max-width:1100px){
-
     .grid5{
         grid-template-columns:repeat(3,minmax(0,1fr));
     }
-
 }
 
 @media(max-width:900px){
-
-    .hero-grid{
-        gap:25px;
-    }
-
-    .navlinks{
-        gap:15px;
-    }
-
-    .section{
-        padding:60px 0;
-    }
-
-    .stage{
-        min-height:415px;
-    }
-
+    .hero-grid{gap:25px}
+    .navlinks{gap:15px}
+    .section{padding:60px 0}
+    .stage{min-height:415px}
 }
 
 @media(max-width:750px){
 
-    .menu{
-        display:block;
-    }
+    .menu{display:block}
 
     .nav{
         min-height:70px;
@@ -1168,132 +1071,60 @@ dialog::backdrop{
         padding:10px 0 20px;
     }
 
-    .navlinks.open{
-        display:flex;
-    }
+    .navlinks.open{display:flex}
+    .navlinks a{padding:10px}
 
-    .navlinks a{
-        padding:10px;
-    }
-
-    .hero-grid,
-    .grid2,
-    .grid3,
-    .contact-grid{
+    .hero-grid,.grid2,.grid3,.contact-grid{
         grid-template-columns:1fr;
     }
 
-    .hero{
-        padding:40px 0;
-    }
-
-    .hero-copy>p{
-        font-size:17px;
-    }
-
-    .section{
-        padding:48px 0;
-    }
-
-    .panel{
-        padding:22px;
-    }
-
-    .project{
-        padding:0;
-    }
+    .hero{padding:40px 0}
+    .hero-copy>p{font-size:17px}
+    .section{padding:48px 0}
+    .panel{padding:22px}
+    .project{padding:0}
 
     .grid5{
         grid-template-columns:repeat(2,minmax(0,1fr));
         gap:12px;
     }
 
-    .project-body{
-        padding:15px;
-    }
+    .project-body{padding:15px}
 
     .form-grid{
         grid-template-columns:1fr;
         gap:0;
     }
 
-    .offers .panel{
-        min-height:0;
-    }
-
-    .gold-visual{
-        padding:22px;
-    }
+    .offers .panel{min-height:0}
+    .gold-visual{padding:22px}
 
     .strip .wrap{
         display:grid;
         grid-template-columns:1fr 1fr;
     }
-
 }
 
 @media(max-width:390px){
-
-    .grid5{
-        grid-template-columns:1fr;
-    }
-
-    .stage{
-        min-height:375px;
-    }
-
-    .devices{
-        height:310px;
-    }
-
-    .phone{
-        height:295px;
-    }
-
-    .nfc-card{
-        padding:13px;
-    }
-
-    .pack b{
-        font-size:20px;
-    }
-
-    .panel{
-        padding:17px;
-    }
-
-    .project{
-        padding:0;
-    }
-
-    .total{
-        padding:15px;
-    }
-
-    .total strong{
-        font-size:29px;
-    }
-
-    .btn{
-        width:100%;
-    }
-
+    .grid5{grid-template-columns:1fr}
+    .stage{min-height:375px}
+    .devices{height:310px}
+    .phone{height:295px}
+    .nfc-card{padding:13px}
+    .pack b{font-size:20px}
+    .panel{padding:17px}
+    .project{padding:0}
+    .total{padding:15px}
+    .total strong{font-size:29px}
+    .btn{width:100%}
 }
 
 @media(prefers-reduced-motion:reduce){
-
-    html{
-        scroll-behavior:auto;
-    }
-
-    *{
-        transition:none!important;
-    }
-
+    html{scroll-behavior:auto}
+    *{transition:none!important}
 }
 
 </style>
-
 </head>
 
 <body>
@@ -1327,9 +1158,7 @@ dialog::backdrop{
                 type="button"
                 aria-controls="navlinks"
                 aria-expanded="false">
-
             Menu ☰
-
         </button>
 
         <nav class="navlinks"
@@ -1337,9 +1166,7 @@ dialog::backdrop{
              aria-label="Navigation principale">
 
             <a href="#offres">Nos solutions</a>
-
             <a href="#starter">Tarifs</a>
-
             <a href="#realisations">Réalisations</a>
 
             <a href="#contact" class="btn">
@@ -1355,7 +1182,7 @@ dialog::backdrop{
 <main>
 
 <!-- =========================================
-     ACCUEIL
+     ACCUEIL — NOUVEAU SLOGAN
 ========================================= -->
 
 <section class="hero" id="accueil">
@@ -1369,22 +1196,16 @@ dialog::backdrop{
             </span>
 
             <h1>
-
                 Le digital.<br>
-
                 <em>Plus simple.</em><br>
-
-                Plus humain.
-
+                Plus efficace.
             </h1>
 
             <p>
-
                 Une carte connectée, un site à votre image.
                 Partagez vos services, attirez de nouveaux
                 clients et créez une expérience digitale
                 qui vous ressemble.
-
             </p>
 
             <div class="actions">
@@ -1401,10 +1222,8 @@ dialog::backdrop{
             </div>
 
             <div class="hero-note">
-
                 Sur mesure · Sans application à installer
                 pour ouvrir votre page NFC.
-
             </div>
 
         </div>
@@ -1482,9 +1301,7 @@ dialog::backdrop{
                 <button class="demo-btn"
                         type="button"
                         id="demoOpen">
-
                     Tester le concept ↗
-
                 </button>
 
             </div>
@@ -1500,11 +1317,8 @@ dialog::backdrop{
     <div class="wrap">
 
         <span><b>01</b> — Personnalisation</span>
-
         <span><b>02</b> — Accès instantané</span>
-
         <span><b>03</b> — Design professionnel</span>
-
         <span><b>04</b> — Solutions évolutives</span>
 
     </div>
@@ -1528,11 +1342,9 @@ dialog::backdrop{
             <h2>Un geste. Tout devient accessible.</h2>
 
             <p>
-
                 Approchez votre carte NFC d'un smartphone
                 compatible pour accéder instantanément
                 à votre univers professionnel.
-
             </p>
 
         </div>
@@ -1546,11 +1358,9 @@ dialog::backdrop{
                 <h3>Nous créons</h3>
 
                 <p>
-
                     Votre carte et votre page internet
                     sont conçues selon votre identité
                     visuelle et vos besoins.
-
                 </p>
 
             </article>
@@ -1562,11 +1372,9 @@ dialog::backdrop{
                 <h3>Vous partagez</h3>
 
                 <p>
-
                     Vos coordonnées, vos réseaux sociaux,
                     vos services et vos liens deviennent
                     accessibles en un geste.
-
                 </p>
 
             </article>
@@ -1578,11 +1386,9 @@ dialog::backdrop{
                 <h3>Vous évoluez</h3>
 
                 <p>
-
                     Faites évoluer les contenus de votre
                     page selon votre prestation sans
                     changer votre carte NFC.
-
                 </p>
 
             </article>
@@ -1610,11 +1416,9 @@ dialog::backdrop{
             <h2>La solution qui vous correspond.</h2>
 
             <p>
-
                 Une page professionnelle pour partager
                 votre activité ou une plateforme complète
                 pour gérer vos utilisateurs.
-
             </p>
 
         </div>
@@ -1630,10 +1434,8 @@ dialog::backdrop{
                 <h3>Votre carte de visite réinventée.</h3>
 
                 <p>
-
                     Pour les indépendants, commerçants,
                     artisans et professionnels.
-
                 </p>
 
                 <div class="price">Dès 40 €</div>
@@ -1641,11 +1443,8 @@ dialog::backdrop{
                 <ul class="features">
 
                     <li>Carte NFC à votre image</li>
-
                     <li>Page internet multi-liens</li>
-
                     <li>Enregistrement du contact</li>
-
                     <li>Première option incluse</li>
 
                 </ul>
@@ -1653,9 +1452,7 @@ dialog::backdrop{
                 <div class="actions">
 
                     <a class="btn" href="#starter">
-
                         Configurer ma carte →
-
                     </a>
 
                 </div>
@@ -1671,10 +1468,8 @@ dialog::backdrop{
                 <h3>Votre propre plateforme digitale.</h3>
 
                 <p>
-
                     Pour les entreprises, clubs sportifs,
                     commerces et réseaux de clients.
-
                 </p>
 
                 <div class="price">Sur devis</div>
@@ -1682,11 +1477,8 @@ dialog::backdrop{
                 <ul class="features">
 
                     <li>Cartes et profils numériques individuels</li>
-
                     <li>Création de compte au premier scan</li>
-
                     <li>Authentification et espace dédié</li>
-
                     <li>Plateforme professionnelle personnalisée</li>
 
                 </ul>
@@ -1694,9 +1486,7 @@ dialog::backdrop{
                 <div class="actions">
 
                     <a class="btn gold" href="#gold">
-
                         Découvrir EAH Gold →
-
                     </a>
 
                 </div>
@@ -1726,10 +1516,8 @@ dialog::backdrop{
             <h2>Composez votre offre.</h2>
 
             <p>
-
                 Choisissez vos cartes et vos fonctionnalités.
                 Votre estimation s'actualise automatiquement.
-
             </p>
 
         </div>
@@ -1747,6 +1535,7 @@ dialog::backdrop{
                         <input type="radio"
                                name="quantity"
                                value="1"
+                               form="starterForm"
                                checked>
 
                         1 carte
@@ -1759,7 +1548,8 @@ dialog::backdrop{
 
                         <input type="radio"
                                name="quantity"
-                               value="5">
+                               value="5"
+                               form="starterForm">
 
                         5 cartes
 
@@ -1773,7 +1563,8 @@ dialog::backdrop{
 
                         <input type="radio"
                                name="quantity"
-                               value="10">
+                               value="10"
+                               form="starterForm">
 
                         10 cartes
 
@@ -1788,10 +1579,8 @@ dialog::backdrop{
                 <h3>2. Options de votre page</h3>
 
                 <p>
-
                     Une option incluse, puis 5 €
                     par option supplémentaire et par commande.
-
                 </p>
 
                 <div id="options"></div>
@@ -1803,9 +1592,7 @@ dialog::backdrop{
                         <b>Votre estimation</b><br>
 
                         <small id="breakdown">
-
                             40 € de cartes + 0 € d'options
-
                         </small>
 
                     </div>
@@ -1815,49 +1602,78 @@ dialog::backdrop{
                 </div>
 
                 <p class="note">
-
                     Aucun paiement en ligne.
                     Le tarif définitif est confirmé
                     par devis avant commande.
-
                 </p>
 
             </div>
 
-            <!-- FORMULAIRE STARTER -->
+            <!-- =================================
+                 NOUVEAU FORMULAIRE STARTER
+
+                 Destination : goin.eah@gmail.com
+                 Aucun compte à créer manuellement
+            ================================== -->
 
             <form class="panel eah-form"
                   id="starterForm"
-                  method="post"
+                  action="https://submify.vercel.app/goin.eah@gmail.com"
+                  method="POST"
                   enctype="multipart/form-data"
+                  accept-charset="UTF-8"
                   data-type="starter">
 
                 <h3>3. Recevoir ma proposition</h3>
 
                 <input type="hidden"
-                       name="fi-text-offre"
+                       name="_subject"
+                       value="EAH CONFORMITÉ | Nouvelle demande STARTER">
+
+                <input type="hidden"
+                       name="_template"
+                       value="table">
+
+                <input type="hidden"
+                       name="_captcha"
+                       value="true">
+
+                <input type="hidden"
+                       name="_replyto"
+                       value="">
+
+                <input type="hidden"
+                       name="Offre"
                        value="EAH Starter">
 
                 <input type="hidden"
-                       name="fi-number-quantite"
+                       name="Nombre de cartes"
                        id="formPack"
                        value="1">
 
                 <input type="hidden"
-                       name="fi-text-options"
+                       name="Options selectionnees"
                        id="formOptions"
                        value="Aucune">
 
                 <input type="hidden"
-                       name="fi-number-estimation"
-                       id="formTotal"
-                       value="40">
-
-                <!-- Protection antispam -->
+                       name="Prix des cartes"
+                       id="formBase"
+                       value="40 EUR">
 
                 <input type="hidden"
-                       name="_gotcha"
-                       style="display:none!important">
+                       name="Prix des options"
+                       id="formExtra"
+                       value="0 EUR">
+
+                <input type="hidden"
+                       name="Estimation totale"
+                       id="formTotal"
+                       value="40 EUR">
+
+                <input type="hidden"
+                       name="Provenance"
+                       value="Site internet EAH Conformite - Starter">
 
                 <div class="form-grid">
 
@@ -1866,7 +1682,7 @@ dialog::backdrop{
                         Nom et prénom *
 
                         <input type="text"
-                               name="fi-sender-fullName"
+                               name="Nom et prenom"
                                autocomplete="name"
                                maxlength="120"
                                required>
@@ -1878,7 +1694,7 @@ dialog::backdrop{
                         Entreprise
 
                         <input type="text"
-                               name="fi-sender-company"
+                               name="Entreprise"
                                autocomplete="organization"
                                maxlength="150">
 
@@ -1889,7 +1705,7 @@ dialog::backdrop{
                         E-mail *
 
                         <input type="email"
-                               name="fi-sender-email"
+                               name="email"
                                autocomplete="email"
                                maxlength="200"
                                required>
@@ -1901,7 +1717,7 @@ dialog::backdrop{
                         Téléphone
 
                         <input type="tel"
-                               name="fi-text-telephone"
+                               name="Telephone"
                                autocomplete="tel"
                                maxlength="40">
 
@@ -1914,14 +1730,12 @@ dialog::backdrop{
                     Votre logo (facultatif)
 
                     <input type="file"
-                           name="fi-file-logo"
+                           name="attachment"
                            class="logo-input"
                            accept=".png,.jpg,.jpeg,.webp,.pdf">
 
                     <span class="upload-note">
-
-                        PNG, JPG, WEBP ou PDF · Maximum 5 Mo
-
+                        PNG, JPG, WEBP ou PDF · Maximum 2 Mo
                     </span>
 
                 </label>
@@ -1930,7 +1744,7 @@ dialog::backdrop{
 
                     Informations et liens souhaités
 
-                    <textarea name="fi-text-message"
+                    <textarea name="Informations complementaires"
                               maxlength="4000"
                               placeholder="Couleurs, style premium, activité, liens souhaités..."></textarea>
 
@@ -1939,8 +1753,8 @@ dialog::backdrop{
                 <label class="consent">
 
                     <input type="checkbox"
-                           name="fi-text-consentement"
-                           value="Oui"
+                           name="Confidentialite"
+                           value="Politique de confidentialite lue et demande de traitement acceptee"
                            required>
 
                     <span>
@@ -1964,22 +1778,65 @@ dialog::backdrop{
                 <button class="btn submit-btn"
                         type="submit"
                         disabled>
-
                     Envoyer ma demande →
-
                 </button>
 
                 <p class="note">
-
                     Demande sans engagement.
                     Aucun paiement en ligne.
-
+                    Une vérification antispam peut être demandée.
                 </p>
+
+                <div class="security-note">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8">
+
+                        <rect x="5"
+                              y="10"
+                              width="14"
+                              height="11"
+                              rx="2"/>
+
+                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+
+                    </svg>
+
+                    Transmission via HTTPS
+
+                </div>
+
+                <div class="form-divider"></div>
+
+                <div class="form-alternative">
+
+                    Un problème avec le formulaire ?
+
+                    <br>
+
+                    <button class="mail-button"
+                            type="button"
+                            data-mail-fallback>
+                        Préparer ma demande par e-mail
+                    </button>
+
+                    <br>
+
+                    <a href="mailto:goin.eah@gmail.com">
+                        goin.eah@gmail.com
+                    </a>
+
+                </div>
 
                 <noscript>
 
-                    Activez JavaScript ou contactez-nous
-                    directement à goin.eah@gmail.com.
+                    <p class="note">
+                        Activez JavaScript pour utiliser le
+                        configurateur ou contactez-nous
+                        directement par e-mail.
+                    </p>
 
                 </noscript>
 
@@ -2002,33 +1859,24 @@ dialog::backdrop{
         <div>
 
             <span class="eyebrow">
-
                 EAH Gold · Votre écosystème digital
-
             </span>
 
             <h2>Une carte pour chaque utilisateur.</h2>
 
             <p>
-
                 Donnez à vos adhérents ou à vos clients
                 un espace numérique individuel accessible
                 directement depuis leur carte.
-
             </p>
 
             <ul class="features">
 
                 <li>Profils uniques et comptes au premier scan</li>
-
                 <li>Système d'authentification</li>
-
                 <li>Plateforme digitale personnalisée</li>
-
                 <li>Suivi et réservations selon le projet</li>
-
                 <li>Avantages et fidélisation</li>
-
                 <li>Fonctionnalités évolutives</li>
 
             </ul>
@@ -2038,17 +1886,13 @@ dialog::backdrop{
                 <a class="btn"
                    data-offer="Gold – 50 profils"
                    href="#contact">
-
                     50 profils · Devis →
-
                 </a>
 
                 <a class="btn outline"
                    data-offer="Gold – 100 profils"
                    href="#contact">
-
                     100 profils · Devis →
-
                 </a>
 
             </div>
@@ -2058,9 +1902,7 @@ dialog::backdrop{
         <div class="gold-visual">
 
             <span class="eyebrow light">
-
                 Exemple d'espace numérique
-
             </span>
 
             <h3>Bonjour, Alex.</h3>
@@ -2074,9 +1916,7 @@ dialog::backdrop{
                     <div>
 
                         <span class="eyebrow">
-
                             Profil de démonstration
-
                         </span>
 
                         <b>Alex Martin · EAH-001</b>
@@ -2094,27 +1934,19 @@ dialog::backdrop{
                 </div>
 
                 <div class="dashboard-line">
-
                     Mon profil <span>↗</span>
-
                 </div>
 
                 <div class="dashboard-line">
-
                     Mes réservations <span>↗</span>
-
                 </div>
 
                 <div class="dashboard-line">
-
                     Mes statistiques <span>↗</span>
-
                 </div>
 
                 <div class="dashboard-line">
-
                     Mes avantages <span>↗</span>
-
                 </div>
 
             </div>
@@ -2136,18 +1968,14 @@ dialog::backdrop{
         <div class="intro">
 
             <span class="eyebrow">
-
                 Portfolio · Nos réalisations
-
             </span>
 
             <h2>Des idées qui prennent vie.</h2>
 
             <p>
-
                 Découvrez nos solutions digitales
                 dans différents univers professionnels.
-
             </p>
 
         </div>
@@ -2169,9 +1997,7 @@ dialog::backdrop{
         <div class="intro">
 
             <span class="eyebrow">
-
                 Découvrez EAH
-
             </span>
 
             <h2>Nos solutions en action.</h2>
@@ -2192,6 +2018,10 @@ dialog::backdrop{
                 Votre navigateur ne prend pas
                 en charge cette vidéo.
 
+                <a href="videos/acceuil.mp4">
+                    Ouvrir la vidéo
+                </a>
+
             </video>
 
             <div class="video-caption">
@@ -2199,9 +2029,7 @@ dialog::backdrop{
                 <h3>Présentation EAH</h3>
 
                 <small>
-
                     Cartes NFC · Sites internet · Plateformes
-
                 </small>
 
             </div>
@@ -2223,9 +2051,7 @@ dialog::backdrop{
         <div class="intro">
 
             <span class="eyebrow">
-
                 Questions fréquentes
-
             </span>
 
             <h2>Tout comprendre, simplement.</h2>
@@ -2235,18 +2061,14 @@ dialog::backdrop{
         <details>
 
             <summary>
-
                 Faut-il installer une application ?
-
             </summary>
 
             <p>
-
                 Non. La carte NFC permet d'ouvrir une page
                 internet depuis un smartphone compatible,
                 sans application spécifique.
                 Le NFC doit être activé si nécessaire.
-
             </p>
 
         </details>
@@ -2254,19 +2076,15 @@ dialog::backdrop{
         <details>
 
             <summary>
-
                 Quelle différence entre Starter et Gold ?
-
             </summary>
 
             <p>
-
                 Starter propose une carte NFC avec une page
                 professionnelle multi-liens.
                 Gold propose une plateforme personnalisée
                 avec des profils individuels et des
                 fonctionnalités adaptées à votre activité.
-
             </p>
 
         </details>
@@ -2274,16 +2092,13 @@ dialog::backdrop{
         <details>
 
             <summary>
-
                 Puis-je transmettre mon propre logo ?
-
             </summary>
 
             <p>
-
                 Oui. Vous pouvez joindre directement votre
-                logo au formulaire de demande.
-
+                logo au formulaire de demande dans la limite
+                de 2 Mo, ou nous le transmettre par e-mail.
             </p>
 
         </details>
@@ -2291,18 +2106,14 @@ dialog::backdrop{
         <details>
 
             <summary>
-
                 Puis-je modifier les informations de ma carte ?
-
             </summary>
 
             <p>
-
                 Les contenus de votre page digitale peuvent
                 évoluer selon les modalités de la prestation
                 choisie, sans nécessairement remplacer
                 votre carte NFC.
-
             </p>
 
         </details>
@@ -2310,17 +2121,13 @@ dialog::backdrop{
         <details>
 
             <summary>
-
                 Le paiement se fait-il directement sur le site ?
-
             </summary>
 
             <p>
-
                 Non. Nous étudions votre demande et
                 confirmons la prestation ainsi que son
                 prix par devis avant commande.
-
             </p>
 
         </details>
@@ -2340,35 +2147,27 @@ dialog::backdrop{
         <div>
 
             <span class="eyebrow">
-
                 Contact · Votre prochain projet
-
             </span>
 
             <h2>Imaginons la suite ensemble.</h2>
 
             <p>
-
                 Une idée, un besoin ou une question ?
                 Présentez-nous votre activité et construisons
                 ensemble votre solution digitale.
-
             </p>
 
             <div class="contact-details">
 
                 <a href="tel:+33633959785">
-
                     06 33 95 97 85
-
                 </a>
 
                 <br>
 
                 <a href="mailto:goin.eah@gmail.com">
-
                     goin.eah@gmail.com
-
                 </a>
 
             </div>
@@ -2376,29 +2175,49 @@ dialog::backdrop{
             <div class="contact-card">
 
                 <p>
-
                     Une demande personnalisée, sans engagement,
                     pour une solution adaptée à votre entreprise.
-
                 </p>
 
             </div>
 
         </div>
 
-        <!-- FORMULAIRE CONTACT ET GOLD -->
+        <!-- =====================================
+             FORMULAIRE CONTACT ET GOLD
+
+             Envoi vers goin.eah@gmail.com
+        ====================================== -->
 
         <form class="panel eah-form"
               id="contactForm"
-              data-type="contact"
-              method="post"
-              enctype="multipart/form-data">
+              action="https://submify.vercel.app/goin.eah@gmail.com"
+              method="POST"
+              enctype="multipart/form-data"
+              accept-charset="UTF-8"
+              data-type="contact">
 
             <h3>Demander un devis</h3>
 
             <input type="hidden"
-                   name="_gotcha"
-                   style="display:none!important">
+                   name="_subject"
+                   value="EAH CONFORMITÉ | Nouvelle demande de devis">
+
+            <input type="hidden"
+                   name="_template"
+                   value="table">
+
+            <input type="hidden"
+                   name="_captcha"
+                   value="true">
+
+            <input type="hidden"
+                   name="_replyto"
+                   value="">
+
+            <input type="hidden"
+                   name="Provenance"
+                   value="Site internet EAH Conformite - Contact">
 
             <div class="form-grid">
 
@@ -2407,7 +2226,7 @@ dialog::backdrop{
                     Nom et prénom *
 
                     <input type="text"
-                           name="fi-sender-fullName"
+                           name="Nom et prenom"
                            autocomplete="name"
                            maxlength="120"
                            required>
@@ -2419,7 +2238,7 @@ dialog::backdrop{
                     Entreprise
 
                     <input type="text"
-                           name="fi-sender-company"
+                           name="Entreprise"
                            autocomplete="organization"
                            maxlength="150">
 
@@ -2430,7 +2249,7 @@ dialog::backdrop{
                     E-mail *
 
                     <input type="email"
-                           name="fi-sender-email"
+                           name="email"
                            autocomplete="email"
                            maxlength="200"
                            required>
@@ -2442,7 +2261,7 @@ dialog::backdrop{
                     Téléphone
 
                     <input type="tel"
-                           name="fi-text-telephone"
+                           name="Telephone"
                            autocomplete="tel"
                            maxlength="40">
 
@@ -2454,7 +2273,7 @@ dialog::backdrop{
 
                 Offre souhaitée
 
-                <select name="fi-text-offre"
+                <select name="Offre souhaitee"
                         id="offerSelect">
 
                     <option>Autre projet / conseil</option>
@@ -2475,7 +2294,7 @@ dialog::backdrop{
 
                 Votre projet *
 
-                <textarea name="fi-text-message"
+                <textarea name="Description du projet"
                           maxlength="4000"
                           placeholder="Présentez votre entreprise, votre activité et votre projet..."
                           required></textarea>
@@ -2487,14 +2306,12 @@ dialog::backdrop{
                 Logo ou image (facultatif)
 
                 <input type="file"
-                       name="fi-file-logo"
+                       name="attachment"
                        class="logo-input"
                        accept=".png,.jpg,.jpeg,.webp,.pdf">
 
                 <span class="upload-note">
-
-                    PNG, JPG, WEBP ou PDF · Maximum 5 Mo
-
+                    PNG, JPG, WEBP ou PDF · Maximum 2 Mo
                 </span>
 
             </label>
@@ -2502,8 +2319,8 @@ dialog::backdrop{
             <label class="consent">
 
                 <input type="checkbox"
-                       name="fi-text-consentement"
-                       value="Oui"
+                       name="Confidentialite"
+                       value="Politique de confidentialite lue et demande de traitement acceptee"
                        required>
 
                 <span>
@@ -2513,9 +2330,7 @@ dialog::backdrop{
                     connaissance de la
 
                     <a href="#confidentialite">
-
                         politique de confidentialité.
-
                     </a>
 
                 </span>
@@ -2527,26 +2342,58 @@ dialog::backdrop{
                  aria-live="polite"></div>
 
             <button type="submit"
-                    class="btn submit-btn"
-                    disabled>
-
+                    class="btn submit-btn">
                 Envoyer ma demande →
-
             </button>
 
             <p class="note">
-
                 Demande sans engagement.
                 Aucun paiement en ligne.
-
+                Une vérification antispam peut être demandée.
             </p>
 
-            <noscript>
+            <div class="security-note">
 
-                Activez JavaScript ou contactez-nous
-                directement par e-mail.
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8">
 
-            </noscript>
+                    <rect x="5"
+                          y="10"
+                          width="14"
+                          height="11"
+                          rx="2"/>
+
+                    <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+
+                </svg>
+
+                Transmission via HTTPS
+
+            </div>
+
+            <div class="form-divider"></div>
+
+            <div class="form-alternative">
+
+                Un problème avec le formulaire ?
+
+                <br>
+
+                <button class="mail-button"
+                        type="button"
+                        data-mail-fallback>
+                    Préparer ma demande par e-mail
+                </button>
+
+                <br>
+
+                <a href="mailto:goin.eah@gmail.com">
+                    goin.eah@gmail.com
+                </a>
+
+            </div>
 
         </form>
 
@@ -2557,9 +2404,8 @@ dialog::backdrop{
 <!-- =========================================
      INFORMATIONS LÉGALES
 
-     IMPORTANT :
      Compléter les informations officielles
-     et conserver les CGV applicables.
+     avant publication.
 ========================================= -->
 
 <section class="section pearl faq"
@@ -2570,9 +2416,7 @@ dialog::backdrop{
         <div class="intro">
 
             <span class="eyebrow">
-
                 Informations et transparence
-
             </span>
 
             <h2>Informations légales.</h2>
@@ -2584,32 +2428,24 @@ dialog::backdrop{
             <summary>Mentions légales</summary>
 
             <p>
-
                 <strong>Éditeur :</strong>
                 Emeric GOIN — Entrepreneur individuel,
                 exerçant sous le nom EAH Conformité.
-
             </p>
 
             <p>
-
                 <strong>Adresse professionnelle :</strong>
                 À compléter.
-
             </p>
 
             <p>
-
                 <strong>SIREN / SIRET :</strong>
                 À compléter.
-
             </p>
 
             <p>
-
                 <strong>Responsable de publication :</strong>
                 Emeric GOIN.
-
             </p>
 
             <p>
@@ -2617,9 +2453,7 @@ dialog::backdrop{
                 <strong>Contact :</strong>
 
                 <a href="mailto:goin.eah@gmail.com">
-
                     goin.eah@gmail.com
-
                 </a>
 
             </p>
@@ -2635,9 +2469,7 @@ dialog::backdrop{
                 <a href="https://www.cloudflare.com/"
                    target="_blank"
                    rel="noopener noreferrer">
-
                     www.cloudflare.com
-
                 </a>
 
             </p>
@@ -2649,70 +2481,69 @@ dialog::backdrop{
             <summary>Politique de confidentialité</summary>
 
             <p>
-
                 EAH Conformité traite les informations
                 communiquées par les formulaires de ce site
                 afin de répondre aux demandes de renseignements,
                 d'établir des devis et de préparer les
                 prestations sollicitées.
-
             </p>
 
             <p>
-
                 Les informations collectées peuvent comprendre
                 votre nom, votre adresse e-mail, votre numéro
                 de téléphone, votre entreprise, votre projet
                 ainsi que les fichiers transmis volontairement.
-
             </p>
 
             <p>
-
                 Le traitement des demandes de devis repose
                 notamment sur les mesures précontractuelles
                 prises à votre demande.
                 Les autres traitements doivent reposer sur
                 une base juridique adaptée à leur finalité.
-
             </p>
 
             <p>
 
-                Les formulaires sont traités par le service
-                Forminit, qui assure la transmission et
-                l'enregistrement des demandes.
+                Les formulaires utilisent le service Submify
+                pour transmettre les demandes par e-mail
+                à EAH Conformité.
 
-                Les informations relatives à ce service
-                sont disponibles sur
-
-                <a href="https://forminit.com/"
+                <a href="https://submify.vercel.app/"
                    target="_blank"
                    rel="noopener noreferrer">
-
-                    forminit.com.
-
+                    Informations sur Submify.
                 </a>
 
             </p>
 
             <p>
-
-                L'accès aux demandes est réservé aux personnes
-                autorisées à les traiter et aux prestataires
-                techniques nécessaires à ce traitement.
-
+                Les conditions de traitement des données
+                par les prestataires, leurs durées de
+                conservation et les garanties applicables
+                aux éventuels transferts internationaux
+                doivent être précisées par EAH Conformité.
             </p>
 
             <p>
+                L'accès aux demandes est réservé aux personnes
+                autorisées à les traiter et aux prestataires
+                techniques nécessaires à ce traitement.
+            </p>
 
+            <p>
                 Les données sont conservées pendant la durée
                 nécessaire au traitement des demandes et
                 conformément aux obligations applicables.
 
                 Les durées précises de conservation doivent
                 être définies par EAH Conformité.
+            </p>
 
+            <p>
+                Merci de ne pas transmettre de données
+                sensibles ou de documents confidentiels
+                non nécessaires à votre demande.
             </p>
 
             <p>
@@ -2722,9 +2553,7 @@ dialog::backdrop{
                 et les autres droits applicables en écrivant à :
 
                 <a href="mailto:goin.eah@gmail.com">
-
                     goin.eah@gmail.com.
-
                 </a>
 
             </p>
@@ -2737,9 +2566,7 @@ dialog::backdrop{
                 <a href="https://www.cnil.fr/"
                    target="_blank"
                    rel="noopener noreferrer">
-
                     www.cnil.fr.
-
                 </a>
 
             </p>
@@ -2751,16 +2578,17 @@ dialog::backdrop{
             <summary>Cookies et services techniques</summary>
 
             <p>
-
                 Ce code n'intègre aucun outil publicitaire
                 ni service de mesure d'audience.
+                Le traitement des formulaires utilise
+                un service externe de transmission
+                et de protection antispam.
+            </p>
 
-                Le service Forminit est utilisé pour traiter
-                les formulaires et limiter les envois abusifs.
-
-                Les éventuels traceurs utilisés par les services
-                techniques doivent être vérifiés avant publication.
-
+            <p>
+                Les éventuels traceurs utilisés par les
+                prestataires techniques doivent être
+                vérifiés avant publication.
             </p>
 
         </details>
@@ -2770,27 +2598,21 @@ dialog::backdrop{
             <summary>Conditions et demandes de devis</summary>
 
             <p>
-
                 Les tarifs affichés constituent des estimations.
                 L'envoi d'un formulaire ne constitue ni une
                 commande ni un engagement de paiement.
-
             </p>
 
             <p>
-
                 Les prestations sont confirmées par un devis
                 et les conditions contractuelles applicables
                 avant leur réalisation.
-
             </p>
 
             <!--
-
-            Intégrer ici les CGV définitives d'EAH Conformité,
-            la précision HT/TTC applicable aux prix et les
-            coordonnées du médiateur lorsque nécessaire.
-
+                Intégrer ici les CGV définitives,
+                la précision HT/TTC applicable et
+                les coordonnées du médiateur si nécessaire.
             -->
 
         </details>
@@ -2810,35 +2632,29 @@ dialog::backdrop{
     <div class="wrap footer-row">
 
         <span>
-
             © <span id="year"></span> EAH Conformité
-
         </span>
 
         <span>
-
             Cartes NFC · Sites internet · Plateformes digitales
-
         </span>
 
         <div class="footer-links">
 
             <a href="#mentions-legales">
-
                 Mentions légales
-
             </a>
 
             <a href="#confidentialite">
-
                 Confidentialité
+            </a>
 
+            <a href="#cookies">
+                Cookies
             </a>
 
             <a href="#conditions">
-
                 Conditions
-
             </a>
 
         </div>
@@ -2857,48 +2673,34 @@ dialog::backdrop{
             id="demoClose"
             type="button"
             aria-label="Fermer">
-
         ×
-
     </button>
 
     <span class="eyebrow">
-
         Simulation NFC
-
     </span>
 
     <h3>Votre page digitale</h3>
 
     <p>
-
         Voici le principe d'une page professionnelle
         accessible depuis une carte NFC.
-
     </p>
 
     <div class="dashboard-line">
-
         Enregistrer le contact <span>↗</span>
-
     </div>
 
     <div class="dashboard-line">
-
         Donner un avis <span>↗</span>
-
     </div>
 
     <div class="dashboard-line">
-
         Accéder au site internet <span>↗</span>
-
     </div>
 
     <div class="dashboard-line">
-
         Consulter les réseaux sociaux <span>↗</span>
-
     </div>
 
     <br>
@@ -2906,46 +2708,44 @@ dialog::backdrop{
     <a class="btn"
        id="demoConfig"
        href="#starter">
-
         Créer ma page →
-
     </a>
 
 </dialog>
 
 <!-- =========================================
-     SERVICE DE FORMULAIRES FORMINIT
-     Aucun Apps Script nécessaire
+     JAVASCRIPT EAH CONFORMITÉ
+     Aucun SDK externe
+     Aucun Apps Script
+     Aucune clé API
 ========================================= -->
-
-<script defer src="https://forminit.com/sdk/v1/forminit.js"></script>
 
 <script>
 
 "use strict";
 
 /* =========================================
-   CONFIGURATION UNIQUE
-
-   Remplacer TON_IDENTIFIANT_FORMINIT
-   par l'identifiant obtenu sur forminit.com.
-
-   Ne jamais placer une clé API privée
-   dans ce fichier public.
+   CONFIGURATION DES FORMULAIRES
 ========================================= */
 
 const CONFIG = {
 
-    FORM_ID: "TON_IDENTIFIANT_FORMINIT",
+    EMAIL:"goin.eah@gmail.com",
 
-    EMAIL: "goin.eah@gmail.com",
+    MAX_FILE_SIZE:2 * 1024 * 1024,
 
-    MAX_FILE_SIZE: 5 * 1024 * 1024
+    ALLOWED_EXTENSIONS:[
+        "png",
+        "jpg",
+        "jpeg",
+        "webp",
+        "pdf"
+    ]
 
 };
 
 /* =========================================
-   TARIFS STARTER
+   TARIFS ET OPTIONS STARTER
 ========================================= */
 
 const PRICES = {
@@ -2993,31 +2793,26 @@ OPTIONS.forEach(name => {
     input.value = name;
 
     label.append(
-
         input,
-
         document.createTextNode(name)
-
     );
 
     optionsEl.appendChild(label);
 
 });
 
-/* Calcul automatique du prix */
+/* =========================================
+   CALCUL AUTOMATIQUE DU PRIX
+========================================= */
 
 function calculate(){
 
     const selection = document.querySelector(
-
         'input[name="quantity"]:checked'
-
     );
 
     const quantity = selection
-
         ? Number(selection.value)
-
         : 1;
 
     const selectedOptions = Array.from(
@@ -3027,44 +2822,44 @@ function calculate(){
     ).map(input => input.value);
 
     const extra = Math.max(
-
         0,
-
         selectedOptions.length - 1
-
     ) * 5;
 
-    const total = PRICES[quantity] + extra;
+    const base = PRICES[quantity];
+
+    const total = base + extra;
 
     document.getElementById("total")
-
         .textContent = total + " €";
 
     document.getElementById("breakdown")
-
         .textContent =
-
-        PRICES[quantity] + " € de cartes + " +
-
+        base + " € de cartes + " +
         extra + " € d'options";
 
     document.getElementById("formPack")
-
         .value = String(quantity);
 
     document.getElementById("formOptions")
-
         .value = selectedOptions.join(", ") || "Aucune";
 
-    document.getElementById("formTotal")
+    document.getElementById("formBase")
+        .value = base + " EUR";
 
-        .value = String(total);
+    document.getElementById("formExtra")
+        .value = extra + " EUR";
+
+    document.getElementById("formTotal")
+        .value = total + " EUR";
 
     return {
 
         quantity:quantity,
 
         options:selectedOptions,
+
+        base:base,
 
         extra:extra,
 
@@ -3075,7 +2870,6 @@ function calculate(){
 }
 
 document.getElementById("packs")
-
     .addEventListener("change",calculate);
 
 optionsEl.addEventListener("change",calculate);
@@ -3083,7 +2877,7 @@ optionsEl.addEventListener("change",calculate);
 calculate();
 
 /* =========================================
-   RÉALISATIONS
+   PORTFOLIO DES RÉALISATIONS
 ========================================= */
 
 const PROJECTS = [
@@ -3160,7 +2954,8 @@ const PROJECTS = [
 
 ];
 
-const projectsContainer = document.getElementById("projects");
+const projectsContainer =
+    document.getElementById("projects");
 
 PROJECTS.forEach(project => {
 
@@ -3209,15 +3004,10 @@ PROJECTS.forEach(project => {
     link.textContent = "Explorer le site ↗";
 
     body.append(
-
         category,
-
         title,
-
         description,
-
         link
-
     );
 
     article.append(image,body);
@@ -3239,11 +3029,8 @@ menu.addEventListener("click",() => {
     const opened = nav.classList.toggle("open");
 
     menu.setAttribute(
-
         "aria-expanded",
-
         String(opened)
-
     );
 
 });
@@ -3254,32 +3041,32 @@ nav.querySelectorAll("a").forEach(link => {
 
         nav.classList.remove("open");
 
-        menu.setAttribute("aria-expanded","false");
+        menu.setAttribute(
+            "aria-expanded",
+            "false"
+        );
 
     });
 
 });
 
-/* Sélection automatique de l'offre Gold */
+/* =========================================
+   SÉLECTION AUTOMATIQUE DE L'OFFRE GOLD
+========================================= */
 
 document.querySelectorAll("[data-offer]")
-
     .forEach(link => {
 
         link.addEventListener("click",() => {
 
             document.getElementById("offerSelect")
-
                 .value = link.dataset.offer;
 
         });
 
     });
 
-/* Année automatique */
-
 document.getElementById("year").textContent =
-
     new Date().getFullYear();
 
 /* =========================================
@@ -3289,7 +3076,6 @@ document.getElementById("year").textContent =
 const demo = document.getElementById("demo");
 
 document.getElementById("demoOpen")
-
     .addEventListener("click",() => {
 
         demo.showModal();
@@ -3297,7 +3083,6 @@ document.getElementById("demoOpen")
     });
 
 document.getElementById("demoClose")
-
     .addEventListener("click",() => {
 
         demo.close();
@@ -3305,7 +3090,6 @@ document.getElementById("demoClose")
     });
 
 document.getElementById("demoConfig")
-
     .addEventListener("click",() => {
 
         demo.close();
@@ -3313,7 +3097,7 @@ document.getElementById("demoConfig")
     });
 
 /* =========================================
-   MENTIONS LÉGALES
+   OUVERTURE DES MENTIONS LÉGALES
 ========================================= */
 
 function openLegalSection(){
@@ -3347,40 +3131,27 @@ function openLegalSection(){
 }
 
 window.addEventListener(
-
     "hashchange",
-
     openLegalSection
-
 );
 
 openLegalSection();
 
 /* =========================================
-   SYSTÈME D'ENVOI DES QUESTIONNAIRES
+   NOUVEAU SYSTÈME DE QUESTIONNAIRES
+
+   Le formulaire effectue un POST HTML natif.
+
+   Les réponses et pièces jointes sont
+   transmises au service Submify.
+
+   Aucun faux message de réception :
+   le service affiche le résultat réel.
 ========================================= */
 
 const forms = Array.from(
-
     document.querySelectorAll(".eah-form")
-
 );
-
-let forminitClient = null;
-
-function isConfigured(){
-
-    return Boolean(
-
-        CONFIG.FORM_ID.trim()
-
-        && CONFIG.FORM_ID !== "TON_IDENTIFIANT_FORMINIT"
-
-    );
-
-}
-
-/* Affichage des messages */
 
 function showStatus(form,message,type){
 
@@ -3388,11 +3159,10 @@ function showStatus(form,message,type){
 
     status.textContent = message;
 
-    status.className = "form-status " + type;
+    status.className =
+        "form-status " + (type || "");
 
 }
-
-/* État du bouton d'envoi */
 
 function setBusy(form,busy){
 
@@ -3400,19 +3170,17 @@ function setBusy(form,busy){
 
     form.dataset.busy = busy ? "1" : "0";
 
-    button.disabled =
-
-        busy || !forminitClient || !isConfigured();
+    button.disabled = busy;
 
     button.textContent = busy
-
-        ? "Envoi de votre demande..."
-
+        ? "Transmission de votre demande..."
         : "Envoyer ma demande →";
 
 }
 
-/* Vérification des fichiers */
+/* =========================================
+   CONTRÔLE DES PIÈCES JOINTES
+========================================= */
 
 function validateFile(file){
 
@@ -3422,34 +3190,16 @@ function validateFile(file){
 
     }
 
-    const allowedExtensions = [
-
-        "png",
-
-        "jpg",
-
-        "jpeg",
-
-        "webp",
-
-        "pdf"
-
-    ];
-
     const extension = file.name
-
         .split(".")
-
         .pop()
-
         .toLowerCase();
 
-    if(!allowedExtensions.includes(extension)){
+    if(!CONFIG.ALLOWED_EXTENSIONS.includes(extension)){
 
         throw new Error(
 
             "Format non autorisé. " +
-
             "Choisissez un fichier PNG, JPG, WEBP ou PDF."
 
         );
@@ -3460,7 +3210,8 @@ function validateFile(file){
 
         throw new Error(
 
-            "Votre fichier dépasse la limite de 5 Mo."
+            "Votre fichier dépasse la limite de 2 Mo. " +
+            "Vous pouvez aussi nous envoyer votre logo par e-mail."
 
         );
 
@@ -3479,247 +3230,122 @@ function validateFile(file){
 }
 
 /* =========================================
-   INTERCEPTION DES FORMULAIRES
+   PRÉPARATION DES QUESTIONNAIRES
+========================================= */
 
-   Aucun changement de page.
-   Aucune fausse confirmation d'envoi.
-   Conservation des informations en cas d'erreur.
+function prepareForm(form){
+
+    if(form.dataset.type === "starter"){
+
+        calculate();
+
+    }
+
+    const email = form.elements.namedItem("email");
+
+    const replyTo = form.elements.namedItem("_replyto");
+
+    if(email && replyTo){
+
+        replyTo.value = email.value.trim();
+
+    }
+
+}
+
+/* =========================================
+   ENVOI DIRECT DES QUESTIONNAIRES
 ========================================= */
 
 forms.forEach(form => {
 
-    form.addEventListener("submit",async event => {
+    const fileInput = form.querySelector(".logo-input");
 
-        event.preventDefault();
+    fileInput.addEventListener("change",() => {
+
+        fileInput.setCustomValidity("");
+
+        try{
+
+            validateFile(fileInput.files[0]);
+
+            showStatus(form,"","");
+
+        }catch(error){
+
+            fileInput.setCustomValidity(error.message);
+
+            showStatus(
+                form,
+                error.message,
+                "error"
+            );
+
+        }
+
+    });
+
+    form.addEventListener("submit",event => {
 
         if(form.dataset.busy === "1"){
 
-            return;
-
-        }
-
-        if(!isConfigured()){
-
-            showStatus(
-
-                form,
-
-                "Le formulaire n'est pas encore configuré. " +
-
-                "Vous pouvez nous contacter à " + CONFIG.EMAIL,
-
-                "error"
-
-            );
+            event.preventDefault();
 
             return;
 
         }
-
-        if(!forminitClient){
-
-            showStatus(
-
-                form,
-
-                "Le service d'envoi est indisponible. " +
-
-                "Rechargez la page ou contactez-nous par e-mail.",
-
-                "error"
-
-            );
-
-            return;
-
-        }
-
-        if(!form.reportValidity()){
-
-            return;
-
-        }
-
-        const fileInput = form.querySelector(".logo-input");
-
-        const file = fileInput.files[0];
 
         try{
 
-            validateFile(file);
+            prepareForm(form);
 
-        }catch(error){
+            validateFile(fileInput.files[0]);
 
-            showStatus(
+            if(!form.reportValidity()){
 
-                form,
+                event.preventDefault();
 
-                error.message,
-
-                "error"
-
-            );
-
-            return;
-
-        }
-
-        if(form.dataset.type === "starter"){
-
-            calculate();
-
-        }
-
-        const formData = new FormData(form);
-
-        /* Ne pas envoyer un fichier vide */
-
-        if(!file){
-
-            formData.delete("fi-file-logo");
-
-        }
-
-        /* Identification du formulaire utilisé */
-
-        formData.set(
-
-            "fi-text-source",
-
-            form.dataset.type === "starter"
-
-                ? "Configurateur Starter"
-
-                : "Contact / Devis / Gold"
-
-        );
-
-        formData.set(
-
-            "fi-text-site",
-
-            "EAH Conformité"
-
-        );
-
-        setBusy(form,true);
-
-        showStatus(
-
-            form,
-
-            "Transmission de votre demande en cours...",
-
-            "loading"
-
-        );
-
-        try{
-
-            const result = await forminitClient.submit(
-
-                CONFIG.FORM_ID,
-
-                formData
-
-            );
-
-            if(!result || result.error || !result.data){
-
-                throw new Error(
-
-                    "Le service n'a pas confirmé la réception."
-
-                );
+                return;
 
             }
-
-            /* SUCCÈS CONFIRMÉ PAR LE SERVEUR */
-
-            form.reset();
-
-            if(form.dataset.type === "starter"){
-
-                document.querySelector(
-
-                    'input[name="quantity"][value="1"]'
-
-                ).checked = true;
-
-                optionsEl.querySelectorAll("input")
-
-                    .forEach(input => {
-
-                        input.checked = false;
-
-                    });
-
-                calculate();
-
-            }
-
-            let successMessage =
-
-                "✓ Merci ! Votre demande a bien été reçue. " +
-
-                "EAH Conformité vous recontactera prochainement.";
-
-            if(result.data.hashId){
-
-                successMessage +=
-
-                    " Référence : " + result.data.hashId;
-
-            }
-
-            showStatus(
-
-                form,
-
-                successMessage,
-
-                "success"
-
-            );
-
-        }catch(error){
 
             /*
+               Ne pas afficher "demande reçue"
+               avant la réponse du service.
 
-                En cas d'échec :
-
-                - aucune fausse confirmation ;
-                - les champs restent remplis ;
-                - le logo reste sélectionné ;
-                - le client peut réessayer.
-
+               Le navigateur poursuit l'envoi POST
+               normal vers l'adresse du formulaire.
             */
 
-            console.warn(
-
-                "EAH : réception du formulaire non confirmée."
-
-            );
+            setBusy(form,true);
 
             showStatus(
 
                 form,
 
-                "La réception de votre demande n'a pas pu " +
+                "Votre demande est en cours de transmission. " +
+                "Suivez la vérification ou la confirmation affichée.",
 
-                "être confirmée. Vos informations ont été conservées. " +
+                "loading"
 
-                "Contactez-nous à " + CONFIG.EMAIL +
+            );
 
-                " si le problème persiste.",
+        }catch(error){
+
+            event.preventDefault();
+
+            setBusy(form,false);
+
+            showStatus(
+
+                form,
+
+                error.message ||
+                "Envoi impossible. Veuillez réessayer.",
 
                 "error"
 
             );
-
-        }finally{
-
-            setBusy(form,false);
 
         }
 
@@ -3728,90 +3354,314 @@ forms.forEach(form => {
 });
 
 /* =========================================
-   INITIALISATION FORMINIT
+   SOLUTION DE SECOURS PAR E-MAIL
+
+   Si le service est indisponible,
+   le client peut ouvrir sa messagerie
+   avec un message prérempli.
+
+   Le client doit alors appuyer sur Envoyer.
+   Les pièces jointes sont ajoutées manuellement.
 ========================================= */
 
-window.addEventListener("DOMContentLoaded",() => {
+function prepareEmailFallback(form){
 
-    if(!isConfigured()){
-
-        forms.forEach(form => {
-
-            showStatus(
-
-                form,
-
-                "Le service de formulaires est en cours " +
-
-                "de configuration. Contact : " + CONFIG.EMAIL,
-
-                "error"
-
-            );
-
-            setBusy(form,false);
-
-        });
+    if(!form.reportValidity()){
 
         return;
 
     }
 
-    if(typeof window.Forminit !== "function"){
+    prepareForm(form);
 
-        forms.forEach(form => {
+    const formData = new FormData(form);
+
+    const isStarter =
+        form.dataset.type === "starter";
+
+    const getValue = name => {
+
+        const value = formData.get(name);
+
+        return typeof value === "string"
+            && value.trim()
+            ? value.trim()
+            : "Non renseigné";
+
+    };
+
+    const lines = [
+
+        "BONJOUR EAH CONFORMITÉ,",
+
+        "",
+
+        "Je souhaite recevoir une proposition concernant mon projet.",
+
+        "",
+
+        "MES COORDONNÉES",
+
+        "",
+
+        "Nom et prénom : " + getValue("Nom et prenom"),
+
+        "Entreprise : " + getValue("Entreprise"),
+
+        "E-mail : " + getValue("email"),
+
+        "Téléphone : " + getValue("Telephone"),
+
+        "",
+
+        "MON PROJET",
+
+        ""
+
+    ];
+
+    if(isStarter){
+
+        const estimate = calculate();
+
+        lines.push(
+
+            "Offre : EAH Starter",
+
+            "Nombre de cartes : " + estimate.quantity,
+
+            "Options : " +
+                (estimate.options.join(", ") || "Aucune"),
+
+            "Prix des cartes : " +
+                estimate.base + " EUR",
+
+            "Prix des options : " +
+                estimate.extra + " EUR",
+
+            "Estimation totale : " +
+                estimate.total + " EUR",
+
+            "",
+
+            "Informations complémentaires :",
+
+            getValue("Informations complementaires")
+
+        );
+
+    }else{
+
+        lines.push(
+
+            "Offre souhaitée : " +
+                getValue("Offre souhaitee"),
+
+            "",
+
+            "Description du projet :",
+
+            getValue("Description du projet")
+
+        );
+
+    }
+
+    const file = form.querySelector(".logo-input").files[0];
+
+    lines.push("");
+
+    if(file){
+
+        lines.push(
+
+            "Logo à joindre manuellement : " + file.name
+
+        );
+
+    }else{
+
+        lines.push("Aucun logo sélectionné.");
+
+    }
+
+    lines.push(
+
+        "",
+
+        "J'ai pris connaissance de la politique de confidentialité.",
+
+        "",
+
+        "Cordialement,",
+
+        getValue("Nom et prenom")
+
+    );
+
+    const subject = isStarter
+
+        ? "EAH CONFORMITÉ | Demande Starter"
+
+        : "EAH CONFORMITÉ | Demande de devis";
+
+    const mailto =
+
+        "mailto:" + CONFIG.EMAIL +
+
+        "?subject=" + encodeURIComponent(subject) +
+
+        "&body=" + encodeURIComponent(
+            lines.join("\r\n")
+        );
+
+    /*
+       Certains logiciels de messagerie imposent
+       une longueur maximale aux liens mailto.
+
+       En cas de texte très long, proposer
+       une copie du message plutôt que de perdre
+       des informations.
+    */
+
+    if(mailto.length > 1800){
+
+        const copyMessage = lines.join("\n");
+
+        if(navigator.clipboard && window.isSecureContext){
+
+            navigator.clipboard.writeText(copyMessage)
+
+                .then(() => {
+
+                    showStatus(
+
+                        form,
+
+                        "Votre demande a été copiée. " +
+                        "Collez-la dans votre messagerie, " +
+                        "ajoutez votre logo si nécessaire " +
+                        "et envoyez-la à " + CONFIG.EMAIL + ".",
+
+                        "loading"
+
+                    );
+
+                    window.location.href =
+
+                        "mailto:" + CONFIG.EMAIL +
+
+                        "?subject=" +
+
+                        encodeURIComponent(subject);
+
+                })
+
+                .catch(() => {
+
+                    showStatus(
+
+                        form,
+
+                        "Votre message est trop long pour " +
+                        "être ouvert automatiquement. " +
+                        "Contactez-nous directement à " +
+                        CONFIG.EMAIL + ".",
+
+                        "error"
+
+                    );
+
+                });
+
+        }else{
 
             showStatus(
 
                 form,
 
-                "Le service de formulaires est momentanément " +
-
-                "indisponible. Contact : " + CONFIG.EMAIL,
+                "Votre message est trop long pour " +
+                "être ouvert automatiquement. " +
+                "Contactez-nous directement à " +
+                CONFIG.EMAIL + ".",
 
                 "error"
 
             );
 
-            setBusy(form,false);
-
-        });
+        }
 
         return;
 
     }
 
-    try{
+    showStatus(
 
-        forminitClient = new window.Forminit();
+        form,
 
-        forms.forEach(form => {
+        "Votre e-mail a été préparé. " +
+        "Vérifiez votre messagerie, ajoutez votre logo " +
+        "si nécessaire, puis appuyez sur Envoyer. " +
+        "Votre demande n'est pas encore transmise.",
 
-            setBusy(form,false);
+        "loading"
+
+    );
+
+    window.location.href = mailto;
+
+}
+
+document.querySelectorAll("[data-mail-fallback]")
+    .forEach(button => {
+
+        button.addEventListener("click",() => {
+
+            const form = button.closest("form");
+
+            if(form){
+
+                prepareEmailFallback(form);
+
+            }
 
         });
 
-    }catch(error){
+    });
 
-        forms.forEach(form => {
+/* =========================================
+   RÉINITIALISATION DU BOUTON AU RETOUR
 
-            showStatus(
+   Les informations saisies ne sont pas
+   effacées automatiquement.
 
-                form,
+   Aucun stockage local de données clients.
+========================================= */
 
-                "Impossible de charger le service d'envoi.",
+window.addEventListener("pageshow",() => {
 
-                "error"
+    forms.forEach(form => {
 
-            );
+        setBusy(form,false);
 
-            setBusy(form,false);
+        if(form.querySelector(".form-status")
+            .classList.contains("loading")){
 
-        });
+            showStatus(form,"","");
 
-    }
+        }
+
+    });
+
+    calculate();
 
 });
+
+/* Activation du formulaire Starter
+   après initialisation du configurateur. */
+
+document.querySelector("#starterForm .submit-btn")
+    .disabled = false;
 
 /* =========================================
    FIN DU CODE EAH CONFORMITÉ
