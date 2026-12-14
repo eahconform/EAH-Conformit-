@@ -1,17 +1,18 @@
- 
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#243D30">
+<meta name="theme-color" content="#182D23">
 
-<title>EAH Conformité — Consulting digital, marketing et communication</title>
+<title>EAH Conformité — Consulting, Digital & Communication</title>
 
-<meta name="description" content="EAH Conformité accompagne les entreprises dans leur développement digital : consulting, sites internet, e-commerce, marketing, photographie, vidéo, NFC et HACCP. Missions dès 1000 euros par mois.">
+<meta name="description" content="EAH Conformité, votre partenaire digital. Consulting, développement informatique, marketing, audiovisuel, communication et solutions NFC. Missions à partir de 1 000 euros par mois.">
 
-<meta property="og:title" content="EAH Conformité — Développement digital & Consulting">
-<meta property="og:description" content="Six expertises. Un seul partenaire. Développons le potentiel de votre entreprise.">
+<meta property="og:title" content="EAH Conformité — Votre ambition. Notre expertise.">
+<meta property="og:description" content="Six compétences. Un seul partenaire. Développons le potentiel de votre entreprise.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eah-conformit.pages.dev/">
 <meta property="og:image" content="https://eah-conformit.pages.dev/logo-EAH.jpg">
@@ -22,77 +23,78 @@
 <style>
 
 /* =========================================
-   EAH CONFORMITÉ — DESIGN PREMIUM
+   EAH CONFORMITÉ — SIGNATURE PREMIUM
 ========================================= */
 
 :root{
     --green:#243D30;
-    --green-dark:#14271E;
-    --green-light:#3D5948;
+    --dark:#14271E;
+    --deep:#102019;
+    --olive:#48604B;
     --gold:#C7AF81;
-    --gold-light:#E1D2B3;
-    --beige:#EDE5D6;
-    --pearl:#F8F6F0;
-    --white:#FFFFFF;
-    --ink:#23352A;
-    --muted:#69766C;
-    --line:#DCDDD2;
-    --radius:22px;
-    --shadow:0 15px 40px rgba(27,48,36,.07);
+    --champagne:#DFCCAA;
+    --beige:#E9E0D0;
+    --pearl:#F7F4ED;
+    --paper:#FFFCF6;
+    --ink:#233A2D;
+    --muted:#66746A;
+    --line:#DAD4C8;
+    --radius:16px;
+    --shadow:0 18px 50px rgba(20,39,30,.07);
 }
 
 *{box-sizing:border-box}
 
 html{
     scroll-behavior:smooth;
-    scroll-padding-top:100px;
+    scroll-padding-top:95px;
 }
 
 body{
     margin:0;
-    font-family:Arial,Helvetica,sans-serif;
     background:var(--pearl);
     color:var(--ink);
+    font-family:Arial,Helvetica,sans-serif;
     line-height:1.7;
     -webkit-font-smoothing:antialiased;
 }
 
 a{color:inherit;text-decoration:none}
-button,input,textarea,select{font:inherit}
-button{cursor:pointer}
 img{display:block;max-width:100%}
 video{display:block;width:100%}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
 
 h1,h2,h3,p{margin-top:0}
 
 h1,h2,h3{
     font-family:Georgia,"Times New Roman",serif;
-    font-weight:500;
-    line-height:1.13;
+    font-weight:400;
+    line-height:1.12;
 }
 
 h1{
-    font-size:clamp(45px,6.2vw,86px);
-    letter-spacing:-2.8px;
+    font-size:clamp(48px,6.6vw,96px);
+    letter-spacing:-3px;
     margin-bottom:25px;
 }
 
 h2{
-    font-size:clamp(34px,4.5vw,57px);
-    letter-spacing:-1.6px;
-    margin-bottom:20px;
+    font-size:clamp(36px,4.7vw,62px);
+    letter-spacing:-1.8px;
+    margin-bottom:24px;
 }
 
 h3{
-    font-size:27px;
-    margin-bottom:14px;
+    font-size:28px;
+    letter-spacing:-.6px;
+    margin-bottom:16px;
 }
 
 p{color:var(--muted)}
-strong{font-weight:700}
 
 .wrap{
-    width:min(1250px,calc(100% - 48px));
+    width:min(1250px,calc(100% - 60px));
     margin:auto;
 }
 
@@ -100,28 +102,32 @@ strong{font-weight:700}
 .pearl{background:var(--pearl)}
 .beige{background:var(--beige)}
 .green{background:var(--green)}
-.green h2,.green h3{color:var(--white)}
-.green p{color:#D2DCD3}
+.green h2,.green h3{color:var(--pearl)}
+.green p{color:#D2DCD2}
 
 .eyebrow{
     display:block;
-    color:#8B7349;
-    text-transform:uppercase;
-    letter-spacing:2.2px;
-    font-size:11px;
+    font-size:10px;
     font-weight:700;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:#826A42;
     margin-bottom:20px;
 }
 
-.light{color:var(--gold-light)}
+.eyebrow.light{color:var(--champagne)}
 
 .intro{
     max-width:790px;
-    margin-bottom:42px;
+    margin-bottom:45px;
 }
 
 .intro p{font-size:17px}
-.center{text-align:center;margin-inline:auto}
+
+.center{
+    text-align:center;
+    margin-inline:auto;
+}
 
 .grid2,.grid3,.grid4{
     display:grid;
@@ -133,10 +139,10 @@ strong{font-weight:700}
 .grid4{grid-template-columns:repeat(4,minmax(0,1fr))}
 
 .panel{
-    background:#FFFEFA;
+    background:var(--paper);
     border:1px solid var(--line);
     border-radius:var(--radius);
-    padding:30px;
+    padding:32px;
     box-shadow:var(--shadow);
 }
 
@@ -147,146 +153,154 @@ strong{font-weight:700}
     align-items:center;
     flex-wrap:wrap;
     gap:12px;
-    margin-top:26px;
+    margin-top:25px;
 }
 
 .btn{
     display:inline-flex;
     align-items:center;
     justify-content:center;
-    gap:8px;
-    background:var(--green);
+    gap:10px;
+    padding:14px 23px;
+    border-radius:6px;
     border:1px solid var(--green);
+    background:var(--green);
     color:white;
-    padding:13px 22px;
-    border-radius:9px;
-    font-size:13px;
+    font-size:12px;
     font-weight:700;
-    transition:.2s ease;
+    transition:background .25s,transform .25s;
 }
 
 .btn:hover{
-    background:var(--green-light);
+    background:var(--olive);
     transform:translateY(-2px);
 }
 
 .btn.gold{
-    color:var(--green-dark);
-    background:var(--gold-light);
-    border-color:var(--gold-light);
+    color:var(--dark);
+    background:var(--champagne);
+    border-color:var(--champagne);
 }
 
-.btn.gold:hover{background:#F0E2C7}
+.btn.gold:hover{background:#F1E2C7}
 
 .btn.outline{
-    color:var(--green);
     background:transparent;
-    border-color:#A9B2A7;
+    color:var(--green);
+    border-color:#AAB4A8;
 }
 
 .btn.outline:hover{background:#E4E9E0}
 
 .btn.light-outline{
-    color:#FFF;
-    border-color:#FFFFFF66;
     background:transparent;
+    color:#F4EFE4;
+    border-color:#FFFFFF44;
 }
 
-.btn.light-outline:hover{background:#FFFFFF12}
+.btn.light-outline:hover{background:#FFFFFF13}
+
+button:disabled{
+    opacity:.5;
+    cursor:not-allowed;
+}
 
 :focus-visible{
-    outline:3px solid #AD8545;
+    outline:3px solid #B89558;
     outline-offset:4px;
 }
 
 .features{
     list-style:none;
     padding:0;
-    margin:22px 0;
+    margin:24px 0;
 }
 
 .features li{
     position:relative;
-    padding:9px 0 9px 25px;
-    border-bottom:1px solid #DCDDD255;
+    padding:10px 0 10px 25px;
+    border-bottom:1px solid #9DAB9B24;
+    font-size:14px;
 }
 
 .features li::before{
     content:"✓";
-    color:#8F794E;
+    color:#92794B;
     position:absolute;
     left:0;
     font-weight:bold;
 }
 
 .note{
-    font-size:12px;
     color:var(--muted);
-}
-
-.tag{
-    display:inline-block;
-    font-size:10px;
-    letter-spacing:1px;
-    padding:6px 11px;
-    border-radius:30px;
-    color:var(--green);
-    background:#E4E9DF;
-    text-transform:uppercase;
-    font-weight:700;
+    font-size:12px;
 }
 
 .price{
     font-family:Georgia,serif;
-    font-size:clamp(38px,5vw,55px);
+    font-size:clamp(38px,5vw,58px);
     letter-spacing:-2px;
     line-height:1.2;
-    margin:20px 0;
+    margin:22px 0;
 }
 
 .price small{
-    font:13px Arial,sans-serif;
+    font:12px Arial,sans-serif;
     letter-spacing:0;
 }
 
+.tag{
+    display:inline-block;
+    width:fit-content;
+    padding:5px 12px;
+    border:1px solid #C9CDBF;
+    border-radius:30px;
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-weight:bold;
+}
+
+[hidden]{display:none!important}
+
 /* =========================================
-   NAVIGATION
+   NAVIGATION PREMIUM
 ========================================= */
 
 header{
-    background:var(--green);
+    background:var(--dark);
     color:white;
     position:sticky;
     top:0;
     z-index:100;
-    border-bottom:1px solid #FFFFFF18;
+    border-bottom:1px solid #FFFFFF15;
 }
 
 .nav{
+    min-height:86px;
     display:flex;
     align-items:center;
     justify-content:space-between;
-    min-height:82px;
-    gap:20px;
+    gap:25px;
 }
 
 .brand{
     display:flex;
     align-items:center;
-    gap:12px;
+    gap:13px;
     flex-shrink:0;
 }
 
 .brand-logo{
-    width:55px;
-    height:55px;
+    width:53px;
+    height:53px;
     object-fit:contain;
-    border-radius:8px;
-    background:#F8F5EC;
+    border-radius:7px;
+    background:var(--pearl);
 }
 
 .brand-name{
-    color:var(--gold-light);
+    color:var(--champagne);
     font-family:Georgia,serif;
     font-size:29px;
     line-height:1;
@@ -295,9 +309,9 @@ header{
 
 .brand-name small{
     display:block;
+    margin-top:8px;
     font:9px Arial,sans-serif;
-    letter-spacing:2.6px;
-    margin-top:7px;
+    letter-spacing:2.4px;
 }
 
 .navlinks{
@@ -307,238 +321,304 @@ header{
     font-size:12px;
 }
 
-.navlinks a:hover{color:var(--gold-light)}
-.navlinks a.btn:hover{color:var(--green)}
+.navlinks a:hover{color:var(--champagne)}
+.navlinks a.gold:hover{color:var(--dark)}
 
 .menu{
     display:none;
-    color:white;
     background:transparent;
+    color:var(--champagne);
     border:1px solid #FFFFFF44;
     padding:9px 13px;
-    border-radius:8px;
+    border-radius:6px;
 }
 
 /* =========================================
-   ACCUEIL
+   ACCUEIL — SIGNATURE EAH
 ========================================= */
 
 .hero{
+    position:relative;
     background:
-        radial-gradient(ellipse at 90% 15%,
-        #48634D 0%,transparent 55%),
-        var(--green-dark);
-    color:white;
-    padding:95px 0 90px;
+        radial-gradient(ellipse at 94% 5%,
+        #48624B 0%,transparent 55%),
+        var(--dark);
+    color:var(--pearl);
+    padding:110px 0 100px;
     overflow:hidden;
 }
 
 .hero-grid{
     display:grid;
-    grid-template-columns:1.15fr .85fr;
+    grid-template-columns:1.2fr .8fr;
     align-items:center;
-    gap:65px;
+    gap:70px;
+    position:relative;
+    z-index:1;
 }
 
 .hero h1 em{
-    color:var(--gold-light);
+    color:var(--champagne);
     font-weight:400;
 }
 
 .hero p{
-    color:#D6E0D7;
-    font-size:18px;
+    color:#CEDBCF;
     max-width:650px;
+    font-size:17px;
 }
 
-.slogan{
+.hero .slogan{
     font-family:Georgia,serif;
-    color:var(--gold-light)!important;
-    font-size:23px!important;
+    font-size:25px;
+    color:var(--champagne);
 }
 
 .hero-note{
-    color:#C2CEC3;
-    font-size:12px;
     margin-top:25px;
-}
-
-.stage{
-    background:#FFFFFF0A;
-    border:1px solid #FFFFFF22;
-    border-radius:30px;
-    padding:28px;
-    position:relative;
-}
-
-.stage-label{
-    color:var(--gold-light);
-    font-size:11px;
-    text-transform:uppercase;
-    letter-spacing:2px;
-}
-
-.dashboard{
-    background:var(--pearl);
-    border:1px solid #F3E9D1;
-    border-radius:20px;
-    color:var(--green);
-    padding:25px;
-    margin-top:22px;
-    box-shadow:0 30px 60px #00000028;
-}
-
-.dashboard h3{color:var(--green)}
-
-.dashboard-line{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:10px;
-    padding:14px;
-    margin:9px 0;
-    background:#E8EBE1;
-    border-radius:9px;
     font-size:12px;
-    font-weight:700;
+    color:#CDD6CA;
 }
 
-.dashboard-line span{color:#90784E}
+.hero-stage{
+    position:relative;
+    padding:30px;
+    background:#FFFFFF07;
+    border:1px solid #FFFFFF22;
+    border-radius:22px;
+}
 
-.nfc-card{
-    width:min(235px,88%);
+.folio{
+    background:
+        linear-gradient(140deg,#F1EBDE,#DDD0B6);
+    color:var(--green);
+    padding:30px;
+    border:1px solid #F3E9D1;
+    border-radius:13px;
+    box-shadow:0 28px 65px #00000033;
+    transform:rotate(-2deg);
+}
+
+.folio h3{
+    font-size:43px;
+    color:var(--green);
+    margin-bottom:25px;
+}
+
+.folio-line{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    padding:15px 0;
+    border-top:1px solid #A7AA9466;
+    font-size:13px;
+}
+
+.folio-line span{
+    color:#877046;
+    font-family:Georgia,serif;
+    font-size:16px;
+}
+
+.folio-footer{
+    margin-top:20px;
+    font-size:10px;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+}
+
+.signature-card{
+    width:235px;
+    max-width:85%;
     aspect-ratio:1.586;
-    margin:22px auto 0;
-    background:linear-gradient(135deg,#3C5442,#172D22);
-    color:var(--gold-light);
-    padding:19px;
+    background:linear-gradient(130deg,#3C5543,#172C22);
+    color:var(--champagne);
+    padding:20px;
     border-radius:12px;
-    box-shadow:0 15px 30px #00000033;
+    box-shadow:0 18px 40px #00000035;
+    transform:rotate(5deg);
     display:flex;
     flex-direction:column;
     justify-content:space-between;
-    transform:rotate(-5deg);
+    margin:24px auto 0;
 }
 
-.nfc-card strong{
-    font-family:Georgia,serif;
-    font-size:38px;
+.signature-card strong{
+    font:40px Georgia,serif;
     letter-spacing:3px;
+}
+
+.signature-card small{
+    font-size:9px;
+    letter-spacing:1.2px;
 }
 
 .card-top{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    font-size:9px;
-}
-
-.nfc-card small{
-    font-size:9px;
-    letter-spacing:1px;
 }
 
 .strip{
     background:var(--green);
-    color:var(--gold-light);
-    padding:25px 0;
+    color:var(--champagne);
+    padding:24px 0;
+    border-top:1px solid #FFFFFF10;
 }
 
 .strip .wrap{
     display:grid;
     grid-template-columns:repeat(4,1fr);
-    gap:18px;
-    font-size:12px;
+    gap:15px;
     text-align:center;
+    font-size:12px;
 }
 
 /* =========================================
-   EXPERTISES
+   SIX COMPÉTENCES
 ========================================= */
 
 .expertise{
     display:flex;
     flex-direction:column;
-    min-height:300px;
-    transition:.25s;
+    min-height:310px;
+    transition:transform .25s,border .25s;
 }
 
 .expertise:hover{
-    transform:translateY(-4px);
+    transform:translateY(-5px);
     border-color:var(--gold);
 }
 
-.expertise-icon{
-    width:54px;
-    height:54px;
-    background:#E8EBE0;
-    display:grid;
-    place-items:center;
-    color:var(--green);
-    border-radius:15px;
-    font-size:16px;
-    font-weight:700;
-    margin-bottom:24px;
+.expertise-symbol{
+    font-family:Georgia,serif;
+    font-size:25px;
+    letter-spacing:1px;
+    color:#92794C;
+    padding-bottom:18px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:22px;
 }
 
-.expertise .eyebrow{margin-bottom:10px}
-.expertise p{font-size:14px}
+.expertise .eyebrow{
+    margin-bottom:12px;
+    letter-spacing:1.7px;
+}
+
+.expertise p{
+    font-size:14px;
+    line-height:1.8;
+}
 
 .expertise a{
-    font-weight:700;
-    font-size:12px;
     margin-top:auto;
-    padding-top:12px;
+    padding-top:14px;
+    font-size:12px;
+    font-weight:bold;
 }
+
+.expertise a:hover{text-decoration:underline}
 
 /* =========================================
    CONSULTING
 ========================================= */
 
-.consulting-grid{align-items:stretch}
-
 .offer{
     display:flex;
     flex-direction:column;
-    padding:36px;
+    padding:38px;
 }
 
-.offer .actions{margin-top:auto}
+.offer h3{
+    margin-top:20px;
+    font-size:34px;
+}
+
+.offer .actions{
+    margin-top:auto;
+    padding-top:15px;
+}
 
 .offer-premium{
     background:var(--green);
+    color:var(--pearl);
     border-color:var(--green);
-    color:var(--white);
 }
 
-.offer-premium h3{color:var(--gold-light)}
-.offer-premium p,.offer-premium .note{
-    color:#D6DED5;
+.offer-premium h3,
+.offer-premium .price{
+    color:var(--champagne);
 }
 
-.offer-premium .features li::before{
-    color:var(--gold-light);
-}
-
-.offer-premium .price{color:var(--gold-light)}
-
-.offer-premium .tag{
-    background:#FFFFFF15;
-    color:var(--gold-light);
+.offer-premium p,
+.offer-premium .note{
+    color:#D1DCD0;
 }
 
 .offer-premium .features li{
-    border-color:#FFFFFF1A;
+    border-color:#FFFFFF18;
 }
 
-.assurance{
-    margin-top:24px;
-    padding:23px;
-    border:1px solid #CBBDA6;
-    border-radius:14px;
+.offer-premium .features li::before{
+    color:var(--champagne);
+}
+
+.offer-premium .tag{
+    border-color:#FFFFFF44;
+    color:var(--champagne);
+}
+
+.commitments{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    margin-top:30px;
+}
+
+.commitment{
+    border-top:1px solid #B8AD98;
+    padding:22px 8px;
     text-align:center;
-    font-size:14px;
-    background:#FFFFFF44;
+    font-size:13px;
+}
+
+/* =========================================
+   ENGAGEMENT EAH
+========================================= */
+
+.guarantee{
+    background:
+        radial-gradient(ellipse at 50% 0%,
+        #E8D9BC,transparent 70%),
+        #CDBA95;
+    padding:65px 0;
+    text-align:center;
+}
+
+.guarantee h2{
+    font-size:clamp(34px,5.8vw,72px);
+    max-width:1050px;
+    margin:0 auto 20px;
+}
+
+.guarantee h2 em{
+    font-weight:400;
+}
+
+.guarantee p{
+    max-width:820px;
+    margin:0 auto;
+    font-size:12px;
+    color:#34463A;
+}
+
+.guarantee a{
+    display:inline-block;
+    text-decoration:underline;
+    font-size:12px;
+    font-weight:bold;
+    margin-top:15px;
 }
 
 /* =========================================
@@ -546,18 +626,6 @@ header{
 ========================================= */
 
 .audit-grid{align-items:start}
-
-.audit-box{
-    background:var(--green);
-    border-radius:24px;
-    padding:35px;
-    color:white;
-}
-
-.audit-box h3{color:var(--gold-light)}
-.audit-box p{color:#D4DED4}
-.audit-box .features li{border-color:#FFFFFF1C}
-.audit-box .features li::before{color:var(--gold)}
 
 .audit-item{
     padding:20px 0;
@@ -568,163 +636,251 @@ header{
 
 .audit-item strong{
     display:block;
+    margin-bottom:6px;
     font-size:16px;
-    margin-bottom:5px;
 }
 
-.audit-item p{margin:0;font-size:14px}
+.audit-item p{
+    margin:0;
+    font-size:14px;
+}
+
+.audit-box{
+    background:var(--green);
+    border-radius:18px;
+    color:var(--pearl);
+    padding:36px;
+}
+
+.audit-box h3{
+    color:var(--champagne);
+    font-size:34px;
+}
+
+.audit-box p{color:#D0DACF}
+
+.audit-box .features li{
+    border-color:#FFFFFF19;
+}
+
+.audit-box .features li::before{
+    color:var(--champagne);
+}
 
 /* =========================================
-   DÉROULEMENT DES MISSIONS
+   DÉROULEMENT D'UNE MISSION
 ========================================= */
 
 .timeline{
-    max-width:1000px;
+    max-width:950px;
     margin:auto;
 }
 
 .timeline-item{
     display:grid;
-    grid-template-columns:60px 1fr;
-    gap:24px;
+    grid-template-columns:62px 1fr;
+    gap:25px;
     position:relative;
-    padding-bottom:28px;
+    padding-bottom:25px;
 }
 
 .timeline-item:not(:last-child)::before{
     content:"";
     position:absolute;
-    left:29px;
-    top:55px;
+    left:30px;
+    top:58px;
     bottom:0;
-    width:2px;
-    background:#C2CBBE;
+    width:1px;
+    background:#B7B6A2;
 }
 
 .timeline-number{
-    width:60px;
-    height:60px;
+    width:62px;
+    height:62px;
+    background:var(--green);
+    color:var(--champagne);
+    border-radius:50%;
     display:grid;
     place-items:center;
-    border-radius:50%;
-    color:var(--gold-light);
-    background:var(--green);
-    font-family:Georgia,serif;
-    font-size:22px;
+    font:23px Georgia,serif;
     z-index:1;
 }
 
 .timeline-content{
-    background:#FFFEFA;
+    background:var(--paper);
     border:1px solid var(--line);
-    border-radius:16px;
-    padding:24px;
+    border-radius:12px;
+    padding:25px;
 }
 
-.timeline-content h3{font-size:23px}
+.timeline-content .eyebrow{
+    margin-bottom:10px;
+}
+
+.timeline-content h3{font-size:26px}
 .timeline-content p{margin-bottom:0}
 
 /* =========================================
-   SECTEURS
+   PORTFOLIO — VISUELS CLIQUABLES
 ========================================= */
 
-.sector{
+.project{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:14px;
     overflow:hidden;
-    padding:0;
+    display:flex;
+    flex-direction:column;
+    transition:transform .25s,box-shadow .25s;
 }
 
-.sector-visual{
-    height:190px;
-    background:var(--green-light);
-    color:var(--gold-light);
+.project:hover{
+    transform:translateY(-4px);
+    box-shadow:0 20px 35px #243D3015;
+}
+
+.project-visual{
+    display:block;
     position:relative;
-    display:grid;
-    place-items:center;
-    font:25px Georgia,serif;
+    overflow:hidden;
+    aspect-ratio:16/11;
+    background:var(--olive);
+    color:var(--champagne);
 }
 
-.sector-visual img{
+.project-visual img{
     width:100%;
     height:100%;
     object-fit:cover;
     position:absolute;
     inset:0;
+    transition:transform .5s;
 }
 
-.sector-body{padding:25px}
-.sector-body h3{font-size:25px}
-.sector-body p{font-size:14px}
-
-/* =========================================
-   STUDIO
-========================================= */
-
-.studio-grid{align-items:center}
-
-.studio-video{
-    background:#13231B;
-    overflow:hidden;
-    border-radius:20px;
-    border:1px solid #FFFFFF22;
+.project-visual:hover img{
+    transform:scale(1.055);
 }
 
-.studio-video video{
-    aspect-ratio:16/9;
-    background:#13231B;
+.project-fallback{
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:linear-gradient(135deg,#4F6951,#162D21);
+    font:30px Georgia,serif;
+    text-align:center;
 }
 
-.studio-caption{padding:20px;color:var(--gold-light)}
-
-.equipment{
-    padding:24px;
-    border:1px solid #FFFFFF22;
-    border-radius:14px;
-    background:#FFFFFF07;
+.project-overlay{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+    background:linear-gradient(transparent,#102019DE);
+    padding:35px 18px 17px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    font-size:12px;
+    font-weight:bold;
 }
 
-.equipment strong{
-    color:var(--gold-light);
+.project-arrow{
+    width:34px;
+    height:34px;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    background:#FFFFFF20;
+    border:1px solid #FFFFFF66;
+    font-size:17px;
+}
+
+.project-body{
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+}
+
+.project-body .eyebrow{margin-bottom:12px}
+
+.project-body h3{
+    font-size:28px;
+    margin-bottom:13px;
+}
+
+.project-body p{font-size:14px}
+
+.project-body a{
+    margin-top:auto;
+    padding-top:15px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.project-body a:hover{text-decoration:underline}
+
+.project-status{
     display:block;
-    margin-bottom:8px;
-}
-
-.equipment p{
-    font-size:13px;
-    margin:0;
+    font-size:11px;
+    color:var(--muted);
 }
 
 /* =========================================
-   PRESTATIONS NFC
+   AUDIOVISUEL
 ========================================= */
 
-.solution-card{
-    padding:30px;
-    border-radius:20px;
-    border:1px solid var(--line);
-    background:#FFFEFA;
+.video-frame{
+    max-width:1050px;
+    margin:auto;
+    background:var(--deep);
+    border:1px solid #FFFFFF30;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 25px 60px #10201940;
 }
 
-.solution-card h3{font-size:28px}
+.video-frame video{
+    aspect-ratio:16/9;
+    object-fit:contain;
+    background:var(--deep);
+}
+
+/* =========================================
+   SOLUTIONS NFC
+========================================= */
+
+.solution{
+    display:flex;
+    flex-direction:column;
+}
+
+.solution .actions{margin-top:auto}
 
 .pack{
     display:flex;
     align-items:center;
-    gap:12px;
-    padding:14px;
-    margin:9px 0;
+    gap:14px;
+    padding:15px;
     border:1px solid var(--line);
-    border-radius:10px;
+    border-radius:9px;
+    margin:10px 0;
     cursor:pointer;
 }
 
 .pack:has(input:checked){
-    background:#E5EBE1;
-    border-color:var(--green-light);
+    background:#E4EAE0;
+    border-color:var(--green);
 }
 
 .pack b{margin-left:auto}
 
-input[type=radio],input[type=checkbox]{
+input[type=radio],
+input[type=checkbox]{
     accent-color:var(--green);
     width:18px;
     height:18px;
@@ -733,146 +889,80 @@ input[type=radio],input[type=checkbox]{
 
 .option{
     display:flex;
-    align-items:center;
     gap:10px;
-    padding:7px 0;
+    align-items:center;
+    padding:8px 0;
     cursor:pointer;
 }
 
 .total{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
     background:var(--green);
+    border-radius:10px;
     color:white;
     padding:20px;
-    border-radius:12px;
-    margin-top:20px;
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
 .total strong{
-    color:var(--gold-light);
     font-family:Georgia,serif;
-    font-size:34px;
+    font-size:35px;
+    color:var(--champagne);
 }
 
-/* =========================================
-   PORTFOLIO
-========================================= */
-
-.project{
-    padding:0;
-    overflow:hidden;
+.demo-line{
+    background:#E7EBE2;
+    padding:15px;
+    border-radius:8px;
+    margin:9px 0;
     display:flex;
-    flex-direction:column;
-}
-
-.project-image{
-    aspect-ratio:16/10;
-    background:var(--green-light);
-    display:grid;
-    place-items:center;
-    position:relative;
-    color:var(--gold-light);
-    font:25px Georgia,serif;
-}
-
-.project-image img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    position:absolute;
-    inset:0;
-}
-
-.project-body{
-    padding:26px;
-    flex:1;
-    display:flex;
-    flex-direction:column;
-}
-
-.project-body h3{margin-top:12px}
-.project-body p{font-size:14px}
-
-.project-body a{
+    justify-content:space-between;
+    gap:10px;
     font-size:13px;
-    font-weight:bold;
-    margin-top:auto;
-    padding-top:12px;
 }
 
-.project-body a:hover{text-decoration:underline}
+.demo-line span{color:#92794B}
 
 /* =========================================
-   À PROPOS
-========================================= */
-
-.about-visual{
-    background:var(--green);
-    color:var(--gold-light);
-    border-radius:25px;
-    min-height:300px;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    padding:35px;
-    text-align:center;
-}
-
-.about-visual img{
-    width:125px;
-    height:125px;
-    object-fit:contain;
-    background:var(--pearl);
-    border-radius:18px;
-    margin-bottom:25px;
-}
-
-.about-visual h3{
-    color:var(--gold-light);
-    margin-bottom:8px;
-}
-
-/* =========================================
-   FORMULAIRE
+   CONTACT
 ========================================= */
 
 .contact-grid{align-items:start}
 
 .contact-copy{
-    padding:20px 0;
+    padding:15px 0;
 }
 
-.contact-copy a{
-    overflow-wrap:anywhere;
-}
+.contact-copy a{overflow-wrap:anywhere}
 
 .form-grid{
     display:grid;
     grid-template-columns:1fr 1fr;
-    gap:16px;
+    gap:15px;
 }
 
 .field{
     display:block;
-    margin-bottom:16px;
     font-size:12px;
     font-weight:700;
+    margin-bottom:16px;
 }
 
-.field input,.field select,.field textarea{
+.field input,
+.field select,
+.field textarea{
     display:block;
     width:100%;
-    padding:13px;
     margin-top:7px;
-    border:1px solid #C9D0C6;
-    border-radius:8px;
-    background:#FFF;
-    color:var(--ink);
+    border:1px solid #C7CFC4;
+    border-radius:7px;
+    padding:13px;
     font-size:16px;
     font-weight:400;
+    color:var(--ink);
+    background:white;
 }
 
 textarea{
@@ -883,30 +973,33 @@ textarea{
 .consent{
     display:flex;
     align-items:flex-start;
-    gap:9px;
-    margin:18px 0;
+    gap:10px;
     font-size:12px;
+    margin:18px 0;
 }
 
+.consent a{text-decoration:underline}
+
 .form-status{
-    margin:12px 0;
     font-size:13px;
-    color:var(--green);
+    margin-top:14px;
 }
 
 .email-preview{
-    background:#E9EEE6;
-    border-radius:12px;
-    padding:18px;
-    margin-top:18px;
+    background:#E6ECE2;
+    border:1px solid #D0DACD;
+    border-radius:10px;
+    padding:20px;
+    margin-top:20px;
 }
 
 .email-preview textarea{
     width:100%;
-    min-height:180px;
-    padding:12px;
+    min-height:210px;
+    padding:13px;
     border:1px solid var(--line);
-    border-radius:8px;
+    border-radius:7px;
+    font-size:14px;
 }
 
 /* =========================================
@@ -914,29 +1007,29 @@ textarea{
 ========================================= */
 
 details{
-    background:#FFFEFA;
+    background:var(--paper);
     border:1px solid var(--line);
-    border-radius:13px;
+    border-radius:10px;
+    padding:22px;
     margin:12px 0;
-    padding:20px;
 }
 
 summary{
-    font-weight:700;
+    font-weight:bold;
     cursor:pointer;
 }
 
 details p{
-    margin:15px 0 0;
     font-size:14px;
+    margin:15px 0 0;
 }
 
-.legal{padding:55px 0}
+.legal{padding:65px 0}
 
 footer{
-    background:var(--green-dark);
-    color:#D3DDCF;
-    padding:40px 0;
+    background:var(--deep);
+    color:#D4DCCE;
+    padding:42px 0;
     font-size:12px;
 }
 
@@ -944,30 +1037,35 @@ footer{
     display:flex;
     justify-content:space-between;
     align-items:flex-start;
-    gap:25px;
     flex-wrap:wrap;
+    gap:25px;
 }
 
 .footer-links{
     display:flex;
     flex-wrap:wrap;
-    gap:16px;
+    gap:15px;
 }
 
 footer a:hover{text-decoration:underline}
 
-[hidden]{display:none!important}
-
 /* =========================================
-   RESPONSIVE
+   RESPONSIVE TABLETTES ET MOBILES
 ========================================= */
 
-@media(max-width:1050px){
+@media(max-width:1100px){
 
-    .navlinks{gap:12px}
-    .navlinks a{font-size:11px}
-    .hero-grid{gap:30px}
-    .grid4{grid-template-columns:repeat(2,1fr)}
+    .navlinks{
+        gap:13px;
+        font-size:11px;
+    }
+
+    .hero-grid{gap:35px}
+
+    .grid4{
+        grid-template-columns:repeat(2,1fr);
+    }
+
 }
 
 @media(max-width:850px){
@@ -979,49 +1077,67 @@ footer a:hover{text-decoration:underline}
         position:absolute;
         left:0;
         right:0;
-        top:82px;
-        background:var(--green);
-        padding:20px 24px;
-        border-top:1px solid #FFFFFF22;
+        top:86px;
+        background:var(--dark);
+        border-top:1px solid #FFFFFF20;
+        padding:20px;
         flex-direction:column;
         align-items:stretch;
         gap:5px;
-        box-shadow:0 15px 20px #00000018;
     }
 
     .navlinks.open{display:flex}
 
     .navlinks a{
-        padding:11px;
+        padding:12px;
         font-size:14px;
     }
 
-    .hero-grid{grid-template-columns:1fr}
-    .hero{padding:65px 0}
-    .grid3{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero{padding:70px 0}
+
+    .hero-stage{
+        max-width:520px;
+        width:100%;
+        margin:auto;
+    }
+
+    .grid3{
+        grid-template-columns:repeat(2,1fr);
+    }
+
     .section{padding:70px 0}
-    .stage{max-width:550px;width:100%;margin:auto}
 }
 
 @media(max-width:580px){
 
-    .wrap{width:calc(100% - 32px)}
-    .section{padding:55px 0}
+    .wrap{
+        width:calc(100% - 32px);
+    }
+
+    .hero{
+        padding:48px 0;
+    }
 
     h1{
-        font-size:43px;
-        letter-spacing:-1.7px;
+        font-size:45px;
+        letter-spacing:-1.8px;
     }
 
     h2{
-        font-size:34px;
+        font-size:35px;
         letter-spacing:-1px;
     }
 
-    h3{font-size:24px}
+    h3{font-size:25px}
 
-    .hero p{font-size:16px}
-    .hero{padding:45px 0}
+    .hero .slogan{font-size:21px}
+    .hero p{font-size:15px}
+
+    .section{padding:55px 0}
 
     .grid2,.grid3,.grid4,.form-grid{
         grid-template-columns:1fr;
@@ -1031,13 +1147,31 @@ footer a:hover{text-decoration:underline}
         padding:23px;
     }
 
-    .project,.sector{padding:0}
-    .expertise{min-height:0}
+    .expertise{
+        min-height:auto;
+    }
+
+    .hero-stage{
+        padding:18px;
+    }
+
+    .folio{
+        padding:22px;
+    }
+
+    .folio h3{font-size:35px}
 
     .strip .wrap{
         grid-template-columns:1fr 1fr;
         font-size:11px;
     }
+
+    .commitments{
+        grid-template-columns:1fr;
+        gap:0;
+    }
+
+    .commitment{padding:14px}
 
     .actions .btn{width:100%}
 
@@ -1057,13 +1191,19 @@ footer a:hover{text-decoration:underline}
         top:42px;
     }
 
-    .timeline-content{padding:18px}
-    .stage{padding:20px}
-    .dashboard{padding:18px}
+    .timeline-content{padding:19px}
+
+    .timeline-content h3{font-size:23px}
+
+    .project-body{padding:22px}
+
+    .guarantee{padding:45px 0}
 }
 
 @media(prefers-reduced-motion:reduce){
+
     html{scroll-behavior:auto}
+
     *,*::before,*::after{
         transition:none!important;
         animation:none!important;
@@ -1071,6 +1211,7 @@ footer a:hover{text-decoration:underline}
 }
 
 </style>
+
 </head>
 
 <body>
@@ -1088,12 +1229,16 @@ footer a:hover{text-decoration:underline}
         <img class="brand-logo"
              src="logo-EAH.jpg"
              alt="Logo EAH Conformité"
-             width="55" height="55"
+             width="53"
+             height="53"
              onerror="this.hidden=true">
 
         <span class="brand-name">
+
             EAH
+
             <small>CONFORMITÉ</small>
+
         </span>
 
     </a>
@@ -1103,7 +1248,9 @@ footer a:hover{text-decoration:underline}
             type="button"
             aria-expanded="false"
             aria-controls="navlinks">
+
         Menu ☰
+
     </button>
 
     <nav class="navlinks"
@@ -1111,14 +1258,21 @@ footer a:hover{text-decoration:underline}
          aria-label="Navigation principale">
 
         <a href="#expertises">Expertises</a>
+
         <a href="#consulting">Consulting</a>
+
         <a href="#audit">Notre méthode</a>
-        <a href="#studio">Studio</a>
-        <a href="#solutions">Solutions NFC</a>
+
         <a href="#realisations">Réalisations</a>
 
-        <a class="btn gold" href="#contact">
+        <a href="#audiovisuel">Audiovisuel</a>
+
+        <a href="#solutions">Solutions NFC</a>
+
+        <a href="#contact" class="btn gold">
+
             Votre projet ↗
+
         </a>
 
     </nav>
@@ -1140,96 +1294,126 @@ footer a:hover{text-decoration:underline}
     <div>
 
         <span class="eyebrow light">
+
             Consulting · Digital · Marketing · Communication
+
         </span>
 
         <h1>
-            Développons le
-            <em>potentiel</em>
-            de votre entreprise.
+
+            Votre ambition.<br>
+
+            <em>Notre expertise.</em>
+
         </h1>
 
         <p class="slogan">
+
             Le digital. Plus simple. Plus efficace.
+
         </p>
 
         <p>
-            EAH Conformité accompagne les entreprises
-            dans leur développement digital,
-            leur communication et la fidélisation
-            de leur clientèle.
+
+            Développons le potentiel de votre entreprise
+            grâce à des solutions digitales, créatives
+            et connectées entièrement adaptées
+            à votre activité.
+
         </p>
 
         <p>
-            Un interlocuteur unique pour concevoir,
-            produire et déployer des solutions
-            entièrement adaptées à votre activité.
+
+            Un interlocuteur unique, de l'audit
+            à la mise en service de vos outils.
+
         </p>
 
         <div class="actions">
 
             <a class="btn gold" href="#consulting">
+
                 Découvrir nos missions →
+
             </a>
 
             <a class="btn light-outline"
                href="#realisations">
+
                 Voir nos réalisations
+
             </a>
 
         </div>
 
         <div class="hero-note">
-            Consulting dès 1 000 €/mois ·
-            Missions de 1 à 2 mois ·
-            Suivi personnalisé
+
+            Consulting à partir de 1 000 €/mois
+            · Missions de 1 à 2 mois
+            · Suivi personnalisé
+
         </div>
 
     </div>
 
-    <div class="stage">
+    <div class="hero-stage">
 
-        <span class="stage-label">
-            EAH — Développement 360°
-        </span>
-
-        <div class="dashboard">
+        <div class="folio">
 
             <span class="eyebrow">
-                Votre espace de développement
+
+                EAH / Développement 360°
+
             </span>
 
-            <h3>Votre entreprise.</h3>
+            <h3>Votre projet.</h3>
 
-            <div class="dashboard-line">
+            <div class="folio-line">
+
                 Audit & stratégie <span>01</span>
+
             </div>
 
-            <div class="dashboard-line">
-                Site & plateforme <span>02</span>
+            <div class="folio-line">
+
+                Développement digital <span>02</span>
+
             </div>
 
-            <div class="dashboard-line">
-                Marketing & visibilité <span>03</span>
+            <div class="folio-line">
+
+                Marketing & communication <span>03</span>
+
             </div>
 
-            <div class="dashboard-line">
-                Photo & communication <span>04</span>
+            <div class="folio-line">
+
+                Production audiovisuelle <span>04</span>
+
             </div>
 
-            <div class="dashboard-line">
-                NFC & fidélisation <span>05</span>
+            <div class="folio-line">
+
+                Déploiement & autonomie <span>05</span>
+
+            </div>
+
+            <div class="folio-footer">
+
+                Un interlocuteur unique
+
             </div>
 
         </div>
 
-        <div class="nfc-card">
+        <div class="signature-card">
 
             <div class="card-top">
 
-                <span>EAH CONFORMITÉ</span>
+                <small>EAH CONFORMITÉ</small>
 
-                <svg width="26" height="26"
+                <svg width="26"
+                     height="26"
                      viewBox="0 0 32 32"
                      fill="none"
                      stroke="currentColor"
@@ -1261,17 +1445,20 @@ footer a:hover{text-decoration:underline}
 
 <div class="wrap">
 
-    <span>01 — Un interlocuteur unique</span>
-    <span>02 — Solutions sur mesure</span>
+    <span>01 — Solutions sur mesure</span>
+
+    <span>02 — Un partenaire unique</span>
+
     <span>03 — Suivi hebdomadaire</span>
-    <span>04 — Livrables concrets</span>
+
+    <span>04 — Outils clés en main</span>
 
 </div>
 
 </div>
 
 <!-- =========================================
-     NOS SIX EXPERTISES
+     NOS SIX COMPÉTENCES
 ========================================= -->
 
 <section class="section pearl" id="expertises">
@@ -1282,13 +1469,20 @@ footer a:hover{text-decoration:underline}
 
         <span class="eyebrow">Nos expertises</span>
 
-        <h2>Six compétences.<br>Un seul partenaire.</h2>
+        <h2>
+
+            Six compétences.<br>
+
+            Un seul partenaire.
+
+        </h2>
 
         <p>
-            Nous réunissons des compétences techniques,
-            créatives et organisationnelles pour
-            développer votre entreprise et simplifier
-            son environnement numérique.
+
+            Des compétences complémentaires au service
+            de votre développement, de votre visibilité
+            et de votre organisation.
+
         </p>
 
     </div>
@@ -1297,121 +1491,184 @@ footer a:hover{text-decoration:underline}
 
         <article class="panel expertise">
 
-            <div class="expertise-icon">WEB</div>
-            <span class="eyebrow">01 — Informatique</span>
+            <div class="expertise-symbol">WEB</div>
+
+            <span class="eyebrow">
+
+                01 — Informatique
+
+            </span>
 
             <h3>Sites & plateformes</h3>
 
             <p>
-                Sites vitrines, boutiques e-commerce,
-                espaces membres, plateformes sportives,
-                profils clients et solutions personnalisées.
+
+                Sites vitrines, cartes digitales,
+                boutiques e-commerce, catalogues numériques,
+                espaces membres, profils personnalisés,
+                plateformes interactives et solutions
+                informatiques sur mesure.
+
             </p>
 
             <a href="#contact"
-               data-offer="Site internet / plateforme">
-                Développer mon projet →
+               data-offer="Sites et plateformes">
+
+                Développer mon projet ↗
+
             </a>
 
         </article>
 
         <article class="panel expertise">
 
-            <div class="expertise-icon">SEO</div>
-            <span class="eyebrow">02 — Développement</span>
+            <div class="expertise-symbol">SEO</div>
+
+            <span class="eyebrow">
+
+                02 — Développement
+
+            </span>
 
             <h3>Marketing & visibilité</h3>
 
             <p>
-                Référencement naturel, Google Business
-                Profile, visibilité locale, avis clients,
-                stratégies de fidélisation et communication.
+
+                Référencement naturel, visibilité locale,
+                optimisation de votre présence sur Google,
+                avis clients, e-réputation, fidélisation
+                et développement de votre communication.
+
             </p>
 
             <a href="#contact"
-               data-offer="Marketing / référencement">
-                Développer ma visibilité →
+               data-offer="Marketing et référencement">
+
+                Développer ma visibilité ↗
+
             </a>
 
         </article>
 
         <article class="panel expertise">
 
-            <div class="expertise-icon">PRO</div>
-            <span class="eyebrow">03 — Audiovisuel</span>
+            <div class="expertise-symbol">PRO</div>
 
-            <h3>Photographie & vidéo</h3>
+            <span class="eyebrow">
+
+                03 — Création
+
+            </span>
+
+            <h3>Audiovisuel</h3>
 
             <p>
-                Portraits professionnels, photos d'équipe,
-                photographie culinaire, produits,
-                collections, vidéos sportives et
-                présentations à 360°.
+
+                Création de contenus audiovisuels,
+                prises de vue, retouches et montages
+                photo et vidéo, présentation de produits,
+                contenus promotionnels et sportifs.
+
+                Matériel professionnel dédié à la
+                réalisation de vos projets.
+
             </p>
 
-            <a href="#studio">
-                Découvrir notre studio →
+            <a href="#audiovisuel">
+
+                Découvrir nos contenus ↗
+
             </a>
 
         </article>
 
         <article class="panel expertise">
 
-            <div class="expertise-icon">NFC</div>
-            <span class="eyebrow">04 — Innovation</span>
+            <div class="expertise-symbol">NFC</div>
+
+            <span class="eyebrow">
+
+                04 — Innovation
+
+            </span>
 
             <h3>Cartes connectées</h3>
 
             <p>
-                Création, impression et encodage
-                de cartes NFC personnalisées,
-                cartes de visite digitales, fidélité,
-                profils individuels et QR codes.
+
+                Conception, impression et encodage
+                de cartes NFC sur mesure.
+                Cartes de visite digitales individuelles,
+                cartes de fidélité, profils personnalisés,
+                passeports numériques et QR codes interactifs.
+
             </p>
 
             <a href="#solutions">
-                Découvrir nos solutions →
+
+                Découvrir nos solutions ↗
+
             </a>
 
         </article>
 
         <article class="panel expertise">
 
-            <div class="expertise-icon">ART</div>
-            <span class="eyebrow">05 — Création</span>
+            <div class="expertise-symbol">ART</div>
 
-            <h3>Communication graphique</h3>
+            <span class="eyebrow">
+
+                05 — Création
+
+            </span>
+
+            <h3>Communication</h3>
 
             <p>
-                Conception de flyers, affiches,
-                catalogues, menus, supports publicitaires
-                et visuels adaptés à votre identité.
+
+                Conception de flyers, affiches, catalogues,
+                menus, supports promotionnels,
+                identité visuelle et création de contenus
+                adaptés à vos réseaux sociaux.
+
             </p>
 
             <a href="#contact"
-               data-offer="Communication graphique">
-                Créer mes supports →
+               data-offer="Communication">
+
+                Développer ma communication ↗
+
             </a>
 
         </article>
 
         <article class="panel expertise">
 
-            <div class="expertise-icon">HACCP</div>
-            <span class="eyebrow">06 — Organisation</span>
+            <div class="expertise-symbol">GESTION</div>
 
-            <h3>Gestion & conformité</h3>
+            <span class="eyebrow">
+
+                06 — Organisation
+
+            </span>
+
+            <h3>Gestion & administration</h3>
 
             <p>
-                Outils numériques HACCP,
-                relevés de températures, traçabilité,
-                allergènes, nettoyage, autocontrôles
-                et automatisation documentaire.
+
+                Mise à disposition d'outils de gestion
+                et d'administration, tableaux de bord,
+                automatisation des tâches, centralisation
+                des informations et solutions de
+                maintenance adaptées à votre activité.
+
             </p>
 
             <a href="#contact"
-               data-offer="HACCP / outils de gestion">
-                Digitaliser ma gestion →
+               data-offer="Gestion et administration">
+
+                Optimiser mon organisation ↗
+
             </a>
 
         </article>
@@ -1423,7 +1680,7 @@ footer a:hover{text-decoration:underline}
 </section>
 
 <!-- =========================================
-     CONSULTING — OFFRES PRINCIPALES
+     CONSULTING
 ========================================= -->
 
 <section class="section beige" id="consulting">
@@ -1433,79 +1690,99 @@ footer a:hover{text-decoration:underline}
     <div class="intro">
 
         <span class="eyebrow">
+
             Consulting EAH Conformité
+
         </span>
 
-        <h2>
-            Votre partenaire digital externalisé.
-        </h2>
+        <h2>Votre partenaire digital.</h2>
 
         <p>
-            Bénéficiez de compétences complémentaires
-            sans recruter un service digital interne.
+
+            Un accompagnement personnalisé pour
+            développer votre entreprise, moderniser
+            vos outils, améliorer votre communication
+            et construire votre environnement numérique.
+
+        </p>
+
+        <p>
+
             Nous intervenons dans le cadre de missions
-            personnalisées, avec des objectifs précis
-            et des livrables définis ensemble.
+            à durée déterminée, principalement à distance,
+            avec des objectifs et des livrables définis
+            ensemble.
+
         </p>
 
     </div>
 
-    <div class="grid2 consulting-grid">
+    <div class="grid2">
 
         <article class="panel offer">
 
-            <div>
-                <span class="tag">Mission de lancement</span>
+            <span class="tag">Mission de lancement</span>
 
-                <h3>EAH Lancement</h3>
+            <h3>EAH Lancement</h3>
 
-                <p>
-                    Pour les établissements souhaitant
-                    développer ou moderniser leur
-                    environnement numérique.
-                </p>
+            <p>
 
-                <div class="price">
-                    1 000 € <small>/ mois, dès</small>
-                </div>
+                Développez votre présence digitale
+                et disposez de solutions adaptées
+                à vos besoins prioritaires.
 
-                <strong>Mission d'un mois minimum</strong>
+            </p>
 
-                <ul class="features">
+            <span class="eyebrow">
 
-                    <li>Audit initial de votre établissement</li>
+                À partir de
 
-                    <li>Analyse des besoins et des priorités</li>
+            </span>
 
-                    <li>Plan d'action digital personnalisé</li>
+            <div class="price">
 
-                    <li>Création ou optimisation d'un site</li>
+                1 000 € <small>/ mois</small>
 
-                    <li>Solutions NFC et QR codes selon devis</li>
-
-                    <li>Recommandations marketing</li>
-
-                    <li>Référencement de base</li>
-
-                    <li>Un point d'avancement chaque semaine</li>
-
-                    <li>Livraison et bilan de mission</li>
-
-                </ul>
-
-                <p class="note">
-                    Mission principalement à distance.
-                    Intervention physique et prestations
-                    supplémentaires définies sur devis.
-                </p>
             </div>
+
+            <strong>Mission d'un mois minimum</strong>
+
+            <ul class="features">
+
+                <li>Audit initial de votre entreprise</li>
+
+                <li>Analyse des besoins et opportunités</li>
+
+                <li>Plan d'action personnalisé</li>
+
+                <li>Création ou optimisation de solutions digitales</li>
+
+                <li>Solutions NFC et QR codes selon le projet</li>
+
+                <li>Recommandations marketing</li>
+
+                <li>Suivi hebdomadaire en visioconférence</li>
+
+                <li>Livraison des outils et bilan</li>
+
+            </ul>
+
+            <p class="note">
+
+                Mission principalement à distance.
+                Prestations, quantités et éventuelles
+                interventions sur place définies au devis.
+
+            </p>
 
             <div class="actions">
 
                 <a class="btn"
                    href="#contact"
                    data-offer="Consulting EAH Lancement">
-                    Échanger sur mon projet →
+
+                    Construire mon projet ↗
+
                 </a>
 
             </div>
@@ -1514,64 +1791,76 @@ footer a:hover{text-decoration:underline}
 
         <article class="panel offer offer-premium">
 
-            <div>
+            <span class="tag">
 
-                <span class="tag">
-                    Accompagnement 360°
-                </span>
+                Accompagnement 360°
 
-                <h3>EAH Développement</h3>
+            </span>
 
-                <p>
-                    Une mission associant développement
-                    digital, marketing, production de
-                    contenus et déploiement des solutions.
-                </p>
+            <h3>EAH Développement</h3>
 
-                <div class="price">
-                    1 500 € <small>/ mois, dès</small>
-                </div>
+            <p>
 
-                <strong>Mission de 1 à 2 mois</strong>
+                Associez développement digital,
+                communication, marketing et innovation
+                pour faire évoluer votre établissement.
 
-                <ul class="features">
+            </p>
 
-                    <li>Audit digital et organisationnel</li>
+            <span class="eyebrow light">
 
-                    <li>Stratégie de développement personnalisée</li>
+                À partir de
 
-                    <li>Plateforme digitale adaptée à votre activité</li>
+            </span>
 
-                    <li>Cartes NFC personnalisées selon le projet</li>
+            <div class="price">
 
-                    <li>Production photo et vidéo selon devis</li>
-
-                    <li>Outils de fidélisation et d'avis clients</li>
-
-                    <li>Supports de communication</li>
-
-                    <li>Un point hebdomadaire en visioconférence</li>
-
-                    <li>Une journée de déploiement en présentiel</li>
-
-                    <li>Formation et bilan de fin de mission</li>
-
-                </ul>
-
-                <p class="note">
-                    Le contenu, les quantités, la zone
-                    de déplacement et le volume de travail
-                    sont définis avant le démarrage.
-                </p>
+                1 500 € <small>/ mois</small>
 
             </div>
+
+            <strong>Mission d'un à deux mois</strong>
+
+            <ul class="features">
+
+                <li>Audit digital et organisationnel</li>
+
+                <li>Stratégie de développement personnalisée</li>
+
+                <li>Plateforme digitale adaptée à votre entreprise</li>
+
+                <li>Création de cartes NFC personnalisées</li>
+
+                <li>Création de contenus audiovisuels selon devis</li>
+
+                <li>Marketing, communication et référencement</li>
+
+                <li>Outils de fidélisation et de gestion</li>
+
+                <li>Un point d'avancement chaque semaine</li>
+
+                <li>Une journée de déploiement en présentiel</li>
+
+                <li>Formation, livraison et bilan de mission</li>
+
+            </ul>
+
+            <p class="note">
+
+                Les livrables, volumes de production,
+                déplacements et fonctionnalités sont définis
+                avant le démarrage de la mission.
+
+            </p>
 
             <div class="actions">
 
                 <a class="btn gold"
                    href="#contact"
-                   data-offer="Consulting EAH Développement 360">
-                    Construire ma mission →
+                   data-offer="Consulting EAH Développement">
+
+                    Développer mon entreprise ↗
+
                 </a>
 
             </div>
@@ -1580,18 +1869,35 @@ footer a:hover{text-decoration:underline}
 
     </div>
 
-    <div class="assurance">
+    <div class="commitments">
 
-        <strong>
-            Sans recrutement.
-            Sans engagement à long terme.
-            Sans abonnement obligatoire après la mission.
-        </strong>
+        <div class="commitment">
 
-        <br>
+            <strong>Sans recrutement nécessaire.</strong>
 
-        Chaque accompagnement fait l'objet
-        d'un devis personnalisé.
+        </div>
+
+        <div class="commitment">
+
+            <strong>
+
+                Sans engagement obligatoire
+                après la mission.
+
+            </strong>
+
+        </div>
+
+        <div class="commitment">
+
+            <strong>
+
+                Outils clés en main livrés
+                pour une utilisation autonome.
+
+            </strong>
+
+        </div>
 
     </div>
 
@@ -1600,7 +1906,47 @@ footer a:hover{text-decoration:underline}
 </section>
 
 <!-- =========================================
-     AUDIT INITIAL
+     GARANTIE COMMERCIALE
+========================================= -->
+
+<section class="guarantee" id="engagement">
+
+<div class="wrap">
+
+    <span class="eyebrow">
+
+        L'engagement EAH Conformité
+
+    </span>
+
+    <h2>
+
+        Outils et résultats assurés<br>
+
+        <em>ou remboursé*</em>
+
+    </h2>
+
+    <p>
+
+        * Garantie applicable aux livrables et résultats
+        mesurables expressément garantis dans votre devis,
+        selon les conditions contractuelles convenues.
+
+    </p>
+
+    <a href="#garantie">
+
+        Consulter les conditions de garantie
+
+    </a>
+
+</div>
+
+</section>
+
+<!-- =========================================
+     AUDIT ET DIAGNOSTIC
 ========================================= -->
 
 <section class="section pearl" id="audit">
@@ -1610,21 +1956,23 @@ footer a:hover{text-decoration:underline}
     <div class="intro">
 
         <span class="eyebrow">
+
             Audit & diagnostic
+
         </span>
 
-        <h2>
-            Comprendre votre entreprise
-            avant de la transformer.
-        </h2>
+        <h2>Comprendre votre entreprise.</h2>
 
         <p>
+
             Chaque mission commence par une analyse
-            de votre activité, de votre organisation
-            et de vos outils existants.
-            Nous identifions les opportunités
-            de développement avant de construire
-            votre plan d'action.
+            de votre activité, de votre environnement
+            digital et de vos objectifs.
+
+            L'audit permet d'identifier les opportunités
+            de développement et les solutions les plus
+            pertinentes pour votre établissement.
+
         </p>
 
     </div>
@@ -1635,62 +1983,90 @@ footer a:hover{text-decoration:underline}
 
             <div class="audit-item">
 
-                <strong>01 — Présence digitale</strong>
+                <strong>
+
+                    01 — Présence digitale
+
+                </strong>
 
                 <p>
-                    Analyse du site internet,
-                    de son ergonomie, des contenus,
-                    de la visibilité locale et
-                    du référencement.
+
+                    Analyse de votre site internet,
+                    de votre visibilité, de vos contenus
+                    et de votre référencement.
+
                 </p>
 
             </div>
 
             <div class="audit-item">
 
-                <strong>02 — Communication et image</strong>
+                <strong>
+
+                    02 — Communication et identité
+
+                </strong>
 
                 <p>
-                    Analyse de l'identité visuelle,
-                    des photographies, vidéos,
-                    supports imprimés et réseaux sociaux.
+
+                    Analyse de vos supports,
+                    de votre image, de vos réseaux sociaux
+                    et de votre communication.
+
                 </p>
 
             </div>
 
             <div class="audit-item">
 
-                <strong>03 — Expérience client</strong>
+                <strong>
+
+                    03 — Expérience et fidélisation client
+
+                </strong>
 
                 <p>
-                    Identification des parcours clients,
-                    des possibilités de fidélisation,
-                    de collecte d'avis et de
-                    digitalisation des services.
+
+                    Identification des solutions permettant
+                    d'améliorer le parcours client,
+                    l'interaction et la fidélisation.
+
                 </p>
 
             </div>
 
             <div class="audit-item">
 
-                <strong>04 — Organisation interne</strong>
+                <strong>
+
+                    04 — Gestion et organisation
+
+                </strong>
 
                 <p>
-                    Analyse des outils de gestion,
-                    des tâches répétitives et des
-                    possibilités d'automatisation.
+
+                    Analyse de vos outils existants,
+                    de vos processus et des possibilités
+                    de simplification ou d'automatisation.
+
                 </p>
 
             </div>
 
             <div class="audit-item">
 
-                <strong>05 — Opportunités de développement</strong>
+                <strong>
+
+                    05 — Développement et innovation
+
+                </strong>
 
                 <p>
-                    Identification des nouvelles
-                    fonctionnalités, prestations et
-                    solutions numériques pertinentes.
+
+                    Identification de nouvelles
+                    fonctionnalités, prestations
+                    et opportunités digitales.
+
                 </p>
 
             </div>
@@ -1700,15 +2076,18 @@ footer a:hover{text-decoration:underline}
         <div class="audit-box">
 
             <span class="eyebrow light">
+
                 Votre feuille de route
+
             </span>
 
             <h3>Un audit orienté vers l'action.</h3>
 
             <p>
-                Notre objectif est de transformer
-                les observations en actions concrètes
-                et adaptées à votre budget.
+
+                Une stratégie adaptée à vos besoins,
+                à votre budget et à vos ambitions.
+
             </p>
 
             <ul class="features">
@@ -1719,15 +2098,15 @@ footer a:hover{text-decoration:underline}
 
                 <li>Identification des axes d'amélioration</li>
 
-                <li>Hiérarchisation des priorités</li>
+                <li>Définition des priorités</li>
 
                 <li>Proposition de solutions adaptées</li>
 
-                <li>Définition des livrables</li>
+                <li>Définition des objectifs et livrables</li>
 
                 <li>Calendrier de réalisation</li>
 
-                <li>Indicateurs de suivi pertinents</li>
+                <li>Indicateurs de suivi personnalisés</li>
 
             </ul>
 
@@ -1735,8 +2114,10 @@ footer a:hover{text-decoration:underline}
 
                 <a class="btn gold"
                    href="#contact"
-                   data-offer="Audit / diagnostic digital">
-                    Parlons de votre établissement →
+                   data-offer="Audit et diagnostic">
+
+                    Échanger sur mes besoins ↗
+
                 </a>
 
             </div>
@@ -1760,15 +2141,18 @@ footer a:hover{text-decoration:underline}
     <div class="intro center">
 
         <span class="eyebrow">
-            Notre méthode de travail
+
+            Notre méthode
+
         </span>
 
         <h2>De l'audit à votre autonomie.</h2>
 
         <p>
-            Une méthode structurée pour vous accompagner
-            de la définition de votre projet jusqu'à
-            la mise en service de vos solutions.
+
+            Une mission structurée, des échanges réguliers
+            et des outils concrets livrés à votre entreprise.
+
         </p>
 
     </div>
@@ -1781,14 +2165,21 @@ footer a:hover{text-decoration:underline}
 
             <div class="timeline-content">
 
-                <span class="eyebrow">Échange initial</span>
+                <span class="eyebrow">
 
-                <h3>Découverte de votre activité</h3>
+                    Premier échange
+
+                </span>
+
+                <h3>Découverte de votre établissement</h3>
 
                 <p>
-                    Nous échangeons sur votre établissement,
-                    vos besoins, votre budget et
-                    vos ambitions de développement.
+
+                    Nous échangeons sur votre activité,
+                    vos attentes, vos objectifs,
+                    votre budget et les solutions
+                    que vous souhaitez développer.
+
                 </p>
 
             </div>
@@ -1801,14 +2192,21 @@ footer a:hover{text-decoration:underline}
 
             <div class="timeline-content">
 
-                <span class="eyebrow">Début de mission</span>
+                <span class="eyebrow">
+
+                    Début de mission
+
+                </span>
 
                 <h3>Audit et diagnostic</h3>
 
                 <p>
-                    Nous analysons votre environnement
-                    digital, vos outils, votre communication
-                    et votre expérience client.
+
+                    Nous réalisons un état des lieux
+                    de votre environnement digital,
+                    de votre communication et de
+                    vos outils professionnels.
+
                 </p>
 
             </div>
@@ -1821,14 +2219,21 @@ footer a:hover{text-decoration:underline}
 
             <div class="timeline-content">
 
-                <span class="eyebrow">Planification</span>
+                <span class="eyebrow">
 
-                <h3>Stratégie et plan d'action</h3>
+                    Organisation
+
+                </span>
+
+                <h3>Plan d'action personnalisé</h3>
 
                 <p>
-                    Nous établissons ensemble les priorités,
-                    les solutions à développer,
-                    les objectifs et les étapes de livraison.
+
+                    Nous définissons les priorités,
+                    les outils à développer,
+                    les objectifs mesurables et
+                    les étapes de réalisation.
+
                 </p>
 
             </div>
@@ -1841,15 +2246,23 @@ footer a:hover{text-decoration:underline}
 
             <div class="timeline-content">
 
-                <span class="eyebrow">Production</span>
+                <span class="eyebrow">
+
+                    Production
+
+                </span>
 
                 <h3>Développement de vos solutions</h3>
 
                 <p>
-                    Création informatique, personnalisation
-                    des plateformes, conception des supports,
-                    préparation des cartes NFC,
-                    contenus et outils de gestion.
+
+                    Création informatique,
+                    personnalisation des plateformes,
+                    production de contenus,
+                    conception de supports,
+                    préparation des cartes NFC
+                    et outils de gestion.
+
                 </p>
 
             </div>
@@ -1862,15 +2275,22 @@ footer a:hover{text-decoration:underline}
 
             <div class="timeline-content">
 
-                <span class="eyebrow">Chaque semaine</span>
+                <span class="eyebrow">
+
+                    Chaque semaine
+
+                </span>
 
                 <h3>Point d'avancement</h3>
 
                 <p>
+
                     Une réunion hebdomadaire en
-                    visioconférence permet de présenter
-                    les réalisations, d'ajuster les
-                    priorités et de valider les avancées.
+                    visioconférence pour présenter
+                    les réalisations, recueillir
+                    vos retours et valider les
+                    prochaines étapes.
+
                 </p>
 
             </div>
@@ -1883,16 +2303,22 @@ footer a:hover{text-decoration:underline}
 
             <div class="timeline-content">
 
-                <span class="eyebrow">Déploiement</span>
+                <span class="eyebrow">
 
-                <h3>Installation et formation</h3>
+                    Déploiement
+
+                </span>
+
+                <h3>Installation et prise en main</h3>
 
                 <p>
-                    Selon la mission, une journée sur place
-                    est consacrée à l'installation,
+
+                    Selon la mission, une journée
+                    en présentiel est consacrée
                     à la production de contenus,
-                    à la mise en service et à la formation
-                    de votre équipe.
+                    à l'installation de vos solutions
+                    et à la formation de votre équipe.
+
                 </p>
 
             </div>
@@ -1905,17 +2331,24 @@ footer a:hover{text-decoration:underline}
 
             <div class="timeline-content">
 
-                <span class="eyebrow">Fin de mission</span>
+                <span class="eyebrow">
 
-                <h3>Bilan et autonomie</h3>
+                    Fin de mission
+
+                </span>
+
+                <h3>Livraison, bilan et autonomie</h3>
 
                 <p>
-                    Livraison des éléments prévus,
+
+                    Livraison des outils clés en main,
                     transmission des accès convenus,
-                    bilan des actions réalisées et
-                    recommandations pour la suite.
-                    Vous pouvez poursuivre la collaboration
-                    ou utiliser vos solutions en autonomie.
+                    bilan des objectifs et recommandations.
+
+                    Vous êtes libre de poursuivre
+                    l'accompagnement ou de gérer
+                    vos solutions en autonomie.
+
                 </p>
 
             </div>
@@ -1929,325 +2362,131 @@ footer a:hover{text-decoration:underline}
 </section>
 
 <!-- =========================================
-     NOS SECTEURS D'INTERVENTION
+     RÉALISATIONS ET SECTEURS
+     PHOTOS ENTIÈREMENT CLIQUABLES
 ========================================= -->
 
-<section class="section pearl" id="secteurs">
+<section class="section pearl" id="realisations">
 
 <div class="wrap">
 
     <div class="intro">
 
-        <span class="eyebrow">Des solutions par métier</span>
+        <span class="eyebrow">
+
+            Portfolio · Nos univers professionnels
+
+        </span>
 
         <h2>Chaque entreprise est différente.</h2>
 
         <p>
-            Nous adaptons les fonctionnalités,
-            les contenus et les supports
-            aux besoins de votre secteur.
+
+            Découvrez nos réalisations et nos solutions
+            dans différents secteurs d'activité.
+
+            Cliquez directement sur les visuels
+            pour découvrir les sites associés.
+
         </p>
 
     </div>
 
-    <div class="grid3">
+    <div class="grid3" id="projects"></div>
 
-        <article class="panel sector">
+    <noscript>
 
-            <div class="sector-visual">
+        <p>
 
-                Restauration
+            <a href="https://eahconform.github.io/Jardin-Emile/">
 
-                <img src="restaurant.jpg"
-                     alt="Solutions EAH pour la restauration"
-                     loading="lazy"
-                     onerror="this.hidden=true">
+                Jardin d'Émile
 
-            </div>
+            </a> ·
 
-            <div class="sector-body">
+            <a href="https://eahconform.github.io/EAH-club/">
 
-                <h3>Restaurants</h3>
+                EAH Club — Démonstrateur
 
-                <p>
-                    Site internet, menus digitaux,
-                    photographie culinaire, allergènes,
-                    HACCP, fidélisation et avis clients.
-                </p>
+            </a> ·
 
-            </div>
+            <a href="https://eahconform.github.io/EAH-SPORT/">
 
-        </article>
+                EAH Sport
 
-        <article class="panel sector">
+            </a> ·
 
-            <div class="sector-visual">
+            <a href="https://eahconform.github.io/egt-tahrati/">
 
-                Commerce
+                EGT Tahrati
 
-                <img src="e-commerce.jpg"
-                     alt="Solutions EAH pour les commerces"
-                     loading="lazy"
-                     onerror="this.hidden=true">
+            </a> ·
 
-            </div>
+            <a href="https://peter-ants.pages.dev/">
 
-            <div class="sector-body">
+                Peter Ants
 
-                <h3>Commerces</h3>
+            </a> ·
 
-                <p>
-                    E-commerce, catalogues,
-                    shooting produits et collections,
-                    communication et fidélité NFC.
-                </p>
+            <a href="https://eahconform.github.io/EAH-Climbing/">
 
-            </div>
+                EAH Climbing
 
-        </article>
+            </a>
 
-        <article class="panel sector">
+        </p>
 
-            <div class="sector-visual">
-
-                Sport
-
-                <img src="sport.jpg"
-                     alt="Solutions EAH pour le sport"
-                     loading="lazy"
-                     onerror="this.hidden=true">
-
-            </div>
-
-            <div class="sector-body">
-
-                <h3>Établissements sportifs</h3>
-
-                <p>
-                    Plateformes sportives,
-                    profils individuels, exercices,
-                    vidéos, challenges et passeports NFC.
-                </p>
-
-            </div>
-
-        </article>
-
-        <article class="panel sector">
-
-            <div class="sector-visual">
-
-                Artisanat
-
-                <img src="artisan.jpg"
-                     alt="Solutions EAH pour les artisans"
-                     loading="lazy"
-                     onerror="this.hidden=true">
-
-            </div>
-
-            <div class="sector-body">
-
-                <h3>Artisans</h3>
-
-                <p>
-                    Sites professionnels,
-                    visibilité locale, demandes de devis,
-                    présentation des réalisations et NFC.
-                </p>
-
-            </div>
-
-        </article>
-
-        <article class="panel sector">
-
-            <div class="sector-visual">
-
-                Art
-
-                <img src="artiste.jpg"
-                     alt="Solutions EAH pour les artistes"
-                     loading="lazy"
-                     onerror="this.hidden=true">
-
-            </div>
-
-            <div class="sector-body">
-
-                <h3>Artistes & créateurs</h3>
-
-                <p>
-                    Galeries digitales,
-                    photographie des œuvres,
-                    présentation vidéo et catalogues.
-                </p>
-
-            </div>
-
-        </article>
-
-        <article class="panel sector">
-
-            <div class="sector-visual">
-
-                Entreprises
-
-            </div>
-
-            <div class="sector-body">
-
-                <h3>Entreprises & services</h3>
-
-                <p>
-                    Profils collaborateurs,
-                    cartes de visite digitales,
-                    photos d'équipe, sites et
-                    outils de communication.
-                </p>
-
-            </div>
-
-        </article>
-
-    </div>
+    </noscript>
 
 </div>
 
 </section>
 
 <!-- =========================================
-     STUDIO PHOTO ET VIDÉO
+     AUDIOVISUEL — VIDÉO UNIQUEMENT
 ========================================= -->
 
-<section class="section green" id="studio">
+<section class="section green" id="audiovisuel">
 
 <div class="wrap">
 
-    <div class="intro">
+    <div class="intro center">
 
         <span class="eyebrow light">
-            Studio EAH
+
+            Audiovisuel EAH
+
         </span>
 
-        <h2>Votre image. Notre créativité.</h2>
+        <h2>
 
-        <p>
-            Nous associons création digitale et
-            production de contenus pour valoriser
-            vos produits, vos équipes et vos services.
-        </p>
+            Des contenus adaptés à votre entreprise.
+
+        </h2>
 
     </div>
 
-    <div class="grid2 studio-grid">
+    <div class="video-frame">
 
-        <div>
+        <video controls
+               playsinline
+               preload="none"
+               poster="bandeau-starter.jpg"
+               aria-label="Présentation audiovisuelle EAH">
 
-            <h3>
-                Des contenus adaptés à votre entreprise.
-            </h3>
+            <source src="videos/acceuil.mp4"
+                    type="video/mp4">
 
-            <ul class="features">
+            Votre navigateur ne prend pas
+            en charge cette vidéo.
 
-                <li>Portraits professionnels des collaborateurs</li>
+            <a href="videos/acceuil.mp4">
 
-                <li>Photographies d'équipe et de locaux</li>
+                Ouvrir la vidéo
 
-                <li>Photographie de plats et de menus</li>
+            </a>
 
-                <li>Shooting de produits et d'objets</li>
-
-                <li>Présentation de collections de vêtements</li>
-
-                <li>Vidéos de présentation et démonstrations</li>
-
-                <li>Vidéos pédagogiques et sportives</li>
-
-                <li>Création de flyers et supports graphiques</li>
-
-            </ul>
-
-            <div class="actions">
-
-                <a class="btn gold"
-                   href="#contact"
-                   data-offer="Studio photographie / vidéo">
-                    Organiser mon projet créatif →
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="studio-video">
-
-            <video controls
-                   playsinline
-                   preload="none"
-                   poster="bandeau-starter.jpg">
-
-                <source src="videos/acceuil.mp4"
-                        type="video/mp4">
-
-                Votre navigateur ne prend pas
-                en charge cette vidéo.
-
-            </video>
-
-            <div class="studio-caption">
-
-                <strong>Découvrez l'univers EAH</strong>
-
-                <br>
-
-                Digital · Création · Innovation
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <br><br>
-
-    <span class="eyebrow light">
-        Nos moyens techniques
-    </span>
-
-    <div class="grid4">
-
-        <div class="equipment">
-            <strong>Photographie</strong>
-            <p>
-                Appareil photo, portraits,
-                produits et contenus commerciaux.
-            </p>
-        </div>
-
-        <div class="equipment">
-            <strong>Studio & éclairage</strong>
-            <p>
-                Mise en lumière, fonds
-                et ambiances visuelles.
-            </p>
-        </div>
-
-        <div class="equipment">
-            <strong>Présentation 360°</strong>
-            <p>
-                Plateau tournant et mise en scène
-                de produits selon le projet.
-            </p>
-        </div>
-
-        <div class="equipment">
-            <strong>Production NFC</strong>
-            <p>
-                Impression, personnalisation
-                et encodage des cartes.
-            </p>
-        </div>
+        </video>
 
     </div>
 
@@ -2266,26 +2505,30 @@ footer a:hover{text-decoration:underline}
     <div class="intro">
 
         <span class="eyebrow">
-            Prestations indépendantes
+
+            Nos solutions indépendantes
+
         </span>
 
-        <h2>Des solutions à la carte.</h2>
+        <h2>Votre identité connectée.</h2>
 
         <p>
-            Vous souhaitez simplement une carte NFC,
-            un site ou une plateforme ?
-            Nos solutions sont également disponibles
-            sans mission de consulting.
+
+            Découvrez également nos prestations à la carte,
+            accessibles sans mission de consulting.
+
         </p>
 
     </div>
 
     <div class="grid2">
 
-        <article class="solution-card">
+        <article class="panel solution">
 
             <span class="eyebrow">
+
                 EAH Starter
+
             </span>
 
             <h3>Votre carte de visite réinventée.</h3>
@@ -2295,9 +2538,15 @@ footer a:hover{text-decoration:underline}
             <ul class="features">
 
                 <li>Carte NFC personnalisée</li>
-                <li>Page digitale multi-liens</li>
+
+                <li>Carte digitale multi-liens</li>
+
                 <li>Enregistrement du contact</li>
+
+                <li>Présentation professionnelle</li>
+
                 <li>Accès aux réseaux sociaux</li>
+
                 <li>Première option incluse</li>
 
             </ul>
@@ -2305,17 +2554,21 @@ footer a:hover{text-decoration:underline}
             <div class="actions">
 
                 <a class="btn" href="#starter">
-                    Configurer mes cartes →
+
+                    Configurer mes cartes ↗
+
                 </a>
 
             </div>
 
         </article>
 
-        <article class="solution-card">
+        <article class="panel solution">
 
             <span class="eyebrow">
+
                 EAH Gold
+
             </span>
 
             <h3>Votre propre plateforme digitale.</h3>
@@ -2324,15 +2577,15 @@ footer a:hover{text-decoration:underline}
 
             <ul class="features">
 
-                <li>Plateforme personnalisée</li>
+                <li>Plateforme digitale personnalisée</li>
 
-                <li>50 cartes NFC selon l'offre définie</li>
+                <li>50 cartes NFC selon la formule définie</li>
 
                 <li>Profils individuels</li>
 
-                <li>Fonctionnalités selon votre activité</li>
+                <li>Espaces clients personnalisés</li>
 
-                <li>Fidélisation et espaces numériques</li>
+                <li>Fonctionnalités adaptées à votre activité</li>
 
                 <li>Gestion autonome dès 150 € en option</li>
 
@@ -2341,16 +2594,20 @@ footer a:hover{text-decoration:underline}
             </ul>
 
             <p class="note">
-                Périmètre, capacités techniques et
-                fonctionnalités confirmés sur devis.
+
+                Fonctionnalités, capacités et conditions
+                de gestion confirmées dans votre devis.
+
             </p>
 
             <div class="actions">
 
                 <a class="btn"
                    href="#contact"
-                   data-offer="EAH Gold - Plateforme et 50 cartes">
-                    Créer ma plateforme →
+                   data-offer="EAH Gold">
+
+                    Créer ma plateforme ↗
+
                 </a>
 
             </div>
@@ -2373,14 +2630,19 @@ footer a:hover{text-decoration:underline}
 
     <div class="intro">
 
-        <span class="eyebrow">EAH Starter</span>
+        <span class="eyebrow">
 
-        <h2>Composez votre offre NFC.</h2>
+            EAH Starter · Configurateur
+
+        </span>
+
+        <h2>Composez votre offre.</h2>
 
         <p>
-            Sélectionnez votre quantité de cartes
-            et les fonctionnalités souhaitées.
-            Votre estimation est calculée automatiquement.
+
+            Personnalisez votre commande de cartes NFC
+            et découvrez immédiatement son estimation.
+
         </p>
 
     </div>
@@ -2433,8 +2695,10 @@ footer a:hover{text-decoration:underline}
             <h3>2. Options de votre page</h3>
 
             <p class="note">
+
                 Une option incluse, puis 5 €
                 par option supplémentaire et par commande.
+
             </p>
 
             <div id="options"></div>
@@ -2452,51 +2716,91 @@ footer a:hover{text-decoration:underline}
                 <a class="btn"
                    id="starterRequest"
                    href="#contact">
-                    Recevoir ma proposition →
+
+                    Recevoir ma proposition ↗
+
                 </a>
 
             </div>
+
+            <p class="note">
+
+                Tarif définitif confirmé par devis.
+                Aucun paiement en ligne.
+
+            </p>
 
         </div>
 
         <div class="panel">
 
             <span class="eyebrow">
-                Une identité digitale connectée
+
+                Votre identité digitale
+
             </span>
 
             <h3>Un geste. Tout devient accessible.</h3>
 
             <p>
+
                 Approchez votre carte NFC d'un
                 smartphone compatible pour ouvrir
-                votre page professionnelle.
+                votre espace professionnel.
+
             </p>
 
-            <div class="dashboard-line">
+            <div class="demo-line">
+
                 Enregistrer mes coordonnées <span>↗</span>
+
             </div>
 
-            <div class="dashboard-line">
+            <div class="demo-line">
+
                 Découvrir mes services <span>↗</span>
+
             </div>
 
-            <div class="dashboard-line">
+            <div class="demo-line">
+
                 Accéder à mon site <span>↗</span>
+
             </div>
 
-            <div class="dashboard-line">
+            <div class="demo-line">
+
                 Consulter mes réseaux sociaux <span>↗</span>
+
             </div>
 
-            <div class="dashboard-line">
-                Partager un avis client <span>↗</span>
+            <div class="demo-line">
+
+                Donner un avis <span>↗</span>
+
             </div>
 
-            <div class="nfc-card">
+            <div class="signature-card">
 
                 <div class="card-top">
-                    EAH CONFORMITÉ
+
+                    <small>EAH CONFORMITÉ</small>
+
+                    <svg width="26"
+                         height="26"
+                         viewBox="0 0 32 32"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="2"
+                         stroke-linecap="round"
+                         aria-hidden="true">
+
+                        <path d="M8 11q5 5 0 10
+                                 M13 7q9 9 0 18
+                                 M19 3q13 13 0 26"/>
+
+                    </svg>
+
                 </div>
 
                 <strong>EAH.</strong>
@@ -2514,145 +2818,7 @@ footer a:hover{text-decoration:underline}
 </section>
 
 <!-- =========================================
-     RÉALISATIONS
-========================================= -->
-
-<section class="section beige" id="realisations">
-
-<div class="wrap">
-
-    <div class="intro">
-
-        <span class="eyebrow">
-            Portfolio EAH
-        </span>
-
-        <h2>Des idées qui prennent vie.</h2>
-
-        <p>
-            Découvrez nos réalisations et
-            nos solutions numériques dans
-            différents univers professionnels.
-        </p>
-
-    </div>
-
-    <div class="grid3" id="projects"></div>
-
-    <noscript>
-
-        <p>
-
-            Nos réalisations :
-
-            <a href="https://peter-ants.pages.dev/">
-                Peter Ants
-            </a> ·
-
-            <a href="https://eahconform.github.io/egt-tahrati/">
-                EGT Tahrati
-            </a> ·
-
-            <a href="https://eahconform.github.io/Jardin-Emile/">
-                Jardin d'Émile
-            </a> ·
-
-            <a href="https://eahconform.github.io/EAH-SPORT/">
-                EAH Sport
-            </a> ·
-
-            <a href="https://eahconform.github.io/EAH-Climbing/">
-                EAH Climbing
-            </a> ·
-
-            <a href="https://eahconform.github.io/EAH-club/">
-                EAH Club — Démonstrateur
-            </a>
-
-        </p>
-
-    </noscript>
-
-</div>
-
-</section>
-
-<!-- =========================================
-     À PROPOS
-========================================= -->
-
-<section class="section pearl" id="apropos">
-
-<div class="wrap grid2 studio-grid">
-
-    <div class="about-visual">
-
-        <img src="logo-EAH.jpg"
-             alt="EAH Conformité"
-             loading="lazy"
-             onerror="this.hidden=true">
-
-        <h3>EAH CONFORMITÉ</h3>
-
-        <span>
-            Le digital. Plus simple. Plus efficace.
-        </span>
-
-    </div>
-
-    <div>
-
-        <span class="eyebrow">
-            Notre approche
-        </span>
-
-        <h2>Bien plus qu'un studio digital.</h2>
-
-        <p>
-            Fondée par Emeric Goin,
-            EAH Conformité propose une approche
-            pluridisciplinaire du développement
-            digital des entreprises.
-        </p>
-
-        <p>
-            Notre objectif est d'associer les
-            compétences informatiques, la création
-            de contenus, la communication et
-            les technologies connectées au service
-            de projets concrets.
-        </p>
-
-        <p>
-            Notre expérience dans le domaine sportif
-            nous permet également de concevoir
-            des solutions adaptées aux besoins
-            pédagogiques, aux communautés
-            et au suivi des pratiquants.
-        </p>
-
-        <strong>
-            Basés dans la région lyonnaise,
-            nous intervenons à distance
-            et en présentiel selon les projets.
-        </strong>
-
-        <div class="actions">
-
-            <a class="btn" href="#contact">
-                Rencontrons-nous →
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
-
-</section>
-
-<!-- =========================================
-     FAQ
+     QUESTIONS FRÉQUENTES
 ========================================= -->
 
 <section class="section beige" id="faq">
@@ -2662,7 +2828,9 @@ footer a:hover{text-decoration:underline}
     <div class="intro">
 
         <span class="eyebrow">
+
             Questions fréquentes
+
         </span>
 
         <h2>Tout comprendre, simplement.</h2>
@@ -2672,15 +2840,19 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
+
             Combien coûte une mission de consulting ?
+
         </summary>
 
         <p>
-            Nos missions débutent à 1 000 € par mois.
-            Le montant dépend des objectifs,
-            de la durée, des fonctionnalités
-            et des prestations nécessaires.
-            Un devis est établi avant le démarrage.
+
+            Les missions débutent à 1 000 € par mois.
+            Le montant dépend de vos objectifs,
+            de la durée et des prestations nécessaires.
+            Un devis personnalisé est établi avant
+            le démarrage.
+
         </p>
 
     </details>
@@ -2688,13 +2860,18 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
+
             Quelle est la durée minimale d'une mission ?
+
         </summary>
 
         <p>
-            Nous proposons des missions d'un mois
-            minimum, généralement sur un ou deux mois,
-            renouvelables d'un commun accord.
+
+            Un mois minimum. Les missions se déroulent
+            généralement sur un ou deux mois
+            et peuvent être renouvelées
+            d'un commun accord.
+
         </p>
 
     </details>
@@ -2702,16 +2879,18 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
-            L'audit est-il compris dans la mission ?
+
+            L'audit initial est-il inclus ?
+
         </summary>
 
         <p>
-            Oui. L'audit initial fait partie
-            de nos missions de consulting.
-            Il permet de définir les priorités
-            et le programme de développement.
-            Un audit indépendant peut également
-            faire l'objet d'un devis.
+
+            Oui. L'audit initial est intégré
+            aux missions de consulting afin
+            d'identifier les besoins et de définir
+            le plan d'action adapté.
+
         </p>
 
     </details>
@@ -2719,16 +2898,21 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
-            Comment se déroule le travail à distance ?
+
+            Comment se déroule le suivi de la mission ?
+
         </summary>
 
         <p>
-            Nous réalisons principalement
-            les prestations à distance.
-            Un point hebdomadaire est organisé
-            pour vous présenter les avancées,
-            recueillir vos retours et valider
+
+            Les prestations sont principalement
+            réalisées à distance.
+
+            Un point d'avancement hebdomadaire
+            en visioconférence permet de suivre
+            les réalisations et de valider
             les prochaines étapes.
+
         </p>
 
     </details>
@@ -2736,16 +2920,20 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
+
             Intervenez-vous directement sur place ?
+
         </summary>
 
         <p>
-            Oui, selon la formule choisie.
-            Une intervention peut être consacrée
-            au shooting photo, à la production vidéo,
-            à l'installation des solutions et
-            à la formation de votre équipe.
-            Les déplacements sont définis sur devis.
+
+            Oui, selon la formule et le devis.
+
+            Une journée de déploiement peut être
+            consacrée à l'installation des outils,
+            à la production de contenus et à la
+            formation de votre équipe.
+
         </p>
 
     </details>
@@ -2753,16 +2941,21 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
-            Puis-je administrer mon site moi-même ?
+
+            Puis-je gérer mes outils en autonomie ?
+
         </summary>
 
         <p>
-            Selon la solution choisie,
-            une interface d'administration
-            peut être mise à votre disposition
-            afin de modifier vos contenus,
-            images, vidéos et informations
-            sans intervenir dans le code.
+
+            Les solutions sont livrées avec les accès
+            et interfaces de gestion convenus.
+
+            Selon le projet, vous pouvez modifier
+            vos informations, images, vidéos
+            et autres contenus sans intervenir
+            dans le code informatique.
+
         </p>
 
     </details>
@@ -2770,17 +2963,22 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
-            Dois-je souscrire un abonnement ?
+
+            Dois-je souscrire un abonnement après la mission ?
+
         </summary>
 
         <p>
+
             Aucun abonnement EAH n'est obligatoire
             après la mission.
+
             Une maintenance facultative peut
-            être proposée.
-            Les éventuels frais de domaine,
-            hébergement, stockage ou services tiers
-            sont précisés dans votre devis.
+            être proposée. Les éventuels frais
+            de domaine, d'hébergement, de stockage
+            ou de services tiers sont précisés
+            dans votre devis.
+
         </p>
 
     </details>
@@ -2788,48 +2986,59 @@ footer a:hover{text-decoration:underline}
     <details>
 
         <summary>
-            Puis-je commander uniquement des cartes NFC ?
+
+            Puis-je commander une prestation indépendante ?
+
         </summary>
 
         <p>
-            Oui. Les offres Starter permettent
-            de commander des cartes personnalisées
+
+            Oui. Vous pouvez commander uniquement
+            des cartes NFC, un site internet,
+            une plateforme ou une autre prestation,
             sans souscrire une mission de consulting.
+
         </p>
 
     </details>
 
-    <details>
+    <details id="garantie">
 
         <summary>
-            Les outils HACCP garantissent-ils ma conformité ?
+
+            Comment fonctionne la garantie EAH ?
+
         </summary>
 
         <p>
-            Nos outils facilitent l'organisation,
-            la traçabilité et le suivi documentaire.
-            Ils constituent une aide à la conformité
-            et ne remplacent pas les obligations,
-            procédures, formations et responsabilités
-            propres à votre établissement.
+
+            Les outils, livrables et résultats
+            mesurables expressément garantis sont
+            définis dans le devis et ses conditions
+            contractuelles.
+
         </p>
 
-    </details>
+        <p>
 
-    <details>
+            En cas de non-respect d'un engagement
+            garanti, une correction est proposée
+            dans le délai convenu ou un remboursement
+            de la prestation concernée est effectué
+            selon les modalités de garantie
+            acceptées par les parties.
 
-        <summary>
-            Garantissez-vous une augmentation de mes ventes ?
-        </summary>
+        </p>
 
         <p>
-            Nous nous engageons sur les prestations
-            et livrables définis contractuellement.
-            Les résultats commerciaux dépendent
-            également du marché, de votre activité
-            et de l'utilisation des solutions.
-            Nous ne garantissons pas un chiffre
-            d'affaires déterminé.
+
+            Sauf engagement spécifique écrit,
+            la garantie ne porte pas sur un chiffre
+            d'affaires déterminé, un nombre de ventes,
+            un nombre de nouveaux clients ou une
+            position précise dans les moteurs
+            de recherche.
+
         </p>
 
     </details>
@@ -2849,29 +3058,39 @@ footer a:hover{text-decoration:underline}
     <div class="contact-copy">
 
         <span class="eyebrow">
+
             Votre prochain projet
+
         </span>
 
-        <h2>Imaginons la suite ensemble.</h2>
+        <h2>
+
+            Construisons la suite ensemble.
+
+        </h2>
 
         <p>
+
             Présentez-nous votre activité,
-            vos objectifs et les difficultés
-            que vous rencontrez.
+            vos objectifs et les solutions
+            que vous souhaitez développer.
+
         </p>
 
         <p>
-            Nous identifierons les solutions
-            adaptées à votre établissement
-            et vous proposerons un accompagnement
+
+            Nous identifierons les prestations
+            adaptées à vos besoins et vous
+            proposerons un accompagnement
             personnalisé.
+
         </p>
 
         <ul class="features">
 
             <li>Échange découverte sans engagement</li>
 
-            <li>Analyse de votre demande</li>
+            <li>Analyse de vos besoins</li>
 
             <li>Proposition commerciale personnalisée</li>
 
@@ -2881,24 +3100,34 @@ footer a:hover{text-decoration:underline}
 
         <br>
 
-        <strong>Nous contacter directement</strong>
+        <strong>
+
+            Contact direct
+
+        </strong>
 
         <p>
 
             <a href="mailto:goin.eah@gmail.com">
+
                 goin.eah@gmail.com
+
             </a>
 
             <br>
 
             <a href="tel:+33633959785">
+
                 06 33 95 97 85
+
             </a>
 
         </p>
 
         <p class="note">
+
             Région lyonnaise · Interventions en France
+
         </p>
 
     </div>
@@ -2965,13 +3194,21 @@ footer a:hover{text-decoration:underline}
             <select name="activite">
 
                 <option>À préciser</option>
+
                 <option>Restaurant / Hôtellerie</option>
+
                 <option>Commerce / E-commerce</option>
+
                 <option>Salle de sport / Club</option>
+
                 <option>Artisanat</option>
+
                 <option>Artiste / Créateur</option>
+
                 <option>Entreprise de services</option>
+
                 <option>Association</option>
+
                 <option>Autre activité</option>
 
             </select>
@@ -2988,23 +3225,23 @@ footer a:hover{text-decoration:underline}
 
                 <option>Consulting EAH Lancement</option>
 
-                <option>Consulting EAH Développement 360</option>
+                <option>Consulting EAH Développement</option>
 
-                <option>Audit / diagnostic digital</option>
+                <option>Audit et diagnostic</option>
 
-                <option>Site internet / plateforme</option>
+                <option>Sites et plateformes</option>
 
-                <option>Marketing / référencement</option>
+                <option>Marketing et référencement</option>
 
-                <option>Studio photographie / vidéo</option>
+                <option>Audiovisuel</option>
 
-                <option>Communication graphique</option>
+                <option>Communication</option>
 
-                <option>HACCP / outils de gestion</option>
+                <option>Gestion et administration</option>
 
-                <option>EAH Starter - Cartes NFC</option>
+                <option>EAH Starter</option>
 
-                <option>EAH Gold - Plateforme et 50 cartes</option>
+                <option>EAH Gold</option>
 
                 <option>Autre prestation</option>
 
@@ -3021,9 +3258,13 @@ footer a:hover{text-decoration:underline}
                 <select name="duree">
 
                     <option>À définir</option>
+
                     <option>Prestation ponctuelle</option>
+
                     <option>1 mois</option>
+
                     <option>2 mois</option>
+
                     <option>Plus de 2 mois</option>
 
                 </select>
@@ -3032,15 +3273,20 @@ footer a:hover{text-decoration:underline}
 
             <label class="field">
 
-                Budget indicatif
+                Budget global envisagé
 
                 <select name="budget">
 
                     <option>À définir ensemble</option>
+
                     <option>Moins de 500 €</option>
+
                     <option>500 à 1 000 €</option>
+
                     <option>1 000 à 1 500 €</option>
+
                     <option>1 500 à 3 000 €</option>
+
                     <option>Plus de 3 000 €</option>
 
                 </select>
@@ -3056,7 +3302,7 @@ footer a:hover{text-decoration:underline}
             <textarea name="message"
                       id="projectMessage"
                       maxlength="3000"
-                      placeholder="Vos objectifs, votre site actuel, vos besoins en communication, les solutions souhaitées..."
+                      placeholder="Votre activité, vos besoins, votre site actuel, vos objectifs..."
                       required></textarea>
 
         </label>
@@ -3069,9 +3315,10 @@ footer a:hover{text-decoration:underline}
 
                 J'ai pris connaissance de la
 
-                <a href="#confidentialite"
-                   style="text-decoration:underline">
+                <a href="#confidentialite">
+
                     politique de confidentialité
+
                 </a>
 
                 et je demande le traitement de ma demande.
@@ -3080,9 +3327,12 @@ footer a:hover{text-decoration:underline}
 
         </label>
 
-        <button class="btn" type="submit">
+        <button class="btn"
+                id="submitRequest"
+                type="submit"
+                disabled>
 
-            Préparer ma demande →
+            Préparer ma demande ↗
 
         </button>
 
@@ -3120,13 +3370,17 @@ footer a:hover{text-decoration:underline}
                 <button class="btn"
                         type="button"
                         id="openMail">
+
                     Ouvrir ma messagerie
+
                 </button>
 
                 <button class="btn outline"
                         type="button"
                         id="copyMail">
+
                     Copier ma demande
+
                 </button>
 
             </div>
@@ -3134,7 +3388,8 @@ footer a:hover{text-decoration:underline}
             <p class="note">
 
                 Votre demande n'est pas encore envoyée.
-                Vous devez l'envoyer depuis
+
+                Vous devez la transmettre depuis
                 votre application de messagerie.
 
             </p>
@@ -3144,8 +3399,10 @@ footer a:hover{text-decoration:underline}
         <noscript>
 
             <p>
+
                 Activez JavaScript ou contactez-nous
                 directement par e-mail.
+
             </p>
 
         </noscript>
@@ -3165,7 +3422,9 @@ footer a:hover{text-decoration:underline}
 <div class="wrap">
 
     <span class="eyebrow">
+
         Informations professionnelles
+
     </span>
 
     <h2>Informations légales.</h2>
@@ -3175,39 +3434,58 @@ footer a:hover{text-decoration:underline}
         <summary>Mentions légales</summary>
 
         <p>
+
             <strong>Éditeur :</strong>
+
             Emeric GOIN — Entrepreneur individuel,
             exerçant sous le nom EAH Conformité.
+
         </p>
 
         <p>
+
             <strong>Adresse professionnelle :</strong>
+
             À compléter avant publication.
+
         </p>
 
         <p>
+
             <strong>SIREN / SIRET :</strong>
+
             À compléter avant publication.
+
         </p>
 
         <p>
+
             <strong>Responsable de publication :</strong>
+
             Emeric GOIN.
+
         </p>
 
         <p>
+
             <strong>Contact :</strong>
+
             goin.eah@gmail.com
+
         </p>
 
         <p>
+
             <strong>Téléphone :</strong>
+
             06 33 95 97 85
+
         </p>
 
         <p>
 
             <strong>Hébergeur :</strong>
+
             Cloudflare Pages — Cloudflare, Inc.
             101 Townsend Street,
             San Francisco, CA 94107,
@@ -3216,7 +3494,9 @@ footer a:hover{text-decoration:underline}
             <a href="https://www.cloudflare.com/"
                target="_blank"
                rel="noopener noreferrer">
+
                 www.cloudflare.com
+
             </a>
 
         </p>
@@ -3228,37 +3508,49 @@ footer a:hover{text-decoration:underline}
         <summary>Politique de confidentialité</summary>
 
         <p>
+
             EAH Conformité utilise les informations
-            communiquées par les prospects et clients
-            afin de répondre aux demandes,
-            préparer des devis et assurer
-            le suivi des prestations.
+            communiquées par ses prospects et clients
+            pour répondre aux demandes, établir
+            des devis et assurer le suivi
+            des prestations.
+
         </p>
 
         <p>
+
             Les informations saisies dans le formulaire
-            sont utilisées localement pour préparer
-            un message électronique.
+            sont utilisées localement dans votre
+            navigateur afin de préparer un message
+            électronique.
+
             Elles sont transmises à EAH Conformité
             lorsque vous envoyez ce message.
+
         </p>
 
         <p>
+
             Les demandes de devis sont traitées
             notamment dans le cadre des mesures
             précontractuelles sollicitées.
+
             L'accès aux informations est limité
             aux personnes autorisées et aux
             prestataires techniques nécessaires.
+
         </p>
 
         <p>
-            La messagerie professionnelle est
-            hébergée par Google.
-            Les durées précises de conservation,
-            les garanties de transfert et les
-            informations relatives aux prestataires
-            doivent être complétées par l'éditeur.
+
+            La messagerie utilisée est hébergée
+            par Google.
+
+            Les durées de conservation, les garanties
+            de transfert et les informations relatives
+            aux prestataires doivent être complétées
+            par l'éditeur.
+
         </p>
 
         <p>
@@ -3267,7 +3559,9 @@ footer a:hover{text-decoration:underline}
             en écrivant à :
 
             <a href="mailto:goin.eah@gmail.com">
+
                 goin.eah@gmail.com
+
             </a>
 
         </p>
@@ -3280,7 +3574,9 @@ footer a:hover{text-decoration:underline}
             <a href="https://www.cnil.fr/"
                target="_blank"
                rel="noopener noreferrer">
+
                 www.cnil.fr
+
             </a>
 
         </p>
@@ -3289,57 +3585,76 @@ footer a:hover{text-decoration:underline}
 
     <details id="cookies">
 
-        <summary>Cookies et services techniques</summary>
+        <summary>
+
+            Cookies et services techniques
+
+        </summary>
 
         <p>
+
             Le présent code n'intègre aucun outil
-            de publicité comportementale,
-            de mesure d'audience ou de collecte
-            externe de formulaires.
+            de mesure d'audience, de publicité
+            comportementale ou de collecte externe
+            de formulaires.
+
         </p>
 
         <p>
+
             Les éventuels traceurs utilisés
-            par l'hébergeur et les services tiers
+            par l'hébergeur ou les services tiers
             doivent être vérifiés selon
             leur configuration effective.
+
         </p>
 
     </details>
 
     <details id="conditions">
 
-        <summary>Tarifs et conditions commerciales</summary>
+        <summary>
+
+            Tarifs et conditions commerciales
+
+        </summary>
 
         <p>
+
             Les tarifs affichés constituent
-            des prix de départ ou estimations.
-            Le prix définitif, le régime de TVA,
-            les quantités, délais, livrables,
-            déplacements et conditions de paiement
-            sont précisés dans le devis.
+            des prix de départ ou des estimations.
+
+            Les prestations, quantités, délais,
+            régime de TVA, conditions de paiement,
+            déplacements et frais éventuels sont
+            définis dans un devis personnalisé.
+
         </p>
 
         <p>
+
             Une demande de renseignements ne
             constitue pas une commande ferme.
+
             Les prestations débutent conformément
             aux conditions contractuelles acceptées.
+
         </p>
 
         <p>
-            Les éventuels frais de services tiers,
-            abonnements, hébergements, domaines
-            et stockage sont définis dans
-            la proposition commerciale.
+
+            Les modalités précises de garantie
+            et de remboursement sont définies
+            dans les documents contractuels.
+
         </p>
 
         <!--
         AVANT PUBLICATION :
-        Compléter les mentions obligatoires,
-        les CGV applicables et le régime de TVA.
-        Ajouter les informations de médiation
-        si l'activité s'adresse aux consommateurs.
+        Compléter les informations obligatoires,
+        les CGV, les conditions de garantie,
+        le régime de TVA et les informations
+        de médiation si applicables.
         -->
 
     </details>
@@ -3375,23 +3690,33 @@ footer a:hover{text-decoration:underline}
     <div class="footer-links">
 
         <a href="#mentions-legales">
+
             Mentions légales
+
         </a>
 
         <a href="#confidentialite">
+
             Confidentialité
+
         </a>
 
         <a href="#cookies">
+
             Cookies
+
         </a>
 
         <a href="#conditions">
+
             Conditions
+
         </a>
 
         <a href="#contact">
+
             Contact
+
         </a>
 
     </div>
@@ -3410,25 +3735,31 @@ footer a:hover{text-decoration:underline}
 
 const CONFIG = {
 
-    email: "goin.eah@gmail.com",
+    email:"goin.eah@gmail.com",
 
-    prices: {
-        1: 40,
-        5: 70,
-        10: 100
+    prices:{
+
+        1:40,
+
+        5:70,
+
+        10:100
+
     },
 
-    extraOption: 5
+    extraOption:5
 
 };
 
 const euro = value =>
 
-    new Intl.NumberFormat("fr-FR", {
+    new Intl.NumberFormat("fr-FR",{
 
-        style: "currency",
-        currency: "EUR",
-        maximumFractionDigits: 0
+        style:"currency",
+
+        currency:"EUR",
+
+        maximumFractionDigits:0
 
     }).format(value);
 
@@ -3444,94 +3775,148 @@ function closeMenu(){
 
     nav.classList.remove("open");
 
-    menu.setAttribute("aria-expanded", "false");
+    menu.setAttribute("aria-expanded","false");
 
 }
 
-menu.addEventListener("click", () => {
+menu.addEventListener("click",()=>{
 
-    const open = nav.classList.toggle("open");
+    const opened = nav.classList.toggle("open");
 
-    menu.setAttribute("aria-expanded", String(open));
+    menu.setAttribute(
+
+        "aria-expanded",
+
+        String(opened)
+
+    );
 
 });
 
-nav.querySelectorAll("a").forEach(link => {
+nav.querySelectorAll("a").forEach(link=>{
 
-    link.addEventListener("click", closeMenu);
+    link.addEventListener("click",closeMenu);
 
 });
 
-document.addEventListener("keydown", event => {
+document.addEventListener("keydown",event=>{
 
-    if(event.key === "Escape") closeMenu();
+    if(event.key==="Escape") closeMenu();
 
 });
 
 /* =========================================
-   PORTFOLIO
+   PORTFOLIO ET LIENS CLIENTS
 ========================================= */
 
 const PROJECTS = [
 
     {
-        category: "Artiste",
-        title: "Peter Ants",
+
+        category:"Restauration",
+
+        title:"Le Jardin d'Émile",
+
         description:
-            "Galerie artistique, présentation des œuvres et identité digitale.",
-        image: "artiste.jpg",
-        url: "https://peter-ants.pages.dev/",
-        demo: false
+
+            "Communication digitale, présentation de l'établissement et expérience client.",
+
+        image:"restaurant.jpg",
+
+        url:"https://eahconform.github.io/Jardin-Emile/",
+
+        status:"Réalisation EAH"
+
     },
 
     {
-        category: "Artisan",
-        title: "EGT Tahrati",
+
+        category:"Commerce & E-commerce",
+
+        title:"EAH Club",
+
         description:
+
+            "Catalogue digital, boutique e-commerce et solutions de fidélisation.",
+
+        image:"e-commerce.jpg",
+
+        url:"https://eahconform.github.io/EAH-club/",
+
+        status:"Démonstrateur e-commerce"
+
+    },
+
+    {
+
+        category:"Sport & Coaching",
+
+        title:"EAH Sport",
+
+        description:
+
+            "Plateforme sportive, espaces personnels, contenus et suivi des pratiquants.",
+
+        image:"sport.jpg",
+
+        url:"https://eahconform.github.io/EAH-SPORT/",
+
+        status:"Réalisation EAH"
+
+    },
+
+    {
+
+        category:"Artisanat",
+
+        title:"EGT Tahrati",
+
+        description:
+
             "Présentation professionnelle, visibilité digitale et solutions NFC.",
-        image: "artisan.jpg",
-        url: "https://eahconform.github.io/egt-tahrati/",
-        demo: false
+
+        image:"artisan.jpg",
+
+        url:"https://eahconform.github.io/egt-tahrati/",
+
+        status:"Réalisation EAH"
+
     },
 
     {
-        category: "Restaurant",
-        title: "Le Jardin d'Émile",
+
+        category:"Art & Création",
+
+        title:"Peter Ants",
+
         description:
-            "Communication digitale et valorisation de l'expérience client.",
-        image: "restaurant.jpg",
-        url: "https://eahconform.github.io/Jardin-Emile/",
-        demo: false
+
+            "Galerie artistique, présentation des œuvres et identité digitale.",
+
+        image:"artiste.jpg",
+
+        url:"https://peter-ants.pages.dev/",
+
+        status:"Réalisation EAH"
+
     },
 
     {
-        category: "Coaching sportif",
-        title: "EAH Sport",
-        description:
-            "Plateforme sportive, espaces personnels, exercices et suivi.",
-        image: "sport.jpg",
-        url: "https://eahconform.github.io/EAH-SPORT/",
-        demo: false
-    },
 
-    {
-        category: "Escalade",
-        title: "EAH Climbing",
-        description:
-            "Blocs interactifs, communauté, certifications vidéo et passeports sportifs.",
-        image: "climbing.jpg",
-        url: "https://eahconform.github.io/EAH-Climbing/",
-        demo: true
-    },
+        category:"Escalade & Innovation",
 
-    {
-        category: "Commerce",
-        title: "EAH Club",
+        title:"EAH Climbing",
+
         description:
-            "Démonstrateur e-commerce, catalogue et fidélisation numérique.",
-        image: "e-commerce.jpg",
-        url: "https://eahconform.github.io/EAH-club/",
-        demo: true
+
+            "Blocs interactifs, certifications vidéo, communauté et passeports sportifs NFC.",
+
+        image:"climbing.jpg",
+
+        url:"https://eahconform.github.io/EAH-Climbing/",
+
+        status:"Réalisation EAH — Aperçu public"
+
     }
 
 ];
@@ -3540,78 +3925,122 @@ const projectsContainer =
 
     document.getElementById("projects");
 
-PROJECTS.forEach(project => {
+PROJECTS.forEach(project=>{
 
-    const article = document.createElement("article");
+    const article =
 
-    article.className = "panel project";
+        document.createElement("article");
 
-    const visual = document.createElement("div");
+    article.className = "project";
 
-    visual.className = "project-image";
+    const visual =
 
-    const fallback = document.createElement("span");
+        document.createElement("a");
+
+    visual.className = "project-visual";
+
+    visual.href = project.url;
+
+    visual.target = "_blank";
+
+    visual.rel = "noopener noreferrer";
+
+    visual.setAttribute(
+
+        "aria-label",
+
+        "Découvrir " + project.title +
+        " dans un nouvel onglet"
+
+    );
+
+    const fallback =
+
+        document.createElement("div");
+
+    fallback.className = "project-fallback";
 
     fallback.textContent = project.title;
 
-    const image = document.createElement("img");
+    const image =
+
+        document.createElement("img");
 
     image.src = project.image;
 
-    image.alt = "Réalisation EAH : " + project.title;
+    image.alt = project.title;
 
     image.loading = "lazy";
 
     image.decoding = "async";
 
-    image.addEventListener("error", () => {
+    image.addEventListener("error",()=>{
 
-        if(project.title === "EAH Climbing" &&
-           !image.dataset.fallback){
-
-            image.dataset.fallback = "1";
-
-            image.src = "sport.jpg";
-
-        }else{
-
-            image.hidden = true;
-
-        }
+        image.hidden = true;
 
     });
 
-    visual.append(fallback, image);
+    const overlay =
 
-    const body = document.createElement("div");
+        document.createElement("div");
+
+    overlay.className = "project-overlay";
+
+    const visualText =
+
+        document.createElement("span");
+
+    visualText.textContent = "Découvrir le site";
+
+    const arrow =
+
+        document.createElement("span");
+
+    arrow.className = "project-arrow";
+
+    arrow.textContent = "↗";
+
+    overlay.append(visualText,arrow);
+
+    visual.append(fallback,image,overlay);
+
+    const body =
+
+        document.createElement("div");
 
     body.className = "project-body";
 
-    const category = document.createElement("span");
+    const category =
 
-    category.className = "tag";
+        document.createElement("span");
+
+    category.className = "eyebrow";
 
     category.textContent = project.category;
 
-    const title = document.createElement("h3");
+    const title =
+
+        document.createElement("h3");
 
     title.textContent = project.title;
 
-    const description = document.createElement("p");
+    const description =
+
+        document.createElement("p");
 
     description.textContent = project.description;
 
-    const status = document.createElement("span");
+    const status =
 
-    status.className = "note";
+        document.createElement("span");
 
-    status.textContent = project.demo
+    status.className = "project-status";
 
-        ? "Aperçu de démonstration"
+    status.textContent = project.status;
 
-        : "Réalisation EAH";
+    const link =
 
-    const link = document.createElement("a");
+        document.createElement("a");
 
     link.href = project.url;
 
@@ -3619,26 +4048,30 @@ PROJECTS.forEach(project => {
 
     link.rel = "noopener noreferrer";
 
-    link.textContent = "Découvrir le site ↗";
+    link.textContent = "Explorer la réalisation ↗";
 
     body.append(
 
         category,
+
         title,
+
         description,
+
         status,
+
         link
 
     );
 
-    article.append(visual, body);
+    article.append(visual,body);
 
     projectsContainer.appendChild(article);
 
 });
 
 /* =========================================
-   CONFIGURATEUR STARTER
+   CONFIGURATEUR NFC
 ========================================= */
 
 const OPTIONS = [
@@ -3663,13 +4096,17 @@ const optionsContainer =
 
     document.getElementById("options");
 
-OPTIONS.forEach(option => {
+OPTIONS.forEach(option=>{
 
-    const label = document.createElement("label");
+    const label =
+
+        document.createElement("label");
 
     label.className = "option";
 
-    const checkbox = document.createElement("input");
+    const checkbox =
+
+        document.createElement("input");
 
     checkbox.type = "checkbox";
 
@@ -3677,11 +4114,13 @@ OPTIONS.forEach(option => {
 
     checkbox.value = option;
 
-    const text = document.createElement("span");
+    const text =
+
+        document.createElement("span");
 
     text.textContent = option;
 
-    label.append(checkbox, text);
+    label.append(checkbox,text);
 
     optionsContainer.appendChild(label);
 
@@ -3707,9 +4146,15 @@ function calculate(){
 
         )
 
-    ).map(input => input.value);
+    ).map(input=>input.value);
 
-    const extras = Math.max(0, selected.length - 1);
+    const extras = Math.max(
+
+        0,
+
+        selected.length - 1
+
+    );
 
     const total =
 
@@ -3735,13 +4180,17 @@ function calculate(){
 
 document.getElementById("configurator")
 
-    .addEventListener("change", calculate);
+    .addEventListener("change",calculate);
 
 calculate();
 
 /* =========================================
-   SÉLECTION DES OFFRES
+   FORMULAIRE — CONFIGURATION
 ========================================= */
+
+const form =
+
+    document.getElementById("contactForm");
 
 const offerSelect =
 
@@ -3750,60 +4199,6 @@ const offerSelect =
 const projectMessage =
 
     document.getElementById("projectMessage");
-
-document.querySelectorAll("[data-offer]")
-
-    .forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            offerSelect.value = link.dataset.offer;
-
-        });
-
-    });
-
-document.getElementById("starterRequest")
-
-    .addEventListener("click", () => {
-
-        const estimate = calculate();
-
-        offerSelect.value = "EAH Starter - Cartes NFC";
-
-        const request = [
-
-            "Demande EAH Starter",
-
-            "Quantité : " + estimate.quantity,
-
-            "Options : " +
-
-                (estimate.selected.join(", ") ||
-
-                 "Aucune option sélectionnée"),
-
-            "Estimation : " + euro(estimate.total)
-
-        ].join("\n");
-
-        const existing = projectMessage.value.trim();
-
-        projectMessage.value = existing
-
-            ? existing + "\n\n" + request
-
-            : request;
-
-    });
-
-/* =========================================
-   FORMULAIRE DE CONTACT
-========================================= */
-
-const form =
-
-    document.getElementById("contactForm");
 
 const status =
 
@@ -3821,7 +4216,117 @@ let preparedSubject = "";
 
 let preparedBody = "";
 
-form.addEventListener("submit", event => {
+document.getElementById("submitRequest")
+
+    .disabled = false;
+
+function invalidatePreview(){
+
+    if(!emailPreview.hidden){
+
+        emailPreview.hidden = true;
+
+        preparedBody = "";
+
+        preparedSubject = "";
+
+        emailBody.value = "";
+
+        status.textContent =
+
+            "Votre demande a été modifiée. Préparez-la à nouveau.";
+
+    }
+
+}
+
+form.addEventListener("input",invalidatePreview);
+
+form.addEventListener("change",invalidatePreview);
+
+/* =========================================
+   SÉLECTION AUTOMATIQUE DES OFFRES
+========================================= */
+
+document.querySelectorAll("[data-offer]")
+
+    .forEach(link=>{
+
+        link.addEventListener("click",()=>{
+
+            offerSelect.value =
+
+                link.dataset.offer;
+
+            invalidatePreview();
+
+        });
+
+    });
+
+let previousStarterRequest = "";
+
+document.getElementById("starterRequest")
+
+    .addEventListener("click",()=>{
+
+        const estimate = calculate();
+
+        offerSelect.value = "EAH Starter";
+
+        const request = [
+
+            "Demande EAH Starter",
+
+            "Quantité : " + estimate.quantity,
+
+            "Options : " +
+
+            (
+
+                estimate.selected.join(", ") ||
+
+                "Aucune option sélectionnée"
+
+            ),
+
+            "Estimation : " + euro(estimate.total)
+
+        ].join("\n");
+
+        let existing =
+
+            projectMessage.value;
+
+        if(previousStarterRequest){
+
+            existing = existing.replace(
+
+                previousStarterRequest,
+
+                ""
+
+            ).trim();
+
+        }
+
+        projectMessage.value = existing
+
+            ? existing + "\n\n" + request
+
+            : request;
+
+        previousStarterRequest = request;
+
+        invalidatePreview();
+
+    });
+
+/* =========================================
+   PRÉPARATION DE LA DEMANDE
+========================================= */
+
+form.addEventListener("submit",event=>{
 
     event.preventDefault();
 
@@ -3831,21 +4336,23 @@ form.addEventListener("submit", event => {
 
     const value = name =>
 
-        String(data.get(name) || "").trim()
+        String(data.get(name)||"").trim()
 
         || "Non renseigné";
 
-    if(!String(data.get("nom") || "").trim() ||
+    if(
 
-       !String(data.get("entreprise") || "").trim() ||
+        !String(data.get("nom")||"").trim() ||
 
-       !String(data.get("message") || "").trim()){
+        !String(data.get("entreprise")||"").trim() ||
+
+        !String(data.get("message")||"").trim()
+
+    ){
 
         status.textContent =
 
-            "Merci de compléter votre identité, " +
-
-            "votre entreprise et votre projet.";
+            "Merci de compléter votre identité, votre entreprise et votre projet.";
 
         return;
 
@@ -3855,7 +4362,9 @@ form.addEventListener("submit", event => {
 
         "EAH - Demande de projet - " +
 
-        value("entreprise").replace(/[\r\n]/g, " ");
+        value("entreprise")
+
+            .replace(/[\r\n]/g," ");
 
     preparedBody = [
 
@@ -3895,7 +4404,7 @@ form.addEventListener("submit", event => {
 
         "",
 
-        "Description :",
+        "Description du projet :",
 
         value("message"),
 
@@ -3913,45 +4422,25 @@ form.addEventListener("submit", event => {
 
     status.textContent =
 
-        "Votre demande est prête. " +
-
-        "Vous pouvez maintenant ouvrir votre messagerie.";
+        "Votre demande est prête. Vous pouvez ouvrir votre messagerie pour la transmettre.";
 
     emailPreview.scrollIntoView({
 
-        behavior: "smooth",
+        behavior:"smooth",
 
-        block: "nearest"
+        block:"nearest"
 
     });
 
 });
 
-form.addEventListener("input", () => {
-
-    if(!emailPreview.hidden){
-
-        emailPreview.hidden = true;
-
-        preparedBody = "";
-
-        preparedSubject = "";
-
-        status.textContent =
-
-            "Demande modifiée. Préparez-la à nouveau.";
-
-    }
-
-});
-
 /* =========================================
-   ENVOI PAR MESSAGERIE
+   TRANSMISSION PAR MESSAGERIE
 ========================================= */
 
 document.getElementById("openMail")
 
-    .addEventListener("click", () => {
+    .addEventListener("click",()=>{
 
         if(!preparedBody) return;
 
@@ -3971,11 +4460,7 @@ document.getElementById("openMail")
 
             status.textContent =
 
-                "Votre demande est longue. " +
-
-                "Copiez le récapitulatif puis collez-le " +
-
-                "dans le message ouvert.";
+                "Votre demande est longue. Copiez le récapitulatif et collez-le dans votre message.";
 
             mailto =
 
@@ -3993,7 +4478,9 @@ document.getElementById("openMail")
 
 document.getElementById("copyMail")
 
-    .addEventListener("click", async () => {
+    .addEventListener("click",async()=>{
+
+        if(!preparedBody) return;
 
         try{
 
@@ -4015,37 +4502,27 @@ document.getElementById("copyMail")
 
             status.textContent =
 
-                "Sélectionnez et copiez le texte manuellement.";
+                "Vous pouvez copier manuellement le texte sélectionné.";
 
         }
 
     });
 
 /* =========================================
-   INFORMATIONS LÉGALES
+   OUVERTURE DES RUBRIQUES LÉGALES
 ========================================= */
 
-function openLegalSection(){
+function openDetails(){
 
     const id = location.hash.slice(1);
 
-    const allowed = [
+    const element =
 
-        "mentions-legales",
+        document.getElementById(id);
 
-        "confidentialite",
+    if(element && element.tagName==="DETAILS"){
 
-        "cookies",
-
-        "conditions"
-
-    ];
-
-    if(allowed.includes(id)){
-
-        const element = document.getElementById(id);
-
-        if(element) element.open = true;
+        element.open = true;
 
     }
 
@@ -4055,23 +4532,27 @@ window.addEventListener(
 
     "hashchange",
 
-    openLegalSection
+    openDetails
 
 );
 
-openLegalSection();
-
 document.querySelectorAll('a[href^="#"]')
 
-    .forEach(link => {
+    .forEach(link=>{
 
-        link.addEventListener("click", () => {
+        link.addEventListener("click",()=>{
 
-            const id = link.getAttribute("href").slice(1);
+            const id =
 
-            const element = document.getElementById(id);
+                link.getAttribute("href").slice(1);
 
-            if(element && element.tagName === "DETAILS"){
+            const element =
+
+                document.getElementById(id);
+
+            if(element &&
+
+               element.tagName==="DETAILS"){
 
                 element.open = true;
 
@@ -4080,6 +4561,8 @@ document.querySelectorAll('a[href^="#"]')
         });
 
     });
+
+openDetails();
 
 /* =========================================
    ANNÉE AUTOMATIQUE
