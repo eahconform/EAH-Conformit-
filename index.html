@@ -72,6 +72,21 @@ body{font-size:15px;line-height:1.75}h1,h2{font-weight:400;letter-spacing:-.06em
 .other-option-details[hidden]{display:none}
 .other-option-details label{display:block;font-size:12px;font-weight:600;margin-bottom:5px}
 .other-option-details textarea{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;padding:10px;font:inherit;font-size:13px;resize:vertical;min-height:64px}
+/* Diaporama d'accueil EAH : e-commerce, sport et restaurant. */
+.hero-carousel .hero-slide{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out;pointer-events:none}
+.hero-carousel .hero-slide.is-active{opacity:1}
+.hero-carousel:after{pointer-events:none}
+.hero-carousel-controls{position:absolute;right:clamp(16px,4.4vw,82px);bottom:82px;z-index:2;display:flex;align-items:center;gap:8px;padding:5px 9px;background:#102e2599;border:1px solid #f3e4c642;border-radius:30px;backdrop-filter:blur(8px)}
+.hero-carousel-controls[hidden]{display:none}
+.hero-carousel-controls button{display:grid;place-items:center;cursor:pointer;background:transparent;color:#f5e6ca;border:0;margin:0;padding:0}
+.hero-carousel-controls button:focus-visible{outline:2px solid #ecd2aa;outline-offset:2px}
+.hero-dot{width:26px;height:30px}
+.hero-dot:before{content:'';display:block;width:7px;height:7px;border-radius:12px;background:#f5e6ca85;transition:width .25s,background .25s}
+.hero-dot.is-active:before{width:19px;background:#f0d7b1}
+.hero-dot:disabled{opacity:.3;cursor:default}
+.hero-pause{font-size:15px;width:30px;height:30px;border-left:1px solid #f5e6ca40!important}
+@media(max-width:850px){.hero-carousel-controls{right:16px;bottom:15px}}
+@media(prefers-reduced-motion:reduce){.hero-carousel .hero-slide,.hero-dot:before{transition:none}}
 </style>
 <!-- Licences des polices intégrées :
 Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
@@ -274,7 +289,17 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></header>
 <main id="main">
 <section class="hero" id="accueil">
-<div class="hero-visual"><img src="./accueil.jpg" onerror="this.hidden=true" alt="Composition illustrative avec ordinateur, smartphone et carte NFC dans un univers vert et champagne" fetchpriority="high"></div>
+<div class="hero-visual hero-carousel" id="hero-carousel" role="region" aria-label="Exemples de solutions digitales EAH">
+  <img class="hero-slide is-active" src="./accueil.jpg" alt="Boutique e-commerce premium et carte digitale EAH" fetchpriority="high">
+  <img class="hero-slide" src="./accueil-sport.jpg" alt="Plateforme de coaching sportif et carte digitale du coach" fetchpriority="low" aria-hidden="true">
+  <img class="hero-slide" src="./accueil-restaurant.jpg" alt="Site de restaurant et carte digitale avec menu et réservation" fetchpriority="low" aria-hidden="true">
+  <div class="hero-carousel-controls" id="hero-carousel-controls" hidden>
+    <button class="hero-dot is-active" type="button" aria-label="Afficher le e-commerce" aria-pressed="true" data-slide="0"></button>
+    <button class="hero-dot" type="button" aria-label="Afficher le sport" aria-pressed="false" data-slide="1"></button>
+    <button class="hero-dot" type="button" aria-label="Afficher le restaurant" aria-pressed="false" data-slide="2"></button>
+    <button class="hero-pause" type="button" aria-label="Mettre en pause le diaporama">Ⅱ</button>
+  </div>
+</div>
 <div class="wrap hero-inner"><div class="hero-copy"><span class="eyebrow">Votre partenaire digital</span><h1>Le digital.<br>Plus simple.<br><em>Plus efficace.</em></h1><p>Une identité forte, des outils sur mesure et une présence digitale à la hauteur de vos ambitions.</p><div class="actions"><a class="btn primary-gold" href="#digital">Découvrir nos solutions <span class="arrow">›</span></a><a class="btn hero-outline" href="#contact" data-offer="Rendez-vous offert / audit">Mon rendez-vous offert</a></div></div><p class="hero-illustration">Visuel d’ambiance illustratif</p></div>
 <div class="hero-navigation"><div class="wrap hero-bottom"><a href="#nfc"><span>Cartes connectées NFC</span><span class="arrow">›</span></a><a href="#web"><span>Création de sites internet</span><span class="arrow">›</span></a><a href="#consulting"><span>Consulting digital</span><span class="arrow">›</span></a></div></div>
 </section>
@@ -334,6 +359,75 @@ document.querySelectorAll('[data-offer]').forEach(a=>a.addEventListener('click',
 const now=new Date();document.querySelector('#date').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');document.querySelector('#year').textContent=now.getFullYear();
 function openLegal(){const target=document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true;}window.addEventListener('hashchange',openLegal);openLegal();
 form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const f=new FormData(form);const body=['Bonjour EAH Conformité,','','Je souhaite prendre rendez-vous.','Nom : '+f.get('nom'),'Entreprise : '+(f.get('entreprise')||'Non renseignée'),'E-mail : '+f.get('email'),'Téléphone : '+(f.get('telephone')||'Non renseigné'),'Offre : '+f.get('offre'),'Date : '+(f.get('date')||'À définir'),'Créneau : '+f.get('creneau'),'','Projet :',f.get('projet')].join('\n');document.querySelector('#status').textContent='Votre demande est prête. Envoyez le message depuis votre messagerie pour nous la transmettre.';location.href='mailto:goin.eah@gmail.com?subject='+encodeURIComponent('EAH — Demande de rendez-vous : '+f.get('offre'))+'&body='+encodeURIComponent(body);});
+// Accueil : fondu toutes les 5 secondes, sélection manuelle et pause.
+(function(){
+  const root=document.getElementById('hero-carousel');
+  if(!root)return;
+  const slides=Array.from(root.querySelectorAll('.hero-slide'));
+  const controls=root.querySelector('.hero-carousel-controls');
+  const dots=Array.from(root.querySelectorAll('.hero-dot'));
+  const pauseButton=root.querySelector('.hero-pause');
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const available=new Set();
+  let active=0, timer=null, paused=reduced.matches, started=false;
+  function show(index){
+    if(!available.has(index))return;
+    active=index;
+    slides.forEach((img,i)=>{
+      img.classList.toggle('is-active',i===active);
+      img.setAttribute('aria-hidden',String(i!==active));
+    });
+    dots.forEach((dot,i)=>{
+      dot.classList.toggle('is-active',i===active);
+      dot.setAttribute('aria-pressed',String(i===active));
+    });
+  }
+  function stop(){clearTimeout(timer);timer=null;}
+  function schedule(){
+    stop();
+    if(paused||document.hidden||available.size<2)return;
+    timer=setTimeout(()=>{
+      const order=[...available].sort((a,b)=>a-b);
+      const next=order[(order.indexOf(active)+1)%order.length];
+      started=true;show(next);schedule();
+    },5000);
+  }
+  function updatePause(){
+    pauseButton.textContent=paused?'▶':'Ⅱ';
+    pauseButton.setAttribute('aria-label',paused?'Relancer le diaporama':'Mettre en pause le diaporama');
+  }
+  function loaded(index){
+    available.add(index);
+    dots[index].disabled=false;
+    if(!available.has(active)||index===active||(!started&&index<active))show(index);
+    controls.hidden=available.size<2;
+    if(timer===null)schedule();
+  }
+  function failed(index){
+    available.delete(index);
+    dots[index].disabled=true;
+    slides[index].hidden=true;
+    if(active===index&&available.size)show([...available].sort((a,b)=>a-b)[0]);
+    controls.hidden=available.size<2;
+    if(available.size<2)stop();
+  }
+  slides.forEach((img,index)=>{
+    dots[index].disabled=true;
+    img.addEventListener('load',()=>loaded(index),{once:true});
+    img.addEventListener('error',()=>failed(index),{once:true});
+    if(img.complete){if(img.naturalWidth>0)loaded(index);else failed(index);}
+  });
+  dots.forEach((dot,index)=>dot.addEventListener('click',()=>{
+    if(!available.has(index))return;
+    started=true;paused=true;show(index);updatePause();stop();
+  }));
+  pauseButton.addEventListener('click',()=>{
+    paused=!paused;updatePause();schedule();
+  });
+  document.addEventListener('visibilitychange',schedule);
+  reduced.addEventListener?.('change',e=>{paused=e.matches;updatePause();schedule();});
+  updatePause();
+})();
 </script>
 </body>
 </html>
