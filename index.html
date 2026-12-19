@@ -203,7 +203,12 @@ body{font-size:15px;line-height:1.75}h1,h2{font-weight:400;letter-spacing:-.06em
 #nfc .nfc-validation{color:#8e302b;font-size:12px;margin-top:8px}
 #nfc .nfc-card .card-logo img{object-fit:contain;background:#fffdf7}
 #nfc .nfc-card .card-person-copy strong{overflow:hidden;text-overflow:ellipsis;max-width:100%}
-#nfc .phone-display b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Le nom reste entièrement visible, même lorsque le profil est personnalisé. */
+#nfc .phone{display:flex;flex-direction:column;min-height:max-content}
+#nfc .phone-display{height:auto;flex:1 0 auto;min-width:0;gap:clamp(4px,.65vw,8px)}
+#nfc .phone-display:before,#nfc .phone-display>*{flex-shrink:0}
+#nfc #live-phone-name{display:block;width:100%;max-width:100%;min-width:0;flex:0 0 auto;font-size:clamp(10px,1.3vw,14px);line-height:1.35;margin:4px 0 0;padding:1px 0 2px;white-space:normal;overflow-wrap:anywhere;overflow:visible;text-overflow:clip}
+@media(max-width:540px){#nfc .phone-display{gap:5px}#nfc #live-phone-name{font-size:11px;line-height:1.3;margin-top:3px;padding:1px 0}}
 #nfc .nfc-card .card-logo .media-fallback{color:#2e422e}
 #nfc .nfc-card{transition:background .22s,color .22s}
 #nfc .nfc-scene .scene-caption{line-height:1.5}
@@ -579,12 +584,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <div class="consultant-identity"><span class="eyebrow">Fondateur · Consultant digital</span><h3>Emeric Goin<span>.</span></h3><p>Stratégie, image, création et organisation : une approche transversale pour transformer vos besoins en outils concrets, cohérents et autonomes.</p></div>
         <div class="consultant-skill-head"><h4>Domaines d’intervention</h4><span>Points forts</span></div>
         <div class="consultant-skills">
-          <article class="consultant-skill" style="--level:98%;--delay:0ms"><div class="consultant-skill-title"><h5>Création web & plateformes</h5><span>Sur mesure</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Sites vitrines, boutiques, espaces personnalisés.</p></article>
-          <article class="consultant-skill" style="--level:93%;--delay:80ms"><div class="consultant-skill-title"><h5>Photo, vidéo & audiovisuel</h5><span>Création visuelle</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Shooting, prises de vue, drone FPV et montage.</p></article>
-          <article class="consultant-skill" style="--level:96%;--delay:160ms"><div class="consultant-skill-title"><h5>Cartes NFC & QR codes</h5><span>Connectivité</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Cartes digitales, profils et supports personnalisés.</p></article>
-          <article class="consultant-skill" style="--level:89%;--delay:240ms"><div class="consultant-skill-title"><h5>Communication & visibilité</h5><span>Accompagnement</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Contenus, réseaux sociaux et référencement.</p></article>
-          <article class="consultant-skill" style="--level:92%;--delay:320ms"><div class="consultant-skill-title"><h5>Consulting & stratégie digitale</h5><span>Plan d’action</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Audit, diagnostic et suivi de votre projet.</p></article>
-          <article class="consultant-skill" style="--level:90%;--delay:400ms"><div class="consultant-skill-title"><h5>Gestion & automatisation</h5><span>Organisation</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Outils de gestion, administration et maintenance.</p></article>
+          <article class="consultant-skill" style="--level:100%;--delay:0ms"><div class="consultant-skill-title"><h5>Création web & plateformes</h5><span>Sur mesure</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Sites vitrines, boutiques, espaces personnalisés.</p></article>
+          <article class="consultant-skill" style="--level:100%;--delay:80ms"><div class="consultant-skill-title"><h5>Photo, vidéo & audiovisuel</h5><span>Création visuelle</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Shooting, prises de vue, drone FPV et montage.</p></article>
+          <article class="consultant-skill" style="--level:100%;--delay:160ms"><div class="consultant-skill-title"><h5>Cartes NFC & QR codes</h5><span>Connectivité</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Cartes digitales, profils et supports personnalisés.</p></article>
+          <article class="consultant-skill" style="--level:100%;--delay:240ms"><div class="consultant-skill-title"><h5>Communication & visibilité</h5><span>Accompagnement</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Contenus, réseaux sociaux et référencement.</p></article>
+          <article class="consultant-skill" style="--level:100%;--delay:320ms"><div class="consultant-skill-title"><h5>Consulting & stratégie digitale</h5><span>Plan d’action</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Audit, diagnostic et suivi de votre projet.</p></article>
+          <article class="consultant-skill" style="--level:100%;--delay:400ms"><div class="consultant-skill-title"><h5>Gestion & automatisation</h5><span>Organisation</span></div><div class="consultant-meter" aria-hidden="true"><span></span></div><p>Outils de gestion, administration et maintenance.</p></article>
         </div>
         <p class="consultant-note">Jauges de présentation des domaines d’intervention, à titre illustratif ; elles ne constituent pas une notation certifiée.</p>
         <a class="btn primary-gold consultant-cta" href="#contact" data-offer="Rendez-vous offert / audit">Échanger avec notre consultant <span class="arrow">›</span></a>
