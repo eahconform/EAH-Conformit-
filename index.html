@@ -189,18 +189,14 @@ body{font-size:15px;line-height:1.75}h1,h2{font-weight:400;letter-spacing:-.06em
 #nfc .nfc-color-row{display:flex;align-items:center;gap:9px}
 #nfc .nfc-field input[type=color]{height:43px;min-width:52px;width:62px;padding:4px;cursor:pointer}
 #nfc .nfc-color-row output{font-size:12px;font-weight:600;white-space:nowrap;letter-spacing:.04em}
-#nfc .nfc-field input[type=file]{font-size:11px;padding:7px;min-height:42px;cursor:pointer}
-#nfc .nfc-field input[type=file]::file-selector-button{border:0;border-radius:5px;padding:7px 10px;margin-right:8px;background:#e1e9d9;color:#2c4b35;cursor:pointer;font:inherit}
 #nfc .nfc-field textarea{resize:vertical;min-height:75px}
-#nfc .nfc-file-help{margin:7px 0 0;font-size:11px;color:#526250;line-height:1.5}
 #nfc .nfc-consent{display:flex;align-items:start;gap:8px;font-size:12px;line-height:1.5;margin:12px 0}
 #nfc .nfc-consent input{accent-color:#30523b;margin-top:2px;flex:none}
-#nfc .nfc-consent a,#nfc .nfc-file-help a{text-decoration:underline}
+#nfc .nfc-consent a{text-decoration:underline}
 #nfc .estimate{padding-top:0;border-top:0}
 #nfc .estimate .amount{font-size:34px}
 #nfc .estimate .btn{min-height:48px;justify-content:center;cursor:pointer}
 #nfc .nfc-submit-info{margin:12px 0 0;font-size:11px;line-height:1.5}
-#nfc .nfc-validation{color:#8e302b;font-size:12px;margin-top:8px}
 #nfc .nfc-card .card-logo img{object-fit:contain;background:#fffdf7}
 #nfc .nfc-card .card-person-copy strong{overflow:hidden;text-overflow:ellipsis;max-width:100%}
 /* Le nom reste entièrement visible, même lorsque le profil est personnalisé. */
@@ -212,11 +208,6 @@ body{font-size:15px;line-height:1.75}h1,h2{font-weight:400;letter-spacing:-.06em
 #nfc .nfc-card .card-logo .media-fallback{color:#2e422e}
 #nfc .nfc-card{transition:background .22s,color .22s}
 #nfc .nfc-scene .scene-caption{line-height:1.5}
-#nfc .nfc-inspiration-preview{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:12px;color:#4a5b48}
-#nfc .nfc-inspiration-preview img{width:66px;height:47px;object-fit:contain;border:1px solid #d6dacd;border-radius:7px;background:#fffdf7}
-#nfc .nfc-inspiration-preview span{overflow-wrap:anywhere;min-width:0}
-#nfc .nfc-inspiration-preview[hidden]{display:none}
-#nfc .nfc-fallback-mail{display:inline-block;margin-top:9px;font-size:11px;text-decoration:underline}
 #audiovisuel .av-grid{align-items:start}
 #audiovisuel .av-services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;border:0;background:transparent}
 #audiovisuel .av-item{padding:0;display:flex;gap:0;min-height:0;border:1px solid #ffffff2d;border-radius:12px;overflow:hidden;background:#ffffff06}
@@ -244,6 +235,11 @@ body{font-size:15px;line-height:1.75}h1,h2{font-weight:400;letter-spacing:-.06em
 @media(max-width:350px){.nfc-benefits,#audiovisuel .av-services{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.av-photo img,#nfc .nfc-card{transition:none}}
 
+/* Encadré de personnalisation et validation par e-mail */
+#nfc .nfc-mail-info{margin-top:16px;padding:15px 16px;border:1px solid #d1d9c8;background:#edf0e5;border-radius:10px;color:#23412d}
+#nfc .nfc-mail-info>strong{display:block;font-size:14px;line-height:1.4;margin-bottom:6px}
+#nfc .nfc-mail-info p{font-size:12px;line-height:1.55;margin:6px 0 0;color:#526250}
+#nfc .nfc-mail-info p strong{color:#254634}
 </style>
 <!-- Licences des polices intégrées :
 Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
@@ -480,21 +476,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <aside class="nfc-preview-col">
 <div class="nfc-scene" role="img" aria-label="Exemple de carte NFC personnalisée et de profil digital sur smartphone"><div class="nfc-card" id="live-nfc-card"><div><span class="ea-logo card-logo" aria-hidden="true"><span class="media-fallback">EAH</span><img id="live-card-logo" src="./logo-EAH.jpg" alt="" onerror="this.hidden=true"></span><small>NFC )))</small></div><div class="card-person"><div class="card-person-copy"><small>CARTE PROFESSIONNELLE</small><strong id="live-card-name">Emeric Goin</strong><span>Votre identité connectée</span></div><span class="ea-portrait card-portrait"><span class="media-fallback" aria-hidden="true">EG</span><img src="./profil.jpg" alt="Photo du profil de démonstration" onerror="this.hidden=true"></span></div><div><small>EAH CONFORMITÉ</small><small>›</small></div></div><div class="phone"><div class="phone-display"><span class="ea-portrait avatar phone-avatar"><span class="media-fallback" aria-hidden="true">EG</span><img src="./profil.jpg" alt="Photo du profil de démonstration" onerror="this.hidden=true"></span><b id="live-phone-name">Emeric Goin</b><small>Votre profil digital</small><div>Mon site ›</div><div>Mes réseaux ›</div><div>Mon contact ›</div><div>Donner un avis ›</div></div></div><div class="scene-caption"><span>Carte NFC personnalisée</span><span>Aperçu en direct</span></div></div>
 
-<p class="nfc-preview-note">Aperçu illustratif : testez la couleur principale, votre logo et le texte de la carte. La maquette finale sera validée ensemble.</p>
+<p class="nfc-preview-note">Aperçu illustratif : testez la couleur principale et le texte de la carte. Votre logo et vos inspirations pourront être ajoutés à votre e-mail. La maquette finale sera validée ensemble.</p>
 <div class="nfc-how"><h3>Comment ça marche ?</h3><ol>
 <li><b>1</b><span>Choisissez vos cartes et les fonctionnalités que vous souhaitez proposer.</span></li>
 <li><b>2</b><span>Nous personnalisons le design de votre carte et préparons les liens ou la solution digitale convenue.</span></li>
 <li><b>3</b><span>Votre client approche la carte de son téléphone compatible NFC et accède directement à votre univers.</span></li>
 </ol></div>
 </aside>
-<form class="config" id="configurateur" action="https://formsubmit.co/goin.eah@gmail.com" method="POST" enctype="multipart/form-data">
+<form class="config" id="configurateur" action="mailto:goin.eah@gmail.com" method="post" enctype="text/plain">
 <h3>Composez votre pack NFC.</h3>
-<input type="hidden" name="_subject" id="nfc-subject" value="EAH — Demande de devis NFC">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="Options sélectionnées" id="nfc-selected-options">
-<input type="hidden" name="Projet Gold" id="nfc-selected-packs">
-<input type="hidden" name="Estimation indicative" id="nfc-estimated-total">
-<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <fieldset><legend>Nombre de cartes</legend>
 <div class="qty"><label><input type="radio" name="Quantité" value="1" checked><span>1 carte<small>40 €</small></span></label>
 <label><input type="radio" name="Quantité" value="5" ><span>5 cartes<small>70 € <s>200 €*</s></small></span></label>
@@ -529,13 +519,12 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="nfc-form-grid">
 <label class="nfc-field">Texte sur la carte<input id="nfc-card-name" name="Texte sur la carte" maxlength="60" placeholder="Nom, prénom ou entreprise"></label>
 <label class="nfc-field">Couleur principale <span class="nfc-color-row"><input id="nfc-color" type="color" name="Couleur principale" value="#d9d8c5"><output id="nfc-color-value" for="nfc-color">#D9D8C5</output></span></label>
-<label class="nfc-field wide">Votre logo (facultatif)<input type="file" id="nfc-logo-file" name="Logo" accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp"></label>
-<label class="nfc-field wide">Modèle d’inspiration (facultatif)<input type="file" id="nfc-inspiration-file" name="Inspiration" accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp"></label>
-<div class="nfc-inspiration-preview wide" id="nfc-inspiration-preview" hidden><img alt="Modèle d’inspiration sélectionné" id="nfc-inspiration-img"><span id="nfc-inspiration-name"></span></div>
-<label class="nfc-field wide">Lien d’inspiration (facultatif)<input name="Lien d’inspiration" type="url" maxlength="300" placeholder="https://…"></label>
 </div>
-<p class="nfc-file-help">Formats PNG, JPG ou WebP · 4 Mo maximum par fichier. Vos images seront envoyées avec votre demande, pas publiées sur le site.</p>
-<p class="nfc-validation" role="alert" id="nfc-file-error" hidden></p>
+<div class="nfc-mail-info">
+<strong>Votre carte, imaginée avec vous.</strong>
+<p>Vous pourrez joindre votre logo, une image ou un modèle d’inspiration directement dans l’e-mail prérempli, avant de l’envoyer. Vous pouvez également y ajouter un lien d’inspiration.</p>
+<p><strong>EAH Conformité vous enverra, par retour de cet e-mail, un aperçu personnalisé de votre carte à valider avant sa réalisation.</strong></p>
+</div>
 </fieldset>
 <fieldset><legend>Vos coordonnées</legend><div class="nfc-form-grid">
 <label class="nfc-field">Nom et prénom *<input name="Nom et prénom" autocomplete="name" maxlength="100" required></label>
@@ -544,12 +533,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <label class="nfc-field">Téléphone<input type="tel" name="Téléphone" autocomplete="tel" maxlength="40"></label>
 <label class="nfc-field wide">Décrivez votre besoin<textarea name="Projet / remarques" rows="3" maxlength="1000" placeholder="Votre activité, liens à intégrer, objectifs…"></textarea></label>
 </div></fieldset>
-<label class="nfc-consent"><input type="checkbox" name="Accord envoi" value="Oui" required><span>J’accepte que mes informations et fichiers soient transmis à EAH Conformité via FormSubmit afin de traiter ma demande. <a href="#confidentialite">Confidentialité</a> · <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">Service d’envoi</a>.</span></label>
-<div class="estimate"><div><span class="eyebrow">Estimation</span><div class="amount" id="estimate" aria-live="polite">40 €</div></div><button class="btn" type="submit" id="configure">Envoyer ma demande <span class="arrow">›</span></button></div>
+<label class="nfc-consent"><input type="checkbox" name="Accord envoi" value="Oui" required><span>J’accepte que les informations envoyées par e-mail soient utilisées par EAH Conformité pour traiter ma demande. <a href="#confidentialite">Politique de confidentialité</a>.</span></label>
+<div class="estimate"><div><span class="eyebrow">Estimation</span><div class="amount" id="estimate" aria-live="polite">40 €</div></div><button class="btn" type="submit" id="configure" disabled>Préparer mon e-mail <span class="arrow">›</span></button></div>
 <p class="fine nfc-submit-info">* Comparaison avec le prix des cartes achetées à l’unité (40 € chacune), et non avec un ancien prix du pack. Livraison, fiscalité et montant final confirmés au devis. Les solutions sur mesure sont chiffrées séparément. Les fonctionnalités de fidélité et de boutique impliquent une solution digitale adaptée.</p>
-<p class="nfc-submit-info" id="nfc-form-status" role="status">Votre demande est envoyée à EAH Conformité via FormSubmit, après la vérification anti-spam éventuelle. Aucun paiement à cette étape.</p>
-<a class="nfc-fallback-mail" href="mailto:goin.eah@gmail.com" id="nfc-mail-fallback">Ou préparer un e-mail dans ma messagerie (pièces jointes à ajouter manuellement)</a>
-<noscript><p class="fine">Activez JavaScript pour calculer l’estimation et adapter les options au nombre de cartes.</p></noscript>
+<p class="nfc-submit-info" id="nfc-form-status" role="status">Votre messagerie s’ouvrira avec votre demande complète et personnalisée. Ajoutez vos pièces jointes si nécessaire, puis envoyez le message. Aucun paiement à cette étape.</p>
+<noscript><p class="fine">Activez JavaScript pour calculer l’estimation et préparer votre demande par e-mail.</p></noscript>
 </form>
 </div></div></section>
 <section class="section web-section" id="web"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Création de sites internet</span><h2>Un site à votre image.<br><em>Une expérience à part entière.</em></h2></div><p>Nous concevons des solutions digitales adaptées à votre activité, évolutives et faciles à prendre en main.</p></div>
@@ -632,10 +620,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></section>
 <section class="section consult" id="faq"><div class="wrap faq"><h2>Vos questions, <em>nos réponses.</em></h2><details><summary>Puis-je commander une prestation audiovisuelle séparément ?</summary><p>Oui, le périmètre du shooting, de la création vidéo ou du montage est établi sur devis selon vos besoins.</p></details><details><summary>Puis-je commander uniquement des cartes ou un site ?</summary><p>Oui. Nos prestations sont accessibles indépendamment d'une mission de consulting.</p></details><details><summary>Le premier rendez-vous est-il payant ?</summary><p>Non. Le premier échange, le devis, un audit marketing initial et un premier visuel de site sur mesure sont offerts sur rendez-vous.</p></details><details><summary>Comment se déroule une mission ?</summary><p>Principalement à distance avec un point d'avancement hebdomadaire. Les interventions en présentiel sont prévues au devis.</p></details><details><summary>Suis-je autonome à la fin de la mission ?</summary><p>Oui, avec les accès et outils convenus. La maintenance est facultative ; les éventuels frais techniques sont précisés au devis.</p></details><details><summary>Comment fonctionne la garantie ?</summary><p>Elle couvre les engagements expressément garantis au devis selon les modalités contractuelles.</p></details></div></section>
 <section class="section darksection" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><span class="eyebrow">Rendez-vous offert · Sans engagement</span><h2>Créons quelque chose de <em>remarquable.</em></h2><p>Parlez-nous de votre activité et de votre projet. Nous vous proposerons un premier échange adapté à vos besoins.</p><a class="contact-link" href="tel:+33633959785">06 33 95 97 85</a><a class="contact-link" href="mailto:goin.eah@gmail.com">goin.eah@gmail.com</a></div>
-<form id="rdv" class="contact-form"><label>Nom et prénom *<input name="nom" autocomplete="name" maxlength="100" required></label><label>Entreprise<input name="entreprise" autocomplete="organization" maxlength="100"></label><label>E-mail *<input type="email" name="email" autocomplete="email" maxlength="150" required></label><label>Téléphone<input type="tel" name="telephone" autocomplete="tel" maxlength="40"></label><label class="wide">Prestation souhaitée *<select id="offre" name="offre" required><option value="">Sélectionnez une offre</option><option>Rendez-vous offert / audit</option><option>Audiovisuel — shooting / vidéo</option><option>Carte NFC — 1 carte</option><option>Carte NFC — 5 cartes</option><option>Carte NFC — 10 cartes</option><option>Carte NFC — 50 cartes (sur devis)</option><option>Carte NFC — 100 cartes (sur devis)</option><option>Création de site — sur devis</option><option>Consulting Lancement — 1 000 €/mois</option><option>Consulting Développement — 1 500 €/mois</option><option>Consulting — sur devis</option><option>Autre / à définir</option></select></label><label>Date souhaitée<input type="date" name="date" id="date"></label><label>Créneau souhaité<select name="creneau"><option>À définir</option><option>Matin</option><option>Après-midi</option><option>Fin de journée</option></select></label><label class="wide">Votre projet *<textarea name="projet" maxlength="2000" placeholder="Votre activité, vos besoins, vos objectifs…" required></textarea></label><label class="wide consent"><input type="checkbox" required><span>J’accepte que mes informations soient utilisées pour répondre à ma demande. <a href="#confidentialite">Politique de confidentialité</a>.</span></label><button class="btn wide" type="submit">Préparer ma demande de RDV <span class="arrow">›</span></button><p class="fine wide" id="status" role="status">Votre application de messagerie s’ouvrira avec votre demande préremplie. Le rendez-vous sera confirmé après échange.</p><noscript><p class="fine wide">Contactez-nous directement par e-mail pour prendre rendez-vous.</p></noscript></form></div></section>
+<form id="rdv" class="contact-form" action="mailto:goin.eah@gmail.com" method="post" enctype="text/plain"><label>Nom et prénom *<input name="nom" autocomplete="name" maxlength="100" required></label><label>Entreprise<input name="entreprise" autocomplete="organization" maxlength="100"></label><label>E-mail *<input type="email" name="email" autocomplete="email" maxlength="150" required></label><label>Téléphone<input type="tel" name="telephone" autocomplete="tel" maxlength="40"></label><label class="wide">Prestation souhaitée *<select id="offre" name="offre" required><option value="">Sélectionnez une offre</option><option>Rendez-vous offert / audit</option><option>Audiovisuel — shooting / vidéo</option><option>Carte NFC — 1 carte</option><option>Carte NFC — 5 cartes</option><option>Carte NFC — 10 cartes</option><option>Carte NFC — 50 cartes (sur devis)</option><option>Carte NFC — 100 cartes (sur devis)</option><option>Création de site — sur devis</option><option>Consulting Lancement — 1 000 €/mois</option><option>Consulting Développement — 1 500 €/mois</option><option>Consulting — sur devis</option><option>Autre / à définir</option></select></label><label>Date souhaitée<input type="date" name="date" id="date"></label><label>Créneau souhaité<select name="creneau"><option>À définir</option><option>Matin</option><option>Après-midi</option><option>Fin de journée</option></select></label><label class="wide">Votre projet *<textarea name="projet" maxlength="2000" placeholder="Votre activité, vos besoins, vos objectifs…" required></textarea></label><label class="wide consent"><input type="checkbox" required><span>J’accepte que mes informations soient utilisées pour répondre à ma demande. <a href="#confidentialite">Politique de confidentialité</a>.</span></label><button class="btn wide" type="submit" id="rdv-submit" disabled>Préparer mon e-mail de RDV <span class="arrow">›</span></button><p class="fine wide" id="status" role="status">Votre messagerie s’ouvrira avec un e-mail personnalisé. Envoyez-le pour transmettre votre demande. EAH Conformité vous répondra pour convenir d’un rendez-vous.</p><noscript><p class="fine wide">Activez JavaScript pour préparer votre demande de rendez-vous par e-mail.</p></noscript></form></div></section>
 <dialog id="eah-lightbox" aria-labelledby="eah-lightbox-title"><header><h3 id="eah-lightbox-title"></h3><button type="button" id="eah-lightbox-close" autofocus>Fermer ×</button></header><img id="eah-lightbox-img" alt=""></dialog>
 </main>
-<footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="#accueil"><span class="ea-logo brand-logo" aria-hidden="true"><span class="media-fallback">EAH</span><img src="./logo-EAH.jpg" alt="" onerror="this.hidden=true"></span><span class="brand-text">EAH Conformité<small>Votre partenaire digital</small></span></a><p>Le digital. Plus simple. Plus efficace. · © <span id="year">2026</span> EAH Conformité</p><a href="#contact">Contact ›</a></div><div class="legal"><details id="mentions"><summary>Mentions légales</summary><p>EAH Conformité — Emeric GOIN, entrepreneur individuel. Contact : goin.eah@gmail.com · 06 33 95 97 85. Adresse professionnelle, SIREN/SIRET et identité de l’hébergeur effectif à compléter avant publication.</p></details><details id="confidentialite"><summary>Confidentialité</summary><p>Le formulaire de rendez-vous prépare un e-mail localement. Le configurateur NFC transmet les coordonnées, le projet et les fichiers sélectionnés à EAH Conformité via le prestataire FormSubmit lorsque vous envoyez votre demande. Les données servent à répondre à votre demande et préparer une éventuelle prestation. Le service peut utiliser une vérification anti-spam et traiter les données selon sa propre politique de confidentialité. Contact : goin.eah@gmail.com. Réclamation : <a href="https://www.cnil.fr/" target="_blank" rel="noopener noreferrer">CNIL</a>. Durée de conservation et informations sur les prestataires à compléter.</p></details><details><summary>Cookies et conditions</summary><p>Aucun traceur publicitaire n'est intégré au code. Le formulaire NFC utilise FormSubmit et sa vérification anti-spam éventuelle. Vérifier les services d'hébergement et médias externes avant publication. Les prix, taxes, frais éventuels, périmètres et garanties sont confirmés au devis. Une demande de rendez-vous ne constitue pas une commande.</p></details></div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="#accueil"><span class="ea-logo brand-logo" aria-hidden="true"><span class="media-fallback">EAH</span><img src="./logo-EAH.jpg" alt="" onerror="this.hidden=true"></span><span class="brand-text">EAH Conformité<small>Votre partenaire digital</small></span></a><p>Le digital. Plus simple. Plus efficace. · © <span id="year">2026</span> EAH Conformité</p><a href="#contact">Contact ›</a></div><div class="legal"><details id="mentions"><summary>Mentions légales</summary><p>EAH Conformité — Emeric GOIN, entrepreneur individuel. Contact : goin.eah@gmail.com · 06 33 95 97 85. Adresse professionnelle, SIREN/SIRET et identité de l’hébergeur effectif à compléter avant publication.</p></details><details id="confidentialite"><summary>Confidentialité</summary><p>Les formulaires de rendez-vous et de cartes NFC préparent localement un e-mail dans votre application de messagerie. Les informations renseignées ne sont pas transmises par le site à un service de formulaire. Elles sont communiquées à EAH Conformité lorsque vous envoyez vous-même le message, avec les pièces jointes que vous choisissez éventuellement d’y ajouter. Les données servent à répondre à votre demande et préparer une éventuelle prestation. Contact : goin.eah@gmail.com. Réclamation : <a href="https://www.cnil.fr/" target="_blank" rel="noopener noreferrer">CNIL</a>. Durée de conservation et informations sur les prestataires à compléter.</p></details><details><summary>Cookies et conditions</summary><p>Aucun traceur publicitaire n'est intégré au code. Les formulaires préparent un e-mail dans votre messagerie, sans service de formulaire externe. Vérifier les services d'hébergement et médias externes avant publication. Les prix, taxes, frais éventuels, périmètres et garanties sont confirmés au devis. Une demande de rendez-vous ne constitue pas une commande.</p></details></div></div></footer>
 <script>
 'use strict';
 const menu=document.querySelector('#menu'),nav=document.querySelector('#navigation');
@@ -644,14 +632,84 @@ menu.addEventListener('click',()=>{if(nav.classList.contains('open'))closeMenu()
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
 const form=document.querySelector('#rdv'),offre=document.querySelector('#offre'),project=form.elements.projet;
 
-// Configuration NFC : aperçu local, tarifs et formulaire multipart FormSubmit.
+// EAH — génération locale d’e-mails professionnels, sans service de formulaire.
+function mailValue(value){return String(value??'').trim()}
+function mailSubject(value){return mailValue(value).replace(/[\r\n]+/g,' ').slice(0,200)}
+function buildMailto(subject,lines){
+ const body=lines.join('\n').replace(/\r\n|\r|\n/g,'\r\n');
+ return 'mailto:goin.eah@gmail.com?subject='+encodeURIComponent(mailSubject(subject))+'&body='+encodeURIComponent(body);
+}
+function formatMailDate(value){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return 'À convenir ensemble';
+ const [y,m,d]=value.split('-').map(Number);
+ return new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date(y,m-1,d));
+}
+function makeNfcMail(st,d,color){
+ const name=mailValue(d.get('Nom et prénom')),company=mailValue(d.get('Entreprise'));
+ const email=mailValue(d.get('email')),phone=mailValue(d.get('Téléphone'));
+ const cardName=mailValue(d.get('Texte sur la carte')),project=mailValue(d.get('Projet / remarques'));
+ const quantity=st.n+' carte'+(st.n>1?'s':'')+' NFC';
+ const pack=st.large?'EAH Gold — sur mesure':'EAH Starter';
+ const lines=[
+  'Bonjour EAH Conformité,','',
+  'Je souhaite vous soumettre mon projet de cartes NFC personnalisées et obtenir votre proposition. Vous trouverez ci-dessous les informations utiles à sa préparation.','',
+  'MON PROJET DE CARTES NFC',
+  '────────────────────────',
+  'Formule : '+pack,
+  'Quantité : '+quantity,
+  'Estimation indicative : '+st.total,
+  ...(!st.large?['Montant final à confirmer au devis.']:[]),'',
+  'FONCTIONNALITÉS SOUHAITÉES',
+  ...(st.options.length?st.options.map(x=>'• '+x):['À définir ensemble.']),
+  ...(st.large?['','Solutions digitales souhaitées :',...(st.packs.length?st.packs.map(x=>'• '+x):['• À préciser ensemble.'])]:[]),'',
+  'PERSONNALISATION',
+  'Texte à imprimer : '+(cardName||'À définir ensemble'),
+  'Couleur principale : '+color.toUpperCase(),
+  ...(project?['','PRÉCISIONS SUR MON PROJET',project]:[]),'',
+  'Je vous remercie de me faire parvenir par retour de cet e-mail un aperçu personnalisé de la carte, afin que je puisse le valider avant sa réalisation.','',
+  'Je pourrai joindre à cet e-mail mon logo, des visuels ou un modèle d’inspiration, si nécessaire.','',
+  'MES COORDONNÉES',
+  'Nom et prénom : '+name,
+  ...(company?['Entreprise : '+company]:[]),
+  'Adresse e-mail : '+email,
+  ...(phone?['Téléphone : '+phone]:[]),'',
+  'Merci pour votre accompagnement. Dans l’attente de votre retour, je vous souhaite une excellente journée.','',
+  'Bien cordialement,',name,...(company?[company]:[])
+ ];
+ return buildMailto('EAH Conformité | Demande de devis NFC — '+quantity+' — '+(company||name),lines);
+}
+function makeRdvMail(d){
+ const name=mailValue(d.get('nom')),company=mailValue(d.get('entreprise'));
+ const email=mailValue(d.get('email')),phone=mailValue(d.get('telephone'));
+ const offer=mailValue(d.get('offre')),date=mailValue(d.get('date')),slot=mailValue(d.get('creneau'));
+ const project=mailValue(d.get('projet'));
+ const lines=[
+  'Bonjour EAH Conformité,','',
+  'Je souhaite convenir d’un premier rendez-vous afin d’échanger sur mon projet et d’identifier les solutions les plus adaptées à mon activité.','',
+  'MA DEMANDE DE RENDEZ-VOUS',
+  '────────────────────────',
+  'Prestation souhaitée : '+offer,
+  'Date souhaitée : '+formatMailDate(date),
+  'Créneau souhaité : '+(slot==='À définir'||!slot?'À convenir ensemble':slot),'',
+  'PRÉSENTATION DE MON PROJET',
+  project,'',
+  'MES COORDONNÉES',
+  'Nom et prénom : '+name,
+  ...(company?['Entreprise : '+company]:[]),
+  'Adresse e-mail : '+email,
+  ...(phone?['Téléphone : '+phone]:[]),'',
+  'Je vous remercie de bien vouloir me confirmer vos disponibilités par retour d’e-mail. Je reste à votre disposition pour tout complément d’information.','',
+  'Au plaisir d’échanger avec vous.','',
+  'Bien cordialement,',name,...(company?[company]:[])
+ ];
+ return buildMailto('EAH Conformité | Demande de rendez-vous — '+offer+' — '+(company||name),lines);
+}
+// Configuration NFC : aperçu local, tarifs et demande par e-mail.
 (function(){
  const f=document.getElementById('configurateur'), q=s=>f.querySelector(s), qa=s=>[...f.querySelectorAll(s)];
  const tariffs={1:40,5:70,10:100}, gold=q('#nfc-gold'), packOther=q('#nfc-pack-other'), packCheck=q('#nfc-pack-other-check');
  const other=q('#other-option'), otherDetails=q('#other-option-details'), otherText=q('#other-option-text');
- const color=q('#nfc-color'), card=document.getElementById('live-nfc-card'), logo=q('#nfc-logo-file'), inspiration=q('#nfc-inspiration-file');
- const logoPreview=document.getElementById('live-card-logo'), initialLogo=logoPreview.getAttribute('src');
- let logoURL='', inspirationURL='';
+ const color=q('#nfc-color'), card=document.getElementById('live-nfc-card');
  function visibility(container,show){container.hidden=!show;container.querySelectorAll('input,textarea,select').forEach(el=>el.disabled=!show)}
  function state(){
   const n=Number(q('input[name="Quantité"]:checked').value), large=n>=50;
@@ -666,10 +724,6 @@ const form=document.querySelector('#rdv'),offre=document.querySelector('#offre')
   visibility(otherDetails,other.checked);
   q('#nfc-option-info').textContent=st.large?'Les options et les solutions digitales seront chiffrées sur devis.':'Une option incluse, puis 5 € par option supplémentaire et par commande.';
   q('#estimate').textContent=st.total;
-  q('#nfc-selected-options').value=st.options.join(' ; ')||'Aucune';
-  q('#nfc-selected-packs').value=st.large?(st.packs.join(' ; ')||'À définir'):'Sans objet';
-  q('#nfc-estimated-total').value=st.total;
-  q('#nfc-subject').value='EAH — Demande NFC : '+st.n+' carte'+(st.n>1?'s':'')+' — '+st.total;
  }
  function applyColor(){
   const hex=color.value.toUpperCase(), rgb=hex.slice(1).match(/../g).map(x=>parseInt(x,16));
@@ -683,50 +737,19 @@ const form=document.querySelector('#rdv'),offre=document.querySelector('#offre')
   document.getElementById('live-card-name').textContent=name;
   document.getElementById('live-phone-name').textContent=name;
  }
- function validateFiles(){
-  let valid=true;const errors=[];
-  [logo,inspiration].forEach(input=>{
-   const file=input.files[0];let error='';
-   if(file){
-    if(file.size>4*1024*1024)error='Le fichier dépasse 4 Mo.';
-    else if(!/\.(png|jpe?g|webp)$/i.test(file.name)||!/^image\/(png|jpeg|webp)$/.test(file.type))error='Choisissez un fichier PNG, JPG ou WebP.';
-   }
-   input.setCustomValidity(error);
-   if(error){valid=false;errors.push((input===logo?'Logo : ':'Inspiration : ')+error)}
-  });
-  const e=q('#nfc-file-error');e.hidden=valid;e.textContent=errors.join(' ');
-  return valid;
- }
- function updateImages(){
-  validateFiles();
-  if(logoURL)URL.revokeObjectURL(logoURL);
-  logoURL=logo.files[0]&&logo.validity.valid?URL.createObjectURL(logo.files[0]):'';
-  logoPreview.src=logoURL||initialLogo;logoPreview.hidden=false;
-  if(inspirationURL)URL.revokeObjectURL(inspirationURL);
-  inspirationURL=inspiration.files[0]&&inspiration.validity.valid?URL.createObjectURL(inspiration.files[0]):'';
-  q('#nfc-inspiration-preview').hidden=!inspirationURL;
-  if(inspirationURL){q('#nfc-inspiration-img').src=inspirationURL;q('#nfc-inspiration-name').textContent=inspiration.files[0].name}
-  else q('#nfc-inspiration-img').removeAttribute('src');
- }
  qa('input[type=radio],#options input,#nfc-pack-options input').forEach(el=>el.addEventListener('change',refresh));
  [otherText,q('#nfc-pack-other-text')].forEach(el=>el.addEventListener('input',refresh));
  color.addEventListener('input',applyColor);q('#nfc-card-name').addEventListener('input',applyName);
- [logo,inspiration].forEach(el=>el.addEventListener('change',updateImages));
- logoPreview.addEventListener('error',()=>{logoPreview.hidden=true});
  f.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!f.reportValidity())return;
   refresh();
-  if(!validateFiles()||!f.reportValidity()){e.preventDefault();return}
-  if(location.protocol==='file:'){e.preventDefault();q('#nfc-form-status').textContent='Aperçu local : publiez le fichier sur Cloudflare Pages pour activer l’envoi. Vous pouvez aussi utiliser le lien e-mail ci-dessous.';return}
-  q('#nfc-form-status').textContent='Ouverture du service d’envoi. Suivez les instructions affichées pour terminer la demande.';
- });
- q('#nfc-mail-fallback').addEventListener('click',e=>{
-  e.preventDefault();refresh();
-  const st=state(), d=new FormData(f), files=[logo,inspiration].map(x=>x.files[0]?.name).filter(Boolean);
-  const body=['Bonjour EAH Conformité,','Je souhaite recevoir un devis NFC.','Quantité : '+st.n,'Estimation : '+st.total,'Options : '+(st.options.join(', ')||'Aucune'),'Projet Gold : '+(st.packs.join(', ')||'À définir'),'Texte carte : '+(d.get('Texte sur la carte')||'À définir'),'Couleur : '+color.value,'Lien inspiration : '+(d.get('Lien d’inspiration')||'Non fourni'),'Nom : '+(d.get('Nom et prénom')||''),'Entreprise : '+(d.get('Entreprise')||''),'E-mail : '+(d.get('email')||''),'Téléphone : '+(d.get('Téléphone')||''),'Projet : '+(d.get('Projet / remarques')||''),'Fichiers à joindre manuellement : '+(files.join(', ')||'Aucun')].join('\n');
-  q('#nfc-form-status').textContent='Votre e-mail est préparé. Si vous avez sélectionné des fichiers, joignez-les manuellement avant de l’envoyer.';
-  location.href='mailto:goin.eah@gmail.com?subject='+encodeURIComponent(q('#nfc-subject').value)+'&body='+encodeURIComponent(body);
+  const url=makeNfcMail(state(),new FormData(f),color.value);
+  q('#nfc-form-status').textContent='Votre e-mail est préparé. Joignez éventuellement votre logo ou vos inspirations, puis envoyez-le depuis votre messagerie. EAH Conformité vous répondra avec un aperçu personnalisé de la carte à valider.';
+  location.href=url;
  });
  refresh();applyColor();applyName();
+ q('#configure').disabled=false;
 })();
  // Galerie audiovisuelle : agrandissement, fermeture au clavier et fallback si photo absente.
 (function(){
@@ -755,7 +778,15 @@ const form=document.querySelector('#rdv'),offre=document.querySelector('#offre')
 document.querySelectorAll('[data-offer]').forEach(a=>a.addEventListener('click',()=>{offre.value=a.dataset.offer;}));
 const now=new Date();document.querySelector('#date').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');document.querySelector('#year').textContent=now.getFullYear();
 function openLegal(){const target=document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true;}window.addEventListener('hashchange',openLegal);openLegal();
-form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const f=new FormData(form);const body=['Bonjour EAH Conformité,','','Je souhaite prendre rendez-vous.','Nom : '+f.get('nom'),'Entreprise : '+(f.get('entreprise')||'Non renseignée'),'E-mail : '+f.get('email'),'Téléphone : '+(f.get('telephone')||'Non renseigné'),'Offre : '+f.get('offre'),'Date : '+(f.get('date')||'À définir'),'Créneau : '+f.get('creneau'),'','Projet :',f.get('projet')].join('\n');document.querySelector('#status').textContent='Votre demande est prête. Envoyez le message depuis votre messagerie pour nous la transmettre.';location.href='mailto:goin.eah@gmail.com?subject='+encodeURIComponent('EAH — Demande de rendez-vous : '+f.get('offre'))+'&body='+encodeURIComponent(body);});
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ if(!form.reportValidity())return;
+ const url=makeRdvMail(new FormData(form));
+ document.querySelector('#status').textContent='Votre e-mail de rendez-vous est préparé. Envoyez-le depuis votre messagerie ; EAH Conformité vous répondra pour convenir du rendez-vous.';
+ location.href=url;
+});
+document.getElementById('rdv-submit').disabled=false;
+
 // Accueil : fondu toutes les 2 secondes, sélection manuelle et pause.
 (function(){
   const root=document.getElementById('hero-carousel');
