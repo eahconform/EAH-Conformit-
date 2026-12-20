@@ -1,4 +1,7 @@
 <!doctype html>
+<!-- Socle : placer les médias à côté de ce fichier.
+Priorité : consultant.webm puis consultant.mp4, puis consultant.webp, .png, .jpg ou .jpeg.
+Pour afficher uniquement la photo, retirer les deux vidéos du déploiement. -->
 <!-- EAH Conformité Signature. À placer à la racine avec accueil.jpg, shooting.jpg, profil.jpg et logo-EAH.jpg. CSS, JS, polices et affiche vidéo intégrés. Nouveaux visuels : shooting-photo.webp, creation-video.webp, prises-de-vue.webp, montage-finitions.webp. -->
 <html lang="fr">
 <head>
@@ -111,6 +114,9 @@ body{font-size:15px;line-height:1.75}h1,h2{font-weight:400;letter-spacing:-.06em
 .consultant-podium-center{position:absolute;inset:10% 5%;border-radius:50%;background:radial-gradient(ellipse,#bca783,#8d7852);border:1px solid #f8e0b888}
 @keyframes consultantDisc{from{transform:scaleY(.38) rotate(0deg) scaleY(2.6316)}to{transform:scaleY(.38) rotate(360deg) scaleY(2.6316)}}
 .consultant-portrait{position:absolute;left:50%;bottom:90px;transform:translateX(-50%);z-index:1;max-width:76%;height:auto;width:auto;height:calc(100% - 130px);object-fit:contain;object-position:center bottom;filter:drop-shadow(11px 12px 10px #0e201f72);transition:filter .35s ease}
+.consultant-stage video.consultant-portrait{bottom:84px;height:calc(100% - 127px);max-width:98%;pointer-events:none}
+.consultant-stage .consultant-spin{animation-duration:25.9333s}
+@media(max-width:540px){.consultant-stage video.consultant-portrait{bottom:66px;height:calc(100% - 102px)}}
 .consultant-stage:hover .consultant-portrait{filter:drop-shadow(14px 14px 10px #0b171b99)}
 .consultant-stage-bottom{position:absolute;left:21px;right:21px;bottom:15px;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:8px;color:#e7d7b8;font-size:9px;letter-spacing:.13em}
 .consultant-motion{display:flex;align-items:center;gap:6px;min-height:34px;padding:5px 11px;background:#102e25;color:#efe2c7;border:1px solid #d8c49b78;border-radius:999px;font:inherit;letter-spacing:0;cursor:pointer}
@@ -565,7 +571,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <div class="consultant-podium-side"></div>
           <div class="consultant-podium-top"><div class="consultant-spin"></div><div class="consultant-podium-center"></div></div>
         </div>
-        <img class="consultant-portrait" src="./consultant.webp" alt="Emeric Goin, consultant digital EAH Conformité, en costume" width="810" height="1940" loading="lazy" decoding="async">
+        <img class="consultant-portrait" id="emeric-still" src="./consultant.webp" alt="Emeric Goin, consultant digital" width="810" height="1940" loading="lazy">
+        <video class="consultant-portrait" id="emeric-video" width="464" height="820" muted playsinline loop preload="none" disablepictureinpicture aria-label="Emeric Goin en rotation à 360 degrés" style="visibility:hidden">
+          <source src="./consultant.webm" type="video/webm">
+          <source src="./consultant.mp4" type="video/mp4">
+        </video>
         <div class="consultant-stage-bottom"><span>EAH CONFORMITÉ</span><button type="button" class="consultant-motion" id="consultant-motion" aria-pressed="false" aria-label="Mettre en pause l’animation du présentoir"><span aria-hidden="true">Ⅱ</span> <b>Pause</b></button></div>
       </div>
       <div class="consultant-panel">
@@ -861,10 +871,44 @@ document.getElementById('rdv-submit').disabled=false;
  const section=document.getElementById('consultant'),stage=document.getElementById('consultant-stage'),button=document.getElementById('consultant-motion');
  if(!section||!stage||!button)return;
  const media=window.matchMedia('(prefers-reduced-motion: reduce)');
- let paused=media.matches;
- function render(){stage.classList.toggle('is-paused',paused);button.setAttribute('aria-pressed',String(paused));button.setAttribute('aria-label',paused?'Relancer l’animation du présentoir':'Mettre en pause l’animation du présentoir');button.querySelector('span').textContent=paused?'▶':'Ⅱ';button.querySelector('b').textContent=paused?'Reprendre':'Pause';}
- button.addEventListener('click',()=>{paused=!paused;render();});
- media.addEventListener?.('change',e=>{paused=e.matches;render();});render();
+ const video=document.getElementById('emeric-video'),still=document.getElementById('emeric-still');
+ let paused=media.matches,visible=!('IntersectionObserver' in window),failed=false;
+ video.muted=true;
+ function render(){
+   const stop=paused||!visible||document.hidden;
+   stage.classList.toggle('is-paused',stop);
+   button.setAttribute('aria-pressed',String(paused));
+   button.setAttribute('aria-label',paused?'Reprendre la rotation':'Mettre la rotation en pause');
+   button.querySelector('span').textContent=paused?'▶':'Ⅱ';
+   button.querySelector('b').textContent=paused?'Reprendre':'Pause';
+   if(stop||failed){if(!video.paused)video.pause();}
+   else if(video.paused)video.play().catch(e=>{
+     if(e.name==='NotAllowedError'){paused=true;render()}
+     else if(e.name!=='AbortError')fallback();
+   });
+ }
+ function fallback(){
+   failed=true;video.pause();video.style.visibility='hidden';still.style.visibility='visible';
+ }
+ video.addEventListener('error',fallback);
+ // Priorité à la vidéo. Si elle manque, la photo reste sur le socle.
+ const photos=['./consultant.png','./consultant.jpg','./consultant.jpeg'];
+ function nextPhoto(){
+   if(photos.length)still.src=photos.shift();
+   else still.style.display='none';
+ }
+ still.addEventListener('error',nextPhoto);
+ if(still.complete&&!still.naturalWidth)nextPhoto();
+ video.querySelector('source:last-child').addEventListener('error',fallback);
+ video.addEventListener('playing',()=>{
+   still.style.visibility='hidden';
+   video.style.visibility='visible';
+ },{once:true});
+ button.addEventListener('click',()=>{paused=!paused;render()});
+ media.addEventListener?.('change',e=>{paused=e.matches;render()});
+ document.addEventListener('visibilitychange',render);
+ if(!visible)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;render()}).observe(stage);
+ render();
  if('IntersectionObserver' in window&&!media.matches){
    const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){section.classList.add('reveal');observer.disconnect();break;}}},{threshold:0.15});
    observer.observe(section);
