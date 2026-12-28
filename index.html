@@ -2,11 +2,11 @@
 <html lang="fr">
 <!-- VIDÉOS : déposer les fichiers à côté de index.html.
 Utiliser une seule version par emplacement, en .mp4 ou .webm
-Accueil : EAH-Accueil
+Accueil : EAH-Accueil-HD.mp4 et accueil-hd.webp
 Cartes connectées : cartes
 Sites et plateformes : sites
 Consulting digital : conseil
-Des images qui font la différence : shooting.jpg (flash interactif CSS)
+Des images qui font la différence : shooting.jpg (flash automatique CSS)
 Film de présentation : presentation.mp4 (H.264/AAC recommandé) ou presentation.webm
 Déposer le dossier maquettes/ avec les quatre PNG à côté de index.html.
 -->
@@ -1397,7 +1397,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 }
 
-@media(prefers-reduced-motion:reduce){.road:after{transition:none}}
+@media(prefers-reduced-motion:reduce){.road:after{transition:none}
+}
 
 </style>
 <style>
@@ -1405,38 +1406,239 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 #atelier.eah-builder{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(290px,1fr);gap:20px;align-items:start;max-width:100%;margin-top:33px}
 .eah-builder .choices{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .eah-builder .choices button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;gap:4px;padding:17px 18px;min-height:77px;border:1px solid #c8d0c3;border-radius:13px;background:#faf8f1;color:#173b2d;cursor:pointer;transition:background .25s,border .25s,transform .25s}
-.eah-builder .choices button span{font-size:15px;font-weight:700;line-height:1.15}.eah-builder .choices button small{font-size:11px;opacity:.78;line-height:1.35}.eah-builder .choices button:hover{border-color:#9caa93;transform:translateY(-2px)}.eah-builder .choices button[aria-pressed=true]{background:#183c2f;color:#fff4db;border-color:#183c2f;box-shadow:0 6px 20px #163a3018}
+.eah-builder .choices button span{font-size:15px;font-weight:700;line-height:1.15}
+.eah-builder .choices button small{font-size:11px;opacity:.78;line-height:1.35}
+.eah-builder .choices button:hover{border-color:#9caa93;transform:translateY(-2px)}
+.eah-builder .choices button[aria-pressed=true]{background:#183c2f;color:#fff4db;border-color:#183c2f;box-shadow:0 6px 20px #163a3018}
 .builder-preview{min-width:0;background:#fdfbf6;border:1px solid #d5dacd;border-radius:19px;overflow:hidden;box-shadow:0 18px 45px #182f2411;position:sticky;top:104px;align-self:start}
-.preview-toolbar{padding:12px 15px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;line-height:1.3;flex-wrap:wrap}.preview-toolbar>span{display:flex;align-items:center;gap:7px}.preview-live{display:inline-block;width:8px;height:8px;border-radius:50%;background:#609470;box-shadow:0 0 0 3px #60947024}.preview-switch{display:flex;gap:2px;background:#eaece4;border-radius:8px;padding:3px;flex-wrap:wrap}.preview-switch button{border:0;background:transparent;color:#345443;font:600 11px/1.2 var(--sans);padding:7px 9px;border-radius:5px}.preview-switch button[aria-pressed=true]{background:#fff;box-shadow:0 2px 6px #20392c18;color:#102e22}
+.preview-toolbar{padding:12px 15px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;line-height:1.3;flex-wrap:wrap}
+.preview-toolbar>span{display:flex;align-items:center;gap:7px}
+.preview-live{display:inline-block;width:8px;height:8px;border-radius:50%;background:#609470;box-shadow:0 0 0 3px #60947024}
+.preview-switch{display:flex;gap:2px;background:#eaece4;border-radius:8px;padding:3px;flex-wrap:wrap}
+.preview-switch button{border:0;background:transparent;color:#345443;font:600 11px/1.2 var(--sans);padding:7px 9px;border-radius:5px}
+.preview-switch button[aria-pressed=true]{background:#fff;box-shadow:0 2px 6px #20392c18;color:#102e22}
 .builder-stage{container-type:inline-size;position:relative;isolation:isolate;width:100%;aspect-ratio:3/2;overflow:hidden;background:radial-gradient(ellipse at 32% 17%,#fff9ec 0,transparent 58%),linear-gradient(135deg,#d9c9b2,#f3e8d8 55%,#a28b72);--accent:#d9b66f;--accent-ink:#17231b;--base:#f4eadb;--panel:#fff9ee;--ink-preview:#152d21;--header:#102a1b;--header-ink:#fff8e9;--heading:Georgia,serif;--body:Arial,sans-serif;--radius:1.1cqw}
-.builder-floor{position:absolute;inset:0;background:linear-gradient(8deg,#4c38232d,transparent 30%),repeating-linear-gradient(130deg,#fff1 0% 6%,transparent 7% 15%);filter:blur(7px);pointer-events:none}.builder-devices{position:absolute;inset:0;transform:perspective(1100px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .28s ease-out;transform-origin:50% 66%}
-.builder-reference{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;z-index:3}.builder-reference[hidden]{display:none}
+.builder-floor{position:absolute;inset:0;background:linear-gradient(8deg,#4c38232d,transparent 30%),repeating-linear-gradient(130deg,#fff1 0% 6%,transparent 7% 15%);filter:blur(7px);pointer-events:none}
+.builder-devices{position:absolute;inset:0;transform:perspective(1100px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .28s ease-out;transform-origin:50% 66%}
+.builder-reference{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;z-index:3}
+.builder-reference[hidden]{display:none}
 .builder-laptop,.builder-phone{position:absolute;background:linear-gradient(135deg,#747474 0,#171719 2%,#070709 50%,#383a39 98%,#9d9b97 100%);box-shadow:0 2.8cqw 4cqw -.9cqw #33271985,inset 0 0 0 .16cqw #ffffff80;display:flex;flex-direction:column;min-width:0;overflow:visible}
-.builder-laptop{left:4%;top:10%;width:79%;height:77%;border-radius:1.9cqw 1.9cqw .65cqw .65cqw;padding:1.25cqw 1.05cqw 1.45cqw}.builder-laptop:before{content:'';position:absolute;top:.45cqw;left:49.6%;width:.65cqw;height:.65cqw;border-radius:50%;background:#263532;box-shadow:0 0 0 .12cqw #343c3c}.builder-laptop:after{content:'';position:absolute;left:-5%;width:110%;height:2.55cqw;bottom:-2.3cqw;border-radius:.2cqw .2cqw 1.5cqw 1.5cqw;background:linear-gradient(#e9e9ea 0,#bfc0c1 31%,#8c8d8d 52%,#4c4a47 80%,#a3a29e);box-shadow:0 1.2cqw 1.8cqw #33271938;z-index:2}
-.builder-phone{right:3.3%;bottom:6%;width:23%;height:74%;padding:.9cqw;border-radius:3.1cqw;z-index:4}.builder-phone:before{position:absolute;content:'';top:1.45cqw;left:36%;width:28%;height:1.25cqw;background:#080809;border-radius:3cqw;z-index:10}.builder-screen{height:100%;width:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden;background:var(--base);color:var(--ink-preview);border-radius:.7cqw;font:1.36cqw/1.25 var(--body);position:relative}.builder-phone .builder-screen{border-radius:2.25cqw;padding-top:1.9cqw;font-size:1.22cqw}
-.builder-stage[data-view=desktop] .builder-laptop{width:91%;height:85%;left:4.5%;top:5%}.builder-stage[data-view=desktop] .builder-phone,.builder-stage[data-view=mobile] .builder-laptop,.builder-stage[data-view=reference] .builder-devices{display:none}.builder-stage[data-view=mobile] .builder-phone{width:42%;height:91%;left:29%;right:auto;bottom:4.5%;padding:1.25cqw;border-radius:4cqw}.builder-stage[data-view=mobile] .builder-phone .builder-screen{font-size:2cqw;border-radius:2.9cqw;padding-top:2.8cqw}.builder-stage[data-view=mobile] .builder-phone:before{height:1.7cqw;top:1.7cqw}.builder-stage[data-view=mobile] .builder-phone .mock-brand{font-size:2.9cqw}.builder-stage[data-view=mobile] .builder-phone .mock-detail h4{font-size:4.2cqw}.builder-stage[data-view=mobile] .builder-phone .mock-btn{font-size:2.15cqw;padding:1.35cqw}.builder-stage[data-view=mobile] .builder-phone .mock-detail{padding:2cqw}.builder-stage[data-view=mobile] .builder-phone .mock-detail dl{font-size:1.85cqw}.builder-stage[data-view=mobile] .builder-phone .mock-mobile-nav{font-size:1.7cqw;padding:1.4cqw}
-.mock-header{display:flex;align-items:center;justify-content:space-between;gap:1cqw;padding:1.55cqw 2.2cqw;background:var(--header);color:var(--header-ink);min-height:5.7cqw;flex-shrink:0}.mock-brand{font:600 2.3cqw/1.08 var(--heading);letter-spacing:-.04em;display:flex;align-items:center;gap:.8cqw;min-width:0;max-width:58%;overflow-wrap:anywhere}.mock-logo{display:block;width:3.2cqw;height:3.2cqw;object-fit:contain;border-radius:.3cqw;flex:none}.mock-nav{display:flex;align-items:center;gap:1.5cqw;font:600 1.23cqw/1.15 var(--body);white-space:nowrap;flex-shrink:0}.mock-nav span{opacity:.93}.mock-nav button{background:transparent;color:inherit;padding:0;border:0;font:inherit}.mock-nav button[aria-pressed=true]{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.45cqw;text-decoration-thickness:.22cqw}
-.mock-content{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:1.1cqw;padding:1.65cqw 2.1cqw}.mock-heading{margin:0;color:var(--ink-preview);font:500 4.1cqw/.98 var(--heading);letter-spacing:-.05em;overflow-wrap:anywhere}.mock-section-title{font:600 2.25cqw/1.05 var(--heading);text-align:center;margin:0 0 .1cqw}.mock-hero{position:relative;display:flex;align-items:center;min-height:18cqw;overflow:hidden;background:var(--header);color:var(--header-ink);border-radius:var(--radius);isolation:isolate;flex:0 0 48%;padding:1.7cqw}.mock-hero>.mock-photo{position:absolute;inset:0 0 0 35%;height:100%;border-radius:0;z-index:-2}.mock-hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--header) 6%,color-mix(in srgb,var(--header) 90%,transparent) 29%,transparent 83%);z-index:-1}.mock-hero .mock-heading{color:inherit;max-width:62%;font-size:4cqw;text-shadow:0 2px 10px #0001}.mock-hero-copy{display:grid;gap:1.1cqw;width:100%;align-items:start;justify-items:start}.mock-hero .mock-btn{max-width:90%}.mock-photo{background-color:#bca58b;background-repeat:no-repeat;background-position:center;background-size:cover;min-width:0;display:block;border-radius:var(--radius);aspect-ratio:1.5;overflow:hidden}.mock-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1cqw;min-height:0;align-items:stretch;flex:1}.mock-card{min-width:0;overflow:hidden;background:var(--panel);border:1px solid color-mix(in srgb,var(--ink-preview) 12%,transparent);border-radius:var(--radius);display:flex;flex-direction:column;padding:0;color:var(--ink-preview);text-align:left;position:relative;font:inherit;cursor:pointer}.mock-card:hover,.mock-card[aria-pressed=true]{outline:.18cqw solid var(--accent);outline-offset:-.18cqw}.mock-card .mock-photo{width:100%;border-radius:0;flex:1;min-height:0;aspect-ratio:auto}.mock-card-copy{display:flex;flex-direction:column;gap:.3cqw;padding:.85cqw;flex-shrink:0;min-width:0}.mock-card h4{font:600 1.8cqw/1.08 var(--heading);margin:0;color:inherit;overflow-wrap:anywhere}.mock-card-price{font:700 1.3cqw/1.2 var(--body);color:var(--ink-preview)}.mock-card-action{font:700 1.15cqw/1.1 var(--body);margin-top:.2cqw;color:var(--ink-preview);opacity:.85}.mock-btn{display:inline-flex;align-items:center;justify-content:center;border:none;border-radius:calc(var(--radius)*1.6);padding:.9cqw 1.55cqw;background:var(--accent);color:var(--accent-ink);font:700 1.25cqw/1.1 var(--body);max-width:100%;text-align:center;overflow-wrap:anywhere;cursor:pointer}.mock-btn:hover{filter:brightness(.93)}.mock-chip-row{display:flex;gap:1.2cqw;justify-content:center;flex-shrink:0}.mock-chip-row button{padding:.55cqw 1.4cqw;border:1px solid color-mix(in srgb,var(--ink-preview) 35%,transparent);border-radius:5cqw;color:inherit;background:transparent;font:600 1.36cqw/1.1 var(--heading)}.mock-chip-row button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.builder-stage[data-kind=restaurant] .mock-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.builder-stage[data-kind=restaurant] .mock-heading{text-align:center}.builder-stage[data-kind=restaurant] .mock-card h4{font-size:2.05cqw}.builder-stage[data-kind=boutique] .mock-card-grid{gap:1.3cqw}.builder-stage[data-kind=sport] .mock-hero{flex-basis:42%;min-height:13cqw}.builder-stage[data-kind=sport] .mock-heading{font-style:italic;font-weight:800}.builder-stage[data-kind=sport] .mock-card h4{font-family:var(--body);font-size:1.8cqw}.builder-stage[data-kind=sport] .mock-card-action{color:var(--accent)}.mock-progress{width:100%;height:.65cqw;border-radius:10cqw;background:color-mix(in srgb,var(--ink-preview) 20%,transparent);overflow:hidden}.mock-progress i{width:33%;height:100%;background:var(--accent);display:block}.mock-empty{border:1px dashed color-mix(in srgb,var(--ink-preview) 30%,transparent);background:var(--panel);flex:1;border-radius:var(--radius);display:grid;place-items:center;text-align:center;padding:1.5cqw;font-size:1.5cqw}
-.builder-stage[data-layout=editorial] .mock-card-grid{grid-template-columns:1.5fr 1fr 1fr}.builder-stage[data-layout=editorial][data-kind=restaurant] .mock-card-grid{grid-template-columns:1.4fr 1fr}.builder-stage[data-layout=editorial] .mock-content{padding:1.5cqw 3cqw}.builder-stage[data-layout=immersive] .mock-hero{flex-basis:58%}.builder-stage[data-layout=immersive] .mock-card-grid .mock-card-copy{background:linear-gradient(0deg,#000d,transparent);color:white;position:absolute;bottom:0;inset-inline:0;padding:1.2cqw .8cqw .8cqw}.builder-stage[data-layout=immersive] .mock-card-grid .mock-card-price,.builder-stage[data-layout=immersive] .mock-card-grid .mock-card-action{color:white}
-.builder-phone .mock-header{padding:1cqw 1.1cqw;min-height:4.5cqw;gap:.4cqw}.builder-phone .mock-brand{font-size:1.6cqw;max-width:85%;letter-spacing:-.035em}.builder-phone .mock-logo{width:2.2cqw;height:2.2cqw}.mock-mobile-mark{font:700 1.6cqw/1 var(--body)}.mock-detail{flex:1;display:flex;flex-direction:column;gap:.8cqw;padding:1.05cqw;overflow:hidden;min-height:0}.mock-detail>.mock-photo{flex:0 0 41%;width:100%;aspect-ratio:auto;min-height:0}.mock-detail h4{font:600 2.6cqw/.99 var(--heading);letter-spacing:-.045em;margin:0;color:inherit;overflow-wrap:anywhere}.mock-detail p{font:1.2em/1.2 var(--body);margin:0}.mock-detail .mock-btn{width:100%;font-size:1.23cqw;padding:.75cqw .6cqw;margin-top:auto}.mock-detail .mock-card-price{font-size:1.6cqw}.mock-detail dl{font:1.02cqw/1.2 var(--body);margin:0;display:grid;gap:.5cqw}.mock-detail dl div{border-top:1px solid color-mix(in srgb,var(--ink-preview) 18%,transparent);padding:.6cqw 0 0}.mock-detail dt{font-weight:700}.mock-detail dd{margin:.16cqw 0 0;opacity:.85}.mock-mobile-nav{display:flex;justify-content:space-between;gap:.4cqw;padding:.8cqw .75cqw;background:var(--header);color:var(--header-ink);font:600 .91cqw/1.1 var(--body);text-align:center;flex-shrink:0}.mock-mobile-nav button{background:none;border:0;color:inherit;font:inherit;line-height:1.1;padding:0;min-width:0}.builder-phone .mock-btn:focus-visible,.builder-screen button:focus-visible{outline:.25cqw solid var(--accent);outline-offset:-.2cqw}.mock-profile{flex:1;background:var(--panel);display:grid;align-content:center;gap:.7cqw;padding:1.8cqw;text-align:center}.mock-profile-circle{width:5.2cqw;height:5.2cqw;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;margin:auto;font:bold 2.4cqw var(--body)}
-.preview-bottom{padding:13px 15px 15px;border-top:1px solid #dedfd4;display:grid;gap:5px}.preview-bottom p{font-size:13px;color:#294a37;margin:0;line-height:1.5}.preview-bottom>span{font-size:11px;color:#687b6c;min-height:1.4em}
-.builder-controls{background:#fffcf5;border:1px solid #d5dacd;border-radius:19px;padding:20px;min-width:0;box-shadow:0 14px 35px #182f240c}.builder-control-head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:17px}.builder-control-head h3{margin:0;color:#18392d;font-size:22px;letter-spacing:-.04em;line-height:1.15}.builder-control-head button{border:0;background:none;color:#536d59;text-decoration:underline;text-underline-offset:3px;font-size:11px;padding:4px;white-space:nowrap}.builder-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}.builder-fields label,.builder-palette>label,.builder-more label{display:flex;flex-direction:column;gap:5px;font:700 12px/1.25 var(--sans);color:#284b39;min-width:0}.builder-wide{grid-column:1/-1}.builder-fields input:not([type=color]),.builder-fields select{width:100%;min-width:0;border:1px solid #d0d7c8;border-radius:8px;background:#fff;color:#203e30;padding:10px;font:400 13px/1.25 var(--sans);margin:0;outline-offset:1px}.builder-swatches{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.builder-swatches>div{display:flex;gap:6px;flex-wrap:wrap}.builder-swatches button{width:25px;height:25px;border:2px solid #fff;box-shadow:0 0 0 1px #b8c2b3;border-radius:50%;padding:0;cursor:pointer}.builder-swatches button[aria-pressed=true]{outline:2px solid #193b2e;outline-offset:1px}.builder-swatches input{width:29px;height:29px;padding:0;border:0;background:transparent;cursor:pointer}.builder-swatches output{font:600 10px var(--sans);color:#425a4a;letter-spacing:.03em}
-.builder-more{margin-top:15px;border-top:1px solid #d8ded2;border-bottom:1px solid #d8ded2}.builder-more summary{display:flex;justify-content:space-between;gap:10px;color:#2e4838;font:700 12px var(--sans);padding:13px 0;cursor:pointer;list-style:none}.builder-more summary::-webkit-details-marker{display:none}.builder-more[open] summary span{transform:rotate(45deg)}.builder-more-inner{display:grid;gap:12px;padding-bottom:14px}.builder-file input{max-width:100%;font-size:11px}.builder-more small{color:#617966;font:400 11px/1.35 var(--sans)}.builder-modules{display:grid;gap:7px}.builder-modules label{display:flex;flex-direction:row;align-items:center;gap:7px;font-size:12px;font-weight:500}.builder-modules input{accent-color:#224a36}.builder-controls #webquote{width:100%;justify-content:space-between;margin-top:16px;font-size:13px}
+.builder-laptop{left:4%;top:10%;width:79%;height:77%;border-radius:1.9cqw 1.9cqw .65cqw .65cqw;padding:1.25cqw 1.05cqw 1.45cqw}
+.builder-laptop:before{content:'';position:absolute;top:.45cqw;left:49.6%;width:.65cqw;height:.65cqw;border-radius:50%;background:#263532;box-shadow:0 0 0 .12cqw #343c3c}
+.builder-laptop:after{content:'';position:absolute;left:-5%;width:110%;height:2.55cqw;bottom:-2.3cqw;border-radius:.2cqw .2cqw 1.5cqw 1.5cqw;background:linear-gradient(#e9e9ea 0,#bfc0c1 31%,#8c8d8d 52%,#4c4a47 80%,#a3a29e);box-shadow:0 1.2cqw 1.8cqw #33271938;z-index:2}
+.builder-phone{right:3.3%;bottom:6%;width:23%;height:74%;padding:.9cqw;border-radius:3.1cqw;z-index:4}
+.builder-phone:before{position:absolute;content:'';top:1.45cqw;left:36%;width:28%;height:1.25cqw;background:#080809;border-radius:3cqw;z-index:10}
+.builder-screen{height:100%;width:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden;background:var(--base);color:var(--ink-preview);border-radius:.7cqw;font:1.36cqw/1.25 var(--body);position:relative}
+.builder-phone .builder-screen{border-radius:2.25cqw;padding-top:1.9cqw;font-size:1.22cqw}
+.builder-stage[data-view=desktop] .builder-laptop{width:91%;height:85%;left:4.5%;top:5%}
+.builder-stage[data-view=desktop] .builder-phone,.builder-stage[data-view=mobile] .builder-laptop,.builder-stage[data-view=reference] .builder-devices{display:none}
+.builder-stage[data-view=mobile] .builder-phone{width:42%;height:91%;left:29%;right:auto;bottom:4.5%;padding:1.25cqw;border-radius:4cqw}
+.builder-stage[data-view=mobile] .builder-phone .builder-screen{font-size:2cqw;border-radius:2.9cqw;padding-top:2.8cqw}
+.builder-stage[data-view=mobile] .builder-phone:before{height:1.7cqw;top:1.7cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-brand{font-size:2.9cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-detail h4{font-size:4.2cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-btn{font-size:2.15cqw;padding:1.35cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-detail{padding:2cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-detail dl{font-size:1.85cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-mobile-nav{font-size:1.7cqw;padding:1.4cqw}
+.mock-header{display:flex;align-items:center;justify-content:space-between;gap:1cqw;padding:1.55cqw 2.2cqw;background:var(--header);color:var(--header-ink);min-height:5.7cqw;flex-shrink:0}
+.mock-brand{font:600 2.3cqw/1.08 var(--heading);letter-spacing:-.04em;display:flex;align-items:center;gap:.8cqw;min-width:0;max-width:58%;overflow-wrap:anywhere}
+.mock-logo{display:block;width:3.2cqw;height:3.2cqw;object-fit:contain;border-radius:.3cqw;flex:none}
+.mock-nav{display:flex;align-items:center;gap:1.5cqw;font:600 1.23cqw/1.15 var(--body);white-space:nowrap;flex-shrink:0}
+.mock-nav span{opacity:.93}
+.mock-nav button{background:transparent;color:inherit;padding:0;border:0;font:inherit}
+.mock-nav button[aria-pressed=true]{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.45cqw;text-decoration-thickness:.22cqw}
+.mock-content{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:1.1cqw;padding:1.65cqw 2.1cqw}
+.mock-heading{margin:0;color:var(--ink-preview);font:500 4.1cqw/.98 var(--heading);letter-spacing:-.05em;overflow-wrap:anywhere}
+.mock-section-title{font:600 2.25cqw/1.05 var(--heading);text-align:center;margin:0 0 .1cqw}
+.mock-hero{position:relative;display:flex;align-items:center;min-height:18cqw;overflow:hidden;background:var(--header);color:var(--header-ink);border-radius:var(--radius);isolation:isolate;flex:0 0 48%;padding:1.7cqw}
+.mock-hero>.mock-photo{position:absolute;inset:0 0 0 35%;height:100%;border-radius:0;z-index:-2}
+.mock-hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--header) 6%,color-mix(in srgb,var(--header) 90%,transparent) 29%,transparent 83%);z-index:-1}
+.mock-hero .mock-heading{color:inherit;max-width:62%;font-size:4cqw;text-shadow:0 2px 10px #0001}
+.mock-hero-copy{display:grid;gap:1.1cqw;width:100%;align-items:start;justify-items:start}
+.mock-hero .mock-btn{max-width:90%}
+.mock-photo{background-color:#bca58b;background-repeat:no-repeat;background-position:center;background-size:cover;min-width:0;display:block;border-radius:var(--radius);aspect-ratio:1.5;overflow:hidden}
+.mock-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1cqw;min-height:0;align-items:stretch;flex:1}
+.mock-card{min-width:0;overflow:hidden;background:var(--panel);border:1px solid color-mix(in srgb,var(--ink-preview) 12%,transparent);border-radius:var(--radius);display:flex;flex-direction:column;padding:0;color:var(--ink-preview);text-align:left;position:relative;font:inherit;cursor:pointer}
+.mock-card:hover,.mock-card[aria-pressed=true]{outline:.18cqw solid var(--accent);outline-offset:-.18cqw}
+.mock-card .mock-photo{width:100%;border-radius:0;flex:1;min-height:0;aspect-ratio:auto}
+.mock-card-copy{display:flex;flex-direction:column;gap:.3cqw;padding:.85cqw;flex-shrink:0;min-width:0}
+.mock-card h4{font:600 1.8cqw/1.08 var(--heading);margin:0;color:inherit;overflow-wrap:anywhere}
+.mock-card-price{font:700 1.3cqw/1.2 var(--body);color:var(--ink-preview)}
+.mock-card-action{font:700 1.15cqw/1.1 var(--body);margin-top:.2cqw;color:var(--ink-preview);opacity:.85}
+.mock-btn{display:inline-flex;align-items:center;justify-content:center;border:none;border-radius:calc(var(--radius)*1.6);padding:.9cqw 1.55cqw;background:var(--accent);color:var(--accent-ink);font:700 1.25cqw/1.1 var(--body);max-width:100%;text-align:center;overflow-wrap:anywhere;cursor:pointer}
+.mock-btn:hover{filter:brightness(.93)}
+.mock-chip-row{display:flex;gap:1.2cqw;justify-content:center;flex-shrink:0}
+.mock-chip-row button{padding:.55cqw 1.4cqw;border:1px solid color-mix(in srgb,var(--ink-preview) 35%,transparent);border-radius:5cqw;color:inherit;background:transparent;font:600 1.36cqw/1.1 var(--heading)}
+.mock-chip-row button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.builder-stage[data-kind=restaurant] .mock-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.builder-stage[data-kind=restaurant] .mock-heading{text-align:center}
+.builder-stage[data-kind=restaurant] .mock-card h4{font-size:2.05cqw}
+.builder-stage[data-kind=boutique] .mock-card-grid{gap:1.3cqw}
+.builder-stage[data-kind=sport] .mock-hero{flex-basis:42%;min-height:13cqw}
+.builder-stage[data-kind=sport] .mock-heading{font-style:italic;font-weight:800}
+.builder-stage[data-kind=sport] .mock-card h4{font-family:var(--body);font-size:1.8cqw}
+.builder-stage[data-kind=sport] .mock-card-action{color:var(--accent)}
+.mock-progress{width:100%;height:.65cqw;border-radius:10cqw;background:color-mix(in srgb,var(--ink-preview) 20%,transparent);overflow:hidden}
+.mock-progress i{width:33%;height:100%;background:var(--accent);display:block}
+.mock-empty{border:1px dashed color-mix(in srgb,var(--ink-preview) 30%,transparent);background:var(--panel);flex:1;border-radius:var(--radius);display:grid;place-items:center;text-align:center;padding:1.5cqw;font-size:1.5cqw}
+.builder-stage[data-layout=editorial] .mock-card-grid{grid-template-columns:1.5fr 1fr 1fr}
+.builder-stage[data-layout=editorial][data-kind=restaurant] .mock-card-grid{grid-template-columns:1.4fr 1fr}
+.builder-stage[data-layout=editorial] .mock-content{padding:1.5cqw 3cqw}
+.builder-stage[data-layout=immersive] .mock-hero{flex-basis:58%}
+.builder-stage[data-layout=immersive] .mock-card-grid .mock-card-copy{background:linear-gradient(0deg,#000d,transparent);color:white;position:absolute;bottom:0;inset-inline:0;padding:1.2cqw .8cqw .8cqw}
+.builder-stage[data-layout=immersive] .mock-card-grid .mock-card-price,.builder-stage[data-layout=immersive] .mock-card-grid .mock-card-action{color:white}
+.builder-phone .mock-header{padding:1cqw 1.1cqw;min-height:4.5cqw;gap:.4cqw}
+.builder-phone .mock-brand{font-size:1.6cqw;max-width:85%;letter-spacing:-.035em}
+.builder-phone .mock-logo{width:2.2cqw;height:2.2cqw}
+.mock-mobile-mark{font:700 1.6cqw/1 var(--body)}
+.mock-detail{flex:1;display:flex;flex-direction:column;gap:.8cqw;padding:1.05cqw;overflow:hidden;min-height:0}
+.mock-detail>.mock-photo{flex:0 0 41%;width:100%;aspect-ratio:auto;min-height:0}
+.mock-detail h4{font:600 2.6cqw/.99 var(--heading);letter-spacing:-.045em;margin:0;color:inherit;overflow-wrap:anywhere}
+.mock-detail p{font:1.2em/1.2 var(--body);margin:0}
+.mock-detail .mock-btn{width:100%;font-size:1.23cqw;padding:.75cqw .6cqw;margin-top:auto}
+.mock-detail .mock-card-price{font-size:1.6cqw}
+.mock-detail dl{font:1.02cqw/1.2 var(--body);margin:0;display:grid;gap:.5cqw}
+.mock-detail dl div{border-top:1px solid color-mix(in srgb,var(--ink-preview) 18%,transparent);padding:.6cqw 0 0}
+.mock-detail dt{font-weight:700}
+.mock-detail dd{margin:.16cqw 0 0;opacity:.85}
+.mock-mobile-nav{display:flex;justify-content:space-between;gap:.4cqw;padding:.8cqw .75cqw;background:var(--header);color:var(--header-ink);font:600 .91cqw/1.1 var(--body);text-align:center;flex-shrink:0}
+.mock-mobile-nav button{background:none;border:0;color:inherit;font:inherit;line-height:1.1;padding:0;min-width:0}
+.builder-phone .mock-btn:focus-visible,.builder-screen button:focus-visible{outline:.25cqw solid var(--accent);outline-offset:-.2cqw}
+.mock-profile{flex:1;background:var(--panel);display:grid;align-content:center;gap:.7cqw;padding:1.8cqw;text-align:center}
+.mock-profile-circle{width:5.2cqw;height:5.2cqw;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;margin:auto;font:bold 2.4cqw var(--body)}
+.preview-bottom{padding:13px 15px 15px;border-top:1px solid #dedfd4;display:grid;gap:5px}
+.preview-bottom p{font-size:13px;color:#294a37;margin:0;line-height:1.5}
+.preview-bottom>span{font-size:11px;color:#687b6c;min-height:1.4em}
+.builder-controls{background:#fffcf5;border:1px solid #d5dacd;border-radius:19px;padding:20px;min-width:0;box-shadow:0 14px 35px #182f240c}
+.builder-control-head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:17px}
+.builder-control-head h3{margin:0;color:#18392d;font-size:22px;letter-spacing:-.04em;line-height:1.15}
+.builder-control-head button{border:0;background:none;color:#536d59;text-decoration:underline;text-underline-offset:3px;font-size:11px;padding:4px;white-space:nowrap}
+.builder-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+.builder-fields label,.builder-palette>label,.builder-more label{display:flex;flex-direction:column;gap:5px;font:700 12px/1.25 var(--sans);color:#284b39;min-width:0}
+.builder-wide{grid-column:1/-1}
+.builder-fields input:not([type=color]),.builder-fields select{width:100%;min-width:0;border:1px solid #d0d7c8;border-radius:8px;background:#fff;color:#203e30;padding:10px;font:400 13px/1.25 var(--sans);margin:0;outline-offset:1px}
+.builder-swatches{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.builder-swatches>div{display:flex;gap:6px;flex-wrap:wrap}
+.builder-swatches button{width:25px;height:25px;border:2px solid #fff;box-shadow:0 0 0 1px #b8c2b3;border-radius:50%;padding:0;cursor:pointer}
+.builder-swatches button[aria-pressed=true]{outline:2px solid #193b2e;outline-offset:1px}
+.builder-swatches input{width:29px;height:29px;padding:0;border:0;background:transparent;cursor:pointer}
+.builder-swatches output{font:600 10px var(--sans);color:#425a4a;letter-spacing:.03em}
+.builder-more{margin-top:15px;border-top:1px solid #d8ded2;border-bottom:1px solid #d8ded2}
+.builder-more summary{display:flex;justify-content:space-between;gap:10px;color:#2e4838;font:700 12px var(--sans);padding:13px 0;cursor:pointer;list-style:none}
+.builder-more summary::-webkit-details-marker{display:none}
+.builder-more[open] summary span{transform:rotate(45deg)}
+.builder-more-inner{display:grid;gap:12px;padding-bottom:14px}
+.builder-file input{max-width:100%;font-size:11px}
+.builder-more small{color:#617966;font:400 11px/1.35 var(--sans)}
+.builder-modules{display:grid;gap:7px}
+.builder-modules label{display:flex;flex-direction:row;align-items:center;gap:7px;font-size:12px;font-weight:500}
+.builder-modules input{accent-color:#224a36}
+.builder-controls #webquote{width:100%;justify-content:space-between;margin-top:16px;font-size:13px}
 /* Portfolio : visuels sectoriels, entrée progressive et reflet au survol. */
-.portfolio .projects .project{position:relative;overflow:hidden;transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease;will-change:transform}.portfolio .projects .project:hover,.portfolio .projects .project:focus-visible{box-shadow:0 18px 42px #20382b28;transform:translateY(-6px)}.portfolio .project-art{padding:0;height:auto;aspect-ratio:1.65;background:var(--project);overflow:hidden;display:block}.portfolio .project-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.25,1),filter .65s;filter:saturate(.88)}.portfolio .project:hover .project-art img,.portfolio .project:focus-visible .project-art img{transform:scale(1.075);filter:saturate(1.1)}.portfolio .project-art:after{display:block;z-index:1;inset:0;background:linear-gradient(115deg,transparent 20%,#fff7dd29 46%,transparent 64%),linear-gradient(0deg,#10251d45,transparent 50%);transform:translateX(-105%);transition:transform .95s;pointer-events:none}.portfolio .project:hover .project-art:after,.portfolio .project:focus-visible .project-art:after{transform:translateX(105%)}.portfolio .project-meta>span{transition:transform .35s,background .35s,color .35s}.portfolio .project:hover .project-meta>span{transform:translateX(3px);background:#173b2e;color:#fff}.portfolio .project-art-fallback{height:100%;display:grid;place-items:center;color:#fff7e6;font-size:18px;text-align:center}.portfolio .project-art img[hidden]{display:none}
+.portfolio .projects .project{position:relative;overflow:hidden;transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease;will-change:transform}
+.portfolio .projects .project:hover,.portfolio .projects .project:focus-visible{box-shadow:0 18px 42px #20382b28;transform:translateY(-6px)}
+.portfolio .project-art{padding:0;height:auto;aspect-ratio:1.65;background:var(--project);overflow:hidden;display:block}
+.portfolio .project-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.25,1),filter .65s;filter:saturate(.88)}
+.portfolio .project:hover .project-art img,.portfolio .project:focus-visible .project-art img{transform:scale(1.075);filter:saturate(1.1)}
+.portfolio .project-art:after{display:block;z-index:1;inset:0;background:linear-gradient(115deg,transparent 20%,#fff7dd29 46%,transparent 64%),linear-gradient(0deg,#10251d45,transparent 50%);transform:translateX(-105%);transition:transform .95s;pointer-events:none}
+.portfolio .project:hover .project-art:after,.portfolio .project:focus-visible .project-art:after{transform:translateX(105%)}
+.portfolio .project-meta>span{transition:transform .35s,background .35s,color .35s}
+.portfolio .project:hover .project-meta>span{transform:translateX(3px);background:#173b2e;color:#fff}
+.portfolio .project-art-fallback{height:100%;display:grid;place-items:center;color:#fff7e6;font-size:18px;text-align:center}
+.portfolio .project-art img[hidden]{display:none}
 /* Studio : la source lumineuse est placée exactement sur l'objectif du visuel existant. */
-.av-intro .av-studio.eah-camera{aspect-ratio:3/2;overflow:hidden;isolation:isolate;height:auto;border-radius:17px;background:#11251e;position:relative}.eah-camera>img{width:100%;height:100%;object-fit:contain;display:block}.eah-camera:after{z-index:1;pointer-events:none;background:linear-gradient(0deg,#091810a8,transparent 37%)}.eah-camera .camera-caption{z-index:3;left:16px;bottom:16px;right:auto;pointer-events:none}.eah-camera .camera-trigger{position:absolute;top:12px;right:12px;z-index:4;border:1px solid #eadfca80;color:#fffdf1;background:#13261dbf;border-radius:100px;padding:9px 13px;font:600 12px/1.2 var(--sans);backdrop-filter:blur(8px)}.eah-camera .camera-trigger:hover{background:#314c36}.eah-camera .camera-flare{position:absolute;z-index:2;inset:0;opacity:0;pointer-events:none;background:radial-gradient(ellipse at 59.4% 45.3%,#fff 0%,#fffdf1 1.5%,#ffedbcac 5%,#ffe8a34d 13%,transparent 34%),radial-gradient(ellipse 29% 2.2% at 59.4% 45.3%,#ffffffcc 1%,#fce5b943 50%,transparent 100%),linear-gradient(110deg,transparent 40%,#fff3cf1f,transparent 75%)}.eah-camera.is-captured .camera-flare{animation:eah-capture .72s ease-out both}@keyframes eah-capture{0%{opacity:0}12%{opacity:.9}32%{opacity:.55}100%{opacity:0}}.eah-camera.is-captured>img{animation:eah-camera-shutter .72s ease-out both}@keyframes eah-camera-shutter{0%,100%{filter:none}15%{filter:brightness(1.16)}45%{filter:contrast(1.06)}}
-.showreel .reel-frame{position:relative;isolation:isolate;background:#071713}.showreel .reel-play{position:absolute;inset:0;margin:auto;display:grid;place-items:center;align-content:center;gap:8px;width:100%;height:100%;border:0;background:linear-gradient(0deg,#08181199,#0a1a1b12);color:#fff7e7;font:700 15px/1.2 var(--sans);z-index:2}.showreel .reel-play[hidden]{display:none}.showreel .reel-play i{font-style:normal;width:62px;height:62px;display:grid;place-items:center;border:1px solid #ffffff94;background:#12271c9c;border-radius:50%;font-size:22px;padding-left:4px}.showreel .reel-state{font-size:12px;line-height:1.45;color:#ead9b9;padding:9px 16px;margin:0}.showreel .reel-state:empty{display:none}.showreel .reel-state a{color:inherit;text-decoration:underline}.showreel-footer a[aria-disabled=true]{opacity:.5;pointer-events:none}
-@media(max-width:980px){#atelier.eah-builder{grid-template-columns:minmax(0,1fr) minmax(260px,.78fr);gap:14px}.builder-controls{padding:15px}.eah-builder .choices button{padding:13px}.builder-preview{top:90px}}
-@media(max-width:760px){#atelier.eah-builder{grid-template-columns:minmax(0,1fr);gap:13px}.eah-builder .choices{grid-template-columns:repeat(2,minmax(0,1fr))}.eah-builder .choices button{min-height:65px;padding:13px 12px}.eah-builder .choices button span{font-size:14px}.builder-preview{position:relative;top:auto}.builder-controls{padding:17px}.preview-toolbar{padding:10px}.preview-switch button{padding:7px 8px}.builder-stage[data-view=mobile] .builder-phone{width:47%;left:26.5%}.builder-stage[data-view=mobile]{aspect-ratio:1/1}.builder-stage[data-view=mobile] .builder-phone .mock-detail h4{font-size:4.8cqw}.builder-stage[data-view=mobile] .builder-phone .mock-detail p{font-size:2.2cqw}.builder-stage[data-view=mobile] .builder-phone .mock-card-price{font-size:2.4cqw}.builder-stage[data-view=mobile] .builder-phone .mock-detail dl{font-size:2cqw}.builder-stage[data-view=mobile] .builder-phone .mock-brand{font-size:3.2cqw}.camera-trigger{font-size:11px}}
-@media(prefers-reduced-motion:reduce){.eah-builder *,.portfolio .project,.portfolio .project *,.eah-camera *{animation:none!important;transition:none!important;scroll-behavior:auto!important}.eah-camera.is-captured .camera-flare{opacity:.15}.portfolio .project:hover,.portfolio .project:focus-visible{transform:none}}
+.av-intro .av-studio.eah-camera{aspect-ratio:3/2;overflow:hidden;isolation:isolate;height:auto;border-radius:17px;background:#11251e;position:relative}
+.eah-camera>img{width:100%;height:100%;object-fit:contain;display:block}
+.eah-camera:after{z-index:1;pointer-events:none;background:linear-gradient(0deg,#091810a8,transparent 37%)}
+.eah-camera .camera-caption{z-index:3;left:16px;bottom:16px;right:auto;pointer-events:none}
+.eah-camera .camera-flare{position:absolute;z-index:2;inset:0;opacity:0;pointer-events:none;background:radial-gradient(ellipse at 59.4% 45.3%,#fff 0%,#fffdf1 1.5%,#ffedbcac 5%,#ffe8a34d 13%,transparent 34%),radial-gradient(ellipse 29% 2.2% at 59.4% 45.3%,#ffffffcc 1%,#fce5b943 50%,transparent 100%),linear-gradient(110deg,transparent 40%,#fff3cf1f,transparent 75%)}
+.showreel .reel-frame{position:relative;isolation:isolate;background:#071713}
+.showreel .reel-play{position:absolute;inset:0;margin:auto;display:grid;place-items:center;align-content:center;gap:8px;width:100%;height:100%;border:0;background:linear-gradient(0deg,#08181199,#0a1a1b12);color:#fff7e7;font:700 15px/1.2 var(--sans);z-index:2}
+.showreel .reel-play[hidden]{display:none}
+.showreel .reel-play i{font-style:normal;width:62px;height:62px;display:grid;place-items:center;border:1px solid #ffffff94;background:#12271c9c;border-radius:50%;font-size:22px;padding-left:4px}
+.showreel .reel-state{font-size:12px;line-height:1.45;color:#ead9b9;padding:9px 16px;margin:0}
+.showreel .reel-state:empty{display:none}
+.showreel .reel-state a{color:inherit;text-decoration:underline}
+.showreel-footer a[aria-disabled=true]{opacity:.5;pointer-events:none}
+@media(max-width:980px){#atelier.eah-builder{grid-template-columns:minmax(0,1fr) minmax(260px,.78fr);gap:14px}
+.builder-controls{padding:15px}
+.eah-builder .choices button{padding:13px}
+.builder-preview{top:90px}
+}
+@media(max-width:760px){#atelier.eah-builder{grid-template-columns:minmax(0,1fr);gap:13px}
+.eah-builder .choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.eah-builder .choices button{min-height:65px;padding:13px 12px}
+.eah-builder .choices button span{font-size:14px}
+.builder-preview{position:relative;top:auto}
+.builder-controls{padding:17px}
+.preview-toolbar{padding:10px}
+.preview-switch button{padding:7px 8px}
+.builder-stage[data-view=mobile] .builder-phone{width:47%;left:26.5%}
+.builder-stage[data-view=mobile]{aspect-ratio:1/1}
+.builder-stage[data-view=mobile] .builder-phone .mock-detail h4{font-size:4.8cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-detail p{font-size:2.2cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-card-price{font-size:2.4cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-detail dl{font-size:2cqw}
+.builder-stage[data-view=mobile] .builder-phone .mock-brand{font-size:3.2cqw}
+}
+@media(prefers-reduced-motion:reduce){.eah-builder *,.portfolio .project,.portfolio .project *,.eah-camera *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.eah-camera.is-captured .camera-flare{opacity:.15}
+.portfolio .project:hover,.portfolio .project:focus-visible{transform:none}
+}
 
-.mock-card-select{display:flex;flex-direction:column;flex:1;min-height:0;min-width:0;width:100%;border:0;background:transparent;color:inherit;text-align:left;padding:0;cursor:pointer;font:inherit;position:relative}.mock-card-select[aria-pressed=true]{box-shadow:inset 0 0 0 .18cqw var(--accent)}.mock-card-select .mock-card-copy{width:100%}.mock-card>button.mock-card-action{margin:0 .7cqw .65cqw;border:1px solid color-mix(in srgb,var(--ink-preview) 20%,transparent);color:var(--ink-preview);background:var(--panel);padding:.52cqw .6cqw;border-radius:calc(var(--radius)*.8);line-height:1.15;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none;z-index:2}.mock-card>button.mock-card-action:hover{background:var(--accent);color:var(--accent-ink)}.builder-stage[data-kind=sport] .mock-card>button.mock-card-action{color:var(--accent-ink);background:var(--accent);border-color:transparent}.builder-stage[data-kind=restaurant] .mock-card>button.mock-card-action{font-size:1.2cqw}.builder-stage[data-layout=immersive] .mock-card-select .mock-card-copy{bottom:0}.builder-stage[data-layout=immersive] .mock-card>button.mock-card-action{color:var(--ink-preview)}.builder-stage[data-layout=immersive][data-kind=sport] .mock-card>button.mock-card-action{color:var(--accent-ink)}
+.mock-card-select{display:flex;flex-direction:column;flex:1;min-height:0;min-width:0;width:100%;border:0;background:transparent;color:inherit;text-align:left;padding:0;cursor:pointer;font:inherit;position:relative}
+.mock-card-select[aria-pressed=true]{box-shadow:inset 0 0 0 .18cqw var(--accent)}
+.mock-card-select .mock-card-copy{width:100%}
+.mock-card>button.mock-card-action{margin:0 .7cqw .65cqw;border:1px solid color-mix(in srgb,var(--ink-preview) 20%,transparent);color:var(--ink-preview);background:var(--panel);padding:.52cqw .6cqw;border-radius:calc(var(--radius)*.8);line-height:1.15;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none;z-index:2}
+.mock-card>button.mock-card-action:hover{background:var(--accent);color:var(--accent-ink)}
+.builder-stage[data-kind=sport] .mock-card>button.mock-card-action{color:var(--accent-ink);background:var(--accent);border-color:transparent}
+.builder-stage[data-kind=restaurant] .mock-card>button.mock-card-action{font-size:1.2cqw}
+.builder-stage[data-layout=immersive] .mock-card-select .mock-card-copy{bottom:0}
+.builder-stage[data-layout=immersive] .mock-card>button.mock-card-action{color:var(--ink-preview)}
+.builder-stage[data-layout=immersive][data-kind=sport] .mock-card>button.mock-card-action{color:var(--accent-ink)}
 
-.builder-back-preview{display:none}@media(max-width:760px){.builder-back-preview{display:block;color:#284d3b;text-align:center;padding:11px 6px 0;font:700 12px var(--sans);text-decoration:underline;text-underline-offset:3px}}
+.builder-back-preview{display:none}
+@media(max-width:760px){.builder-back-preview{display:block;color:#284d3b;text-align:center;padding:11px 6px 0;font:700 12px var(--sans);text-decoration:underline;text-underline-offset:3px}
+}
 
 .portfolio .project-art-fallback[hidden]{display:none}
+</style>
+<style>
+#accueil #film-eah{filter:none;transform:none;image-rendering:auto}
+@media(max-width:760px){
+ #accueil.eah-scene{--height:min(78vw,52svh)}
+ #accueil #film-eah{height:var(--height);object-fit:cover;object-position:center}
+}
+#eah-camera .camera-flare{animation:flashStudio 5s ease-out infinite}
+#eah-camera>img{animation:priseStudio 5s ease-in-out infinite}
+@keyframes flashStudio{0%,12%,29%,100%{opacity:0}
+14%{opacity:.94}
+18%{opacity:.41}
+}
+@keyframes priseStudio{0%,100%{transform:scale(1)}
+15%{filter:brightness(1.13)}
+22%{filter:brightness(1)}
+50%{transform:scale(1.025)}
+}
+.phone-display .demo-link{display:grid;place-items:center;cursor:pointer;background:#e2d5be;color:#352f25;border:none;font:700 clamp(10px,.9vw,13px)/1.2 var(--sans);min-height:32px;width:100%;border-radius:6px;padding:5px 1px}
+.phone-display .demo-link:is(:hover,:focus-visible){background:#133a30;color:white}
+#nfc .phone{z-index:3;min-width:106px}
+#nfc .scene-caption{pointer-events:none}
+@media(max-width:540px){#nfc .nfc-scene{padding:22px 10px 40px}
+#nfc .phone{transform:rotate(5deg) translateX(-6%)}
+}
+dialog.demo-panel{margin:auto;padding:26px;width:min(92vw,420px);border:0;border-radius:20px;background:#fcf8f0;color:#153a2e;max-height:90svh;overflow:auto}
+.demo-panel::backdrop{background:#04110db3}
+.demo-panel h3{margin:12px 0;font:700 24px/1.2 var(--sans)}
+.demo-panel a,.demo-panel button{display:block;width:100%;padding:12px;margin:9px 0;border-radius:10px;background:#163e32;color:white;text-align:center;border:0;cursor:pointer;font:600 14px var(--sans)}
+.demo-panel button[data-close]{background:transparent;color:#143a2f;border:1px solid #143a2f55}
+.demo-panel textarea,.demo-panel select{background:white;color:#163e32;display:block;width:100%;padding:10px;border:1px solid #153f3266;border-radius:8px;margin:5px 0 14px;font:inherit}
+#nfc .phone{aspect-ratio:auto;height:auto;min-height:0}
+#nfc .phone-display{flex:0 0 auto;padding-bottom:14px}
+@media(max-width:540px){#nfc .phone-display{padding-bottom:8px}
+#nfc .nfc-scene{padding-block:26px 49px}
+}
 </style>
 </head>
 
@@ -1503,9 +1705,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 </style>
 <div class="eah-backdrop" aria-hidden="true">
-<video id="film-eah" muted loop playsinline preload="metadata" tabindex="-1" disablepictureinpicture disableremoteplayback poster="./accueil.jpg"><source src="./EAH-Accueil.mp4" type="video/mp4"><source src="./EAH-Accueil.webm" type="video/webm"></video>
+<video id="film-eah" autoplay muted loop playsinline preload="auto" tabindex="-1" disablepictureinpicture disableremoteplayback poster="./accueil-hd.webp"><source src="./EAH-Accueil-HD.mp4" type="video/mp4"><source src="./EAH-Accueil.mp4" type="video/mp4"><source src="./EAH-Accueil.webm" type="video/webm"></video>
 </div>
-<button id="hero-play" class="film-toggle" aria-label="Pause du film" type="button">Ⅱ</button><div class="eah-copy">
+<div class="eah-copy">
 <h1 id="titre-eah">Le digital.<br>Plus simple.<br><em>Plus efficace.</em></h1>
 <div class="eah-cta">
 <a href="#digital">Découvrir nos solutions <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 10h17m-7-7 7 7-7 7"/></svg></a>
@@ -1514,40 +1716,24 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div>
 
 <script>
-(()=>{
- const movie=document.getElementById('film-eah');
- const motion=matchMedia('(prefers-reduced-motion: reduce)');
- let visible=true, stopped=motion.matches;
- movie.muted=true;
- const sync=()=>{
-   if(!visible||document.hidden||stopped){movie.pause();return}
-   movie.play().catch(()=>{});
- };
- if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(movie);
- document.addEventListener('visibilitychange',sync);
- window.addEventListener('pageshow',sync);
- const play=document.querySelector('#hero-play');
- function label(){play.textContent=movie.paused?'▶':'Ⅱ';play.setAttribute('aria-label',movie.paused?'Lire le film':'Pause du film')}
- movie.onplay=movie.onpause=label;label();
- play.onclick=()=>{stopped=!movie.paused;sync()};
- motion.addEventListener?.('change',()=>{stopped=motion.matches;sync()});
- sync();
-})();
+// Lecture gérée par le lecteur natif.
 </script>
 </section>
 
 <div style="background:#102e25;color:#f7e9d8"><div class="wrap hero-bottom"><a href="#nfc"><span>Cartes connectées NFC</span><span class="arrow">›</span></a><a href="#web"><span>Création de sites internet</span><span class="arrow">›</span></a><a href="#consulting"><span>Consulting digital</span><span class="arrow">›</span></a></div></div>
 <section class="section digital" id="digital"><div class="wrap">
 <div class="section-head"><div><span class="eyebrow">Nos solutions</span><h2>Trois offres.<br><em>Une seule ambition.</em></h2></div><p>Donner à votre entreprise les outils, l’image et la visibilité qu’elle mérite. Choisissez la solution adaptée à vos besoins.</p></div>
-<div class="services elite-offers"><article class="service nfc-offer"><div class="service-tag">EAH Starter <span class="service-icon">◫</span></div><div class="offer-visual cinema"><video class="film-loop" muted playsinline loop preload="none" poster="./logo-EAH.jpg" data-film="./cartes.webm" aria-hidden="true"></video><button class="film-toggle" type="button" aria-label="Pause">Ⅱ</button></div><h3>Cartes connectées</h3><p>Une carte physique personnalisée qui ouvre tout votre univers digital en un geste.</p><div class="price">Dès 40 €</div><a href="#nfc">Configurer ma carte <span class="arrow">›</span></a></article>
-<article class="service web-offer"><div class="service-tag">Création web <span class="service-icon">▦</span></div><div class="offer-visual cinema"><video class="film-loop" muted playsinline loop preload="none" poster="./site.jpg" data-film="./sites.webm" aria-hidden="true"></video><button class="film-toggle" type="button" aria-label="Pause">Ⅱ</button></div><h3>Sites & plateformes</h3><p>Une présence en ligne à votre image : vitrine, e-commerce, carte digitale ou plateforme.</p><div class="price">Sur devis</div><a href="#web">Découvrir nos sites <span class="arrow">›</span></a></article>
-<article class="service consulting-offer"><div class="service-tag">Votre partenaire <span class="service-icon">›</span></div><div class="offer-visual cinema"><video class="film-loop" muted playsinline loop preload="none" poster="./shooting.jpg" data-film="./conseil.webm" aria-hidden="true"></video><button class="film-toggle" type="button" aria-label="Pause">Ⅱ</button></div><h3>Consulting digital</h3><p>Un accompagnement de 1 à 2 mois pour faire avancer votre entreprise.</p><div class="price">Dès 1 000 €/mois</div><a href="#consulting">Découvrir les formules <span class="arrow">›</span></a></article></div>
+<div class="services elite-offers">
+<article class="service nfc-offer"><div class="service-tag">EAH Starter <span class="service-icon">◫</span></div><div class="offer-visual cinema"><video class="film-loop" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="./cartes.webm" type="video/webm"><source src="./cartes.mp4" type="video/mp4"></video></div><h3>Cartes connectées</h3><p>Une carte physique personnalisée qui ouvre tout votre univers digital en un geste.</p><div class="price">Dès 40 €</div><a href="#nfc">Configurer ma carte <span class="arrow">›</span></a></article>
+<article class="service web-offer"><div class="service-tag">Création web <span class="service-icon">▦</span></div><div class="offer-visual cinema"><video class="film-loop" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="./sites.webm" type="video/webm"><source src="./sites.mp4" type="video/mp4"></video></div><h3>Sites & plateformes</h3><p>Une présence en ligne à votre image : vitrine, e-commerce, carte digitale ou plateforme.</p><div class="price">Sur devis</div><a href="#web">Découvrir nos sites <span class="arrow">›</span></a></article>
+<article class="service consulting-offer"><div class="service-tag">Votre partenaire <span class="service-icon">›</span></div><div class="offer-visual cinema"><video class="film-loop" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="./conseil.webm" type="video/webm"><source src="./conseil.mp4" type="video/mp4"></video></div><h3>Consulting digital</h3><p>Un accompagnement de 1 à 2 mois pour faire avancer votre entreprise.</p><div class="price">Dès 1 000 €/mois</div><a href="#consulting">Découvrir les formules <span class="arrow">›</span></a></article></div>
 <div class="audit"><div><h3>Le premier pas est offert.</h3><p>Rendez-vous, audit marketing initial et première maquette de site sur mesure, sans engagement.</p></div><a class="btn" href="#contact" data-offer="Rendez-vous offert / audit">Réserver mon échange <span class="arrow">›</span></a></div>
 </div></section>
 
 <section class="section nfc" id="nfc"><div class="wrap">
 <div class="section-head"><div><span class="eyebrow">Cartes NFC personnalisées · EAH Starter & Gold</span><h2>Votre identité.<br><em>Au premier contact.</em></h2></div><p>Une carte de visite sans contact qui ouvre votre univers digital. Approchez-la d’un smartphone compatible NFC pour accéder à vos liens, sans application supplémentaire.</p></div>
-<div class="nfc-benefits"><article class="nfc-benefit"><span class="benefit-icon" aria-hidden="true">↗</span><div><h3>Carte de visite sans contact</h3><p>Partagez vos coordonnées et votre profil digital en approchant la carte d’un smartphone NFC.</p></div></article>
+<div class="nfc-benefits">
+<article class="nfc-benefit"><span class="benefit-icon" aria-hidden="true">↗</span><div><h3>Carte de visite sans contact</h3><p>Partagez vos coordonnées et votre profil digital en approchant la carte d’un smartphone NFC.</p></div></article>
 <article class="nfc-benefit"><span class="benefit-icon" aria-hidden="true">★</span><div><h3>Boostez vos avis Google</h3><p>Dirigez vos clients vers votre fiche Google pour faciliter le dépôt d’un avis authentique.</p></div></article>
 <article class="nfc-benefit"><span class="benefit-icon" aria-hidden="true">◎</span><div><h3>Développez vos réseaux sociaux</h3><p>Centralisez Instagram, Facebook, TikTok et vos autres liens pour faciliter les abonnements.</p></div></article>
 <article class="nfc-benefit"><span class="benefit-icon" aria-hidden="true">◉</span><div><h3>Améliorez votre visibilité</h3><p>Mettez en avant votre site, vos services, votre catalogue ou votre menu en un seul geste.</p></div></article>
@@ -1555,7 +1741,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <article class="nfc-benefit"><span class="benefit-icon" aria-hidden="true">▣</span><div><h3>Lancez votre e-commerce</h3><p>Reliez vos cartes à une boutique en ligne, une vente privée ou une plateforme personnalisée.</p></div></article></div>
 <div class="nfc-grid">
 <aside class="nfc-preview-col">
-<div class="nfc-scene" role="img" aria-label="Exemple de carte NFC personnalisée et de profil digital sur smartphone"><div class="nfc-card" id="live-nfc-card"><div><span class="ea-logo card-logo" aria-hidden="true"><span class="media-fallback">EAH</span><img id="live-card-logo" src="./logo-EAH.jpg" alt="" onerror="this.hidden=true"></span><small>NFC )))</small></div><div class="card-person"><div class="card-person-copy"><small>CARTE PROFESSIONNELLE</small><strong id="live-card-name">Emeric Goin</strong><span>Votre identité connectée</span></div><span class="ea-portrait card-portrait"><span class="media-fallback" aria-hidden="true">EG</span><img src="./profil.jpg" alt="Photo du profil de démonstration" onerror="this.hidden=true"></span></div><div><small>EAH CONFORMITÉ</small><small>›</small></div></div><div class="phone"><div class="phone-display"><span class="ea-portrait avatar phone-avatar"><span class="media-fallback" aria-hidden="true">EG</span><img src="./profil.jpg" alt="Photo du profil de démonstration" onerror="this.hidden=true"></span><b id="live-phone-name">Emeric Goin</b><small>Votre profil digital</small><div>Mon site ›</div><div>Mes réseaux ›</div><div>Mon contact ›</div><div>Donner un avis ›</div></div></div><div class="scene-caption"><span>Carte NFC personnalisée</span><span>Aperçu en direct</span></div></div>
+<div class="nfc-scene" role="group" aria-label="Exemple de carte NFC personnalisée et de profil digital sur smartphone"><div class="nfc-card" id="live-nfc-card"><div><span class="ea-logo card-logo" aria-hidden="true"><span class="media-fallback">EAH</span><img id="live-card-logo" src="./logo-EAH.jpg" alt="" onerror="this.hidden=true"></span><small>NFC )))</small></div><div class="card-person"><div class="card-person-copy"><small>CARTE PROFESSIONNELLE</small><strong id="live-card-name">Emeric Goin</strong><span>Votre identité connectée</span></div><span class="ea-portrait card-portrait"><span class="media-fallback" aria-hidden="true">EG</span><img src="./profil.jpg" alt="Photo du profil de démonstration" onerror="this.hidden=true"></span></div><div><small>EAH CONFORMITÉ</small><small>›</small></div></div><div class="phone"><div class="phone-display"><span class="ea-portrait avatar phone-avatar"><span class="media-fallback" aria-hidden="true">EG</span><img src="./profil.jpg" alt="Photo du profil de démonstration" onerror="this.hidden=true"></span><b id="live-phone-name">Emeric Goin</b><small>Votre profil digital</small><a href="#accueil" class="demo-link">Mon site ›</a>
+<button type="button" class="demo-link" data-panel="reseaux">Mes réseaux ›</button>
+<button type="button" class="demo-link" data-panel="coordonnees">Mon contact ›</button>
+<button type="button" class="demo-link" data-panel="avis">Donner un avis ›</button></div></div><div class="scene-caption"><span>Carte NFC personnalisée</span><span>Aperçu en direct</span></div></div>
 
 <p class="nfc-preview-note">Aperçu illustratif : testez la couleur principale et le texte de la carte. Votre logo et vos inspirations pourront être ajoutés à votre e-mail. La maquette finale sera validée ensemble.</p>
 <div class="nfc-how"><h3>Comment ça marche ?</h3><ol>
@@ -1665,9 +1854,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div>
 </div></section>
 <section class="section consult" id="consulting"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Consulting digital</span><h2>Un partenaire.<br><em>Des résultats concrets.</em></h2></div><p>Un accompagnement de 1 à 2 mois, des points d’avancement réguliers et des outils clés en main autonomes livrés, sans engagement obligatoire après la mission.</p></div>
-<div class="road"><span>Audit</span><span>Stratégie</span><span>Création</span><span>Livraison</span></div><div class="services"><article class="plan"><span class="eyebrow">EAH Lancement</span><h3>Structurer votre digital</h3><div class="price">1 000 € <small>/ mois</small></div><p>Mission d’un mois minimum.</p><ul><li>Audit et analyse des besoins</li><li>Plan d’action personnalisé</li><li>Solutions digitales, NFC / QR selon projet</li><li>Recommandations marketing</li><li>Suivi hebdomadaire, livraison et bilan</li></ul><a href="#contact" class="btn outline" data-offer="Consulting Lancement — 1 000 €/mois">Discuter de l’offre ›</a></article><article class="plan feature"><span class="eyebrow">EAH Développement</span><h3>Accélérer votre visibilité</h3><div class="price">1 500 € <small>/ mois</small></div><p>Mission de 1 à 2 mois.</p><ul><li>Audit digital et organisationnel</li><li>Stratégie, outils web et NFC selon périmètre</li><li>Audiovisuel, communication et référencement</li><li>Fidélisation, gestion et organisation</li><li>Suivi hebdomadaire et 1 journée en présentiel</li><li>Formation, livraison et bilan</li></ul><a href="#contact" class="btn light" data-offer="Consulting Développement — 1 500 €/mois">Discuter de l’offre ›</a></article><article class="plan"><span class="eyebrow">EAH Sur mesure</span><h3>Aller plus loin</h3><div class="price">Sur devis</div><p>Pour des besoins spécifiques.</p><ul><li>Périmètre et durée personnalisés</li><li>Digital, marketing, audiovisuel</li><li>Communication et référencement</li><li>Gestion et administration</li><li>Outils clés en main et accompagnement</li></ul><a href="#contact" class="btn outline" data-offer="Consulting — sur devis">Parlons de votre projet ›</a></article></div><p class="fine" style="margin-top:13px">Périmètre des missions, livrables, frais éventuels et fiscalité précisés au devis.</p>
-<div class="competence-head"><h3>Six compétences complémentaires</h3><p>Un seul interlocuteur pour construire une stratégie cohérente.</p></div><div class="expertise-grid"><article class="expert"><h3>Création digitale</h3><p>Sites vitrines, e-commerce, cartes digitales et plateformes.</p></article><article class="expert"><h3>Audiovisuel</h3><p>Shooting, création vidéo, photographie, montage et rendu professionnel.</p></article><article class="expert"><h3>Communication</h3><p>Contenus pour les réseaux sociaux, identité et supports visuels.</p></article><article class="expert"><h3>Référencement</h3><p>Optimisation de la visibilité locale et de votre présence en ligne.</p></article><article class="expert"><h3>NFC & QR codes</h3><p>Cartes sur mesure et parcours clients connectés à vos besoins.</p></article><article class="expert"><h3>Gestion et administration</h3><p>Outils de gestion, organisation, accompagnement et maintenance.</p></article></div><div class="promise"><h3>Outils et résultats assurés<br><em>ou remboursé*</em></h3><div><p>Des objectifs et livrables définis dès le devis, puis des outils livrés pour une exploitation autonome.</p><details><summary>Conditions de garantie*</summary><p>Uniquement les livrables et résultats mesurables expressément garantis au devis. Les modalités de correction ou remboursement sont définies contractuellement. Aucun chiffre d’affaires, volume de ventes ou classement Google n’est garanti sans engagement écrit spécifique.</p></details></div></div>
-<div class="method" id="methode"><article class="step"><span>01</span><h3>Découverte & audit</h3><p>Échanger sur votre activité et identifier vos priorités.</p></article><article class="step"><span>02</span><h3>Plan d’action</h3><p>Définir les objectifs et les livrables ensemble.</p></article><article class="step"><span>03</span><h3>Production & suivi</h3><p>Créer, améliorer et organiser des points hebdomadaires.</p></article><article class="step"><span>04</span><h3>Livraison & autonomie</h3><p>Transmettre les outils et réaliser le bilan de mission.</p></article></div>
+<div class="road"><span>Audit</span><span>Stratégie</span><span>Création</span><span>Livraison</span></div><div class="services">
+<article class="plan"><span class="eyebrow">EAH Lancement</span><h3>Structurer votre digital</h3><div class="price">1 000 € <small>/ mois</small></div><p>Mission d’un mois minimum.</p><ul><li>Audit et analyse des besoins</li><li>Plan d’action personnalisé</li><li>Solutions digitales, NFC / QR selon projet</li><li>Recommandations marketing</li><li>Suivi hebdomadaire, livraison et bilan</li></ul><a href="#contact" class="btn outline" data-offer="Consulting Lancement — 1 000 €/mois">Discuter de l’offre ›</a></article>
+<article class="plan feature"><span class="eyebrow">EAH Développement</span><h3>Accélérer votre visibilité</h3><div class="price">1 500 € <small>/ mois</small></div><p>Mission de 1 à 2 mois.</p><ul><li>Audit digital et organisationnel</li><li>Stratégie, outils web et NFC selon périmètre</li><li>Audiovisuel, communication et référencement</li><li>Fidélisation, gestion et organisation</li><li>Suivi hebdomadaire et 1 journée en présentiel</li><li>Formation, livraison et bilan</li></ul><a href="#contact" class="btn light" data-offer="Consulting Développement — 1 500 €/mois">Discuter de l’offre ›</a></article>
+<article class="plan"><span class="eyebrow">EAH Sur mesure</span><h3>Aller plus loin</h3><div class="price">Sur devis</div><p>Pour des besoins spécifiques.</p><ul><li>Périmètre et durée personnalisés</li><li>Digital, marketing, audiovisuel</li><li>Communication et référencement</li><li>Gestion et administration</li><li>Outils clés en main et accompagnement</li></ul><a href="#contact" class="btn outline" data-offer="Consulting — sur devis">Parlons de votre projet ›</a></article></div><p class="fine" style="margin-top:13px">Périmètre des missions, livrables, frais éventuels et fiscalité précisés au devis.</p>
+<div class="competence-head"><h3>Six compétences complémentaires</h3><p>Un seul interlocuteur pour construire une stratégie cohérente.</p></div><div class="expertise-grid">
+<article class="expert"><h3>Création digitale</h3><p>Sites vitrines, e-commerce, cartes digitales et plateformes.</p></article>
+<article class="expert"><h3>Audiovisuel</h3><p>Shooting, création vidéo, photographie, montage et rendu professionnel.</p></article>
+<article class="expert"><h3>Communication</h3><p>Contenus pour les réseaux sociaux, identité et supports visuels.</p></article>
+<article class="expert"><h3>Référencement</h3><p>Optimisation de la visibilité locale et de votre présence en ligne.</p></article>
+<article class="expert"><h3>NFC & QR codes</h3><p>Cartes sur mesure et parcours clients connectés à vos besoins.</p></article>
+<article class="expert"><h3>Gestion et administration</h3><p>Outils de gestion, organisation, accompagnement et maintenance.</p></article></div><div class="promise"><h3>Outils et résultats assurés<br><em>ou remboursé*</em></h3><div><p>Des objectifs et livrables définis dès le devis, puis des outils livrés pour une exploitation autonome.</p><details><summary>Conditions de garantie*</summary><p>Uniquement les livrables et résultats mesurables expressément garantis au devis. Les modalités de correction ou remboursement sont définies contractuellement. Aucun chiffre d’affaires, volume de ventes ou classement Google n’est garanti sans engagement écrit spécifique.</p></details></div></div>
+<div class="method" id="methode">
+<article class="step"><span>01</span><h3>Découverte & audit</h3><p>Échanger sur votre activité et identifier vos priorités.</p></article>
+<article class="step"><span>02</span><h3>Plan d’action</h3><p>Définir les objectifs et les livrables ensemble.</p></article>
+<article class="step"><span>03</span><h3>Production & suivi</h3><p>Créer, améliorer et organiser des points hebdomadaires.</p></article>
+<article class="step"><span>04</span><h3>Livraison & autonomie</h3><p>Transmettre les outils et réaliser le bilan de mission.</p></article></div>
 </div></section>
 <section class="section consultant" id="consultant" aria-labelledby="consultant-title">
   <div class="wrap">
@@ -1717,18 +1919,18 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 <section class="section portfolio" id="realisations"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Portfolio EAH</span><h2>Des univers différents.<br><em>Une exigence commune.</em></h2></div><p>Des solutions digitales conçues pour des secteurs variés. Découvrez les sites et démonstrateurs associés à nos réalisations.</p></div>
 <div class="projects">
-<a class="project" href="https://eahconform.github.io/Jardin-Emile/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#69815f"><img src="./restaurant.jpg" alt="Univers de la restauration" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers de la restauration</div></div><div class="project-meta"><div><h3>Jardin d’Émile</h3><p>Restauration · Carte digitale</p></div><span>›</span></div></a>
-<a class="project" href="https://eahconform.github.io/EAH-club/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#87735c"><img src="./e-commerce.jpg" alt="Univers du commerce en ligne" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers du commerce en ligne</div></div><div class="project-meta"><div><h3>EAH Club</h3><p>E-commerce · Démonstrateur</p></div><span>›</span></div></a>
-<a class="project" href="https://eahconform.github.io/EAH-SPORT/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#35505b"><img src="./sport.jpg" alt="Univers du coaching sportif" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers du coaching sportif</div></div><div class="project-meta"><div><h3>EAH Sport</h3><p>Plateforme de coaching</p></div><span>›</span></div></a>
-<a class="project" href="https://eahconform.github.io/egt-tahrati/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#586265"><img src="./artisan.jpg" alt="Univers de l’artisanat" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers de l’artisanat</div></div><div class="project-meta"><div><h3>EGT Tahrati</h3><p>Artisanat · Site vitrine</p></div><span>›</span></div></a>
-<a class="project" href="https://peter-ants.pages.dev/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#735841"><img src="./artiste.jpg" alt="Univers de l’art" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers de l’art</div></div><div class="project-meta"><div><h3>Peter Ants</h3><p>Art · Galerie digitale</p></div><span>›</span></div></a>
-<a class="project" href="https://eahconform.github.io/EAH-Climbing/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#395e43"><img src="./accueil-sport.jpg" alt="Univers des plateformes sportives" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers des plateformes sportives</div></div><div class="project-meta"><div><h3>EAH Climbing</h3><p>Sport · Plateforme personnalisée</p></div><span>›</span></div></a></div><p class="fine portfolio-note">Visuels d’ambiance illustratifs ; cliquez pour consulter les projets réels associés.</p>
+<a class="project" href="https://eahconform.github.io/Jardin-Emile/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#69815f"><img src="./restaurant.jpg" alt="Univers de la restauration" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers de la restauration</div></div><div class="project-meta"><div><h3>Restaurant</h3><p>Restauration · Carte digitale</p></div><span>›</span></div></a>
+<a class="project" href="https://eahconform.github.io/EAH-club/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#87735c"><img src="./e-commerce.jpg" alt="Univers du commerce en ligne" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers du commerce en ligne</div></div><div class="project-meta"><div><h3>E-commerce</h3><p>E-commerce · Démonstrateur</p></div><span>›</span></div></a>
+<a class="project" href="https://eahconform.github.io/EAH-SPORT/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#35505b"><img src="./sport.jpg" alt="Univers du coaching sportif" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers du coaching sportif</div></div><div class="project-meta"><div><h3>Sport</h3><p>Plateforme de coaching</p></div><span>›</span></div></a>
+<a class="project" href="https://eahconform.github.io/egt-tahrati/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#586265"><img src="./artisan.jpg" alt="Univers de l’artisanat" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers de l’artisanat</div></div><div class="project-meta"><div><h3>Artisan</h3><p>Artisanat · Site vitrine</p></div><span>›</span></div></a>
+<a class="project" href="https://peter-ants.pages.dev/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#735841"><img src="./artiste.jpg" alt="Univers de l’art" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers de l’art</div></div><div class="project-meta"><div><h3>Art/Vitrine</h3><p>Art · Galerie digitale</p></div><span>›</span></div></a>
+<a class="project" href="https://eahconform.github.io/EAH-Climbing/" target="_blank" rel="noopener noreferrer"><div class="project-art" style="--project:#395e43"><img src="./accueil-sport.jpg" alt="Univers des plateformes sportives" loading="lazy" decoding="async"><div class="project-art-fallback" hidden>Univers des plateformes sportives</div></div><div class="project-meta"><div><h3>Sport</h3><p>Sport · Plateforme personnalisée</p></div><span>›</span></div></a></div><p class="fine portfolio-note">Visuels d’ambiance illustratifs ; cliquez pour consulter les projets réels associés.</p>
 </div></section>
 <section class="section darksection av-premium" id="audiovisuel"><div class="wrap">
-<div class="av-intro"><div class="av-title"><span class="eyebrow">Audiovisuel</span><h2>Des images qui<br><em>font la différence.</em></h2><p>Valorisez votre établissement, vos produits et votre savoir-faire avec des images d’exception, pensées pour votre site et vos réseaux sociaux.</p></div><div class="av-studio eah-camera" id="eah-camera"><img src="./shooting.jpg" width="1536" height="1024" alt="Appareil photo et éclairages professionnels dans le studio EAH" loading="lazy"><div class="camera-flare" aria-hidden="true"></div><button class="camera-trigger" id="camera-trigger" type="button" aria-label="Simuler une prise de vue">Prendre une photo</button><span class="camera-caption">Shooting · Création vidéo · Montage</span></div></div>
+<div class="av-intro"><div class="av-title"><span class="eyebrow">Audiovisuel</span><h2>Des images qui<br><em>font la différence.</em></h2><p>Valorisez votre établissement, vos produits et votre savoir-faire avec des images d’exception, pensées pour votre site et vos réseaux sociaux.</p></div><div class="av-studio eah-camera" id="eah-camera"><img src="./shooting.jpg" width="1536" height="1024" alt="Appareil photo et éclairages professionnels dans le studio EAH" loading="lazy"><div class="camera-flare" aria-hidden="true"></div><span class="camera-caption">Shooting · Création vidéo · Montage</span></div></div>
 
 <div class="av-grid"><div class="showreel" id="showreel">
-<div class="reel-frame"><video controls playsinline preload="metadata" poster="./accueil.jpg" aria-label="Film de présentation EAH Conformité"><source src="./presentation.mp4" type="video/mp4"><source src="./presentation.webm" type="video/webm">Votre navigateur ne lit pas cette vidéo. <a href="./presentation.mp4">Télécharger le film</a>.</video><button type="button" class="reel-play" id="reel-play" hidden><i aria-hidden="true">▶</i><span>Voir le film de présentation</span></button></div>
+<div class="reel-frame"><video controls autoplay muted loop playsinline preload="auto" poster="./accueil.jpg" aria-label="Film de présentation EAH Conformité"><source src="./presentation.mp4" type="video/mp4"><source src="./presentation.webm" type="video/webm">Votre navigateur ne lit pas cette vidéo. <a href="./presentation.mp4">Télécharger le film</a>.</video></div>
 <div class="showreel-footer"><span>Découvrez l’univers EAH</span><a id="reel-link" href="./presentation.mp4" target="_blank" rel="noopener">Ouvrir la vidéo ›</a></div><p class="reel-state" id="reel-state" role="status"></p></div>
 <div class="av-services">
 <article class="av-item" id="shooting">
@@ -1750,6 +1952,27 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <form id="rdv" class="contact-form" action="mailto:goin.eah@gmail.com" method="post" enctype="text/plain"><label>Nom et prénom *<input name="nom" autocomplete="name" maxlength="100" required></label><label>Entreprise<input name="entreprise" autocomplete="organization" maxlength="100"></label><label>E-mail *<input type="email" name="email" autocomplete="email" maxlength="150" required></label><label>Téléphone<input type="tel" name="telephone" autocomplete="tel" maxlength="40"></label><label class="wide">Prestation souhaitée *<select id="offre" name="offre" required><option value="">Sélectionnez une offre</option><option>Rendez-vous offert / audit</option><option>Audiovisuel — shooting / vidéo</option><option>Carte NFC — 1 carte</option><option>Carte NFC — 5 cartes</option><option>Carte NFC — 10 cartes</option><option>Carte NFC — 50 cartes (sur devis)</option><option>Carte NFC — 100 cartes (sur devis)</option><option>Création de site — sur devis</option><option>Consulting Lancement — 1 000 €/mois</option><option>Consulting Développement — 1 500 €/mois</option><option>Consulting — sur devis</option><option>Autre / à définir</option></select></label><label>Date souhaitée<input type="date" name="date" id="date"></label><label>Créneau souhaité<select name="creneau"><option>À définir</option><option>Matin</option><option>Après-midi</option><option>Fin de journée</option></select></label><label class="wide">Votre projet *<textarea name="projet" maxlength="2000" placeholder="Votre activité, vos besoins, vos objectifs…" required></textarea></label><label class="wide consent"><input type="checkbox" required><span>J’accepte que mes informations soient utilisées pour répondre à ma demande. <a href="#confidentialite">Politique de confidentialité</a>.</span></label><button class="btn wide" type="submit" id="rdv-submit" disabled>Préparer mon e-mail de RDV <span class="arrow">›</span></button><p class="fine wide" id="status" role="status">Votre messagerie s’ouvrira avec un e-mail personnalisé. Envoyez-le pour transmettre votre demande. EAH Conformité vous répondra pour convenir d’un rendez-vous.</p><noscript><p class="fine wide">Activez JavaScript pour préparer votre demande de rendez-vous par e-mail.</p></noscript></form></div></section>
 <dialog id="eah-lightbox" aria-labelledby="eah-lightbox-title"><header><h3 id="eah-lightbox-title"></h3><button type="button" id="eah-lightbox-close" autofocus>Fermer ×</button></header><img id="eah-lightbox-img" alt=""></dialog>
 </main>
+<dialog class="demo-panel" id="reseaux" aria-labelledby="titre-partage">
+<h3 id="titre-partage">Partager EAH Conformité</h3>
+<a href="https://wa.me/?text=https%3A%2F%2Feah-conformit.pages.dev%2F" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Feah-conformit.pages.dev%2F" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Feah-conformit.pages.dev%2F" target="_blank" rel="noopener noreferrer">Facebook</a>
+<button type="button" data-close>Fermer</button></dialog>
+<dialog class="demo-panel" id="coordonnees" aria-labelledby="titre-fiche">
+<h3 id="titre-fiche">Emeric Goin · EAH Conformité</h3>
+<a href="tel:+33633959785">Appeler le 06 33 95 97 85</a>
+<a href="mailto:goin.eah@gmail.com">goin.eah@gmail.com</a>
+<a id="vcard-eah" download="Emeric-Goin.vcf">Enregistrer le contact</a>
+<button type="button" data-close>Fermer</button></dialog>
+<dialog class="demo-panel" id="avis" aria-labelledby="titre-avis">
+<h3 id="titre-avis">Votre avis sur EAH Conformité</h3>
+<p>Votre avis reste privé. Confirmez l’envoi dans votre messagerie.</p>
+<form id="avis-prive">
+<label>Votre note<select required name="note"><option value="">Choisir une note</option><option>5/5</option><option>4/5</option><option>3/5</option><option>2/5</option><option>1/5</option></select></label>
+<label>Votre message<textarea name="avis" rows="4" maxlength="700" required></textarea></label>
+<button type="submit">Préparer mon e-mail</button></form>
+<button type="button" data-close>Fermer</button></dialog>
+
 <footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="#accueil"><span class="ea-logo brand-logo" aria-hidden="true"><span class="media-fallback">EAH</span><img src="./logo-EAH.jpg" alt="" onerror="this.hidden=true"></span><span class="brand-text">EAH Conformité<small>Votre partenaire digital</small></span></a><p>Le digital. Plus simple. Plus efficace. · © <span id="year">2026</span> EAH Conformité</p><a href="#contact">Contact ›</a></div><div class="legal"><details id="mentions"><summary>Mentions légales</summary><p>EAH Conformité — Emeric GOIN, entrepreneur individuel. Contact : goin.eah@gmail.com · 06 33 95 97 85. Adresse professionnelle, SIREN/SIRET et identité de l’hébergeur effectif à compléter avant publication.</p></details><details id="confidentialite"><summary>Confidentialité</summary><p>Les formulaires de rendez-vous et de cartes NFC préparent localement un e-mail dans votre application de messagerie. Les informations renseignées ne sont pas transmises par le site à un service de formulaire. Elles sont communiquées à EAH Conformité lorsque vous envoyez vous-même le message, avec les pièces jointes que vous choisissez éventuellement d’y ajouter. Les données servent à répondre à votre demande et préparer une éventuelle prestation. Contact : goin.eah@gmail.com. Réclamation : <a href="https://www.cnil.fr/" target="_blank" rel="noopener noreferrer">CNIL</a>. Durée de conservation et informations sur les prestataires à compléter.</p></details><details><summary>Cookies et conditions</summary><p>Aucun traceur publicitaire n'est intégré au code. Les formulaires préparent un e-mail dans votre messagerie, sans service de formulaire externe. Vérifier les services d'hébergement et médias externes avant publication. Les prix, taxes, frais éventuels, périmètres et garanties sont confirmés au devis. Une demande de rendez-vous ne constitue pas une commande.</p></details></div></div></footer>
 <script>
 'use strict';
@@ -2035,33 +2258,6 @@ document.getElementById('rdv-submit').disabled=false;
 <script>
 (()=>{
  const $=s=>document.querySelector(s),reduce=matchMedia('(prefers-reduced-motion: reduce)');
- document.querySelectorAll('.film-loop').forEach(v=>{
-  const b=v.nextElementSibling;
-  let visible=false,paused=reduce.matches;
-  function label(){
-   b.textContent=v.paused?'▶':'Ⅱ';
-   b.setAttribute('aria-label',(v.paused?'Lire':'Mettre en pause')+' la vidéo '+(v.closest('article')?.querySelector('h3')?.textContent||'du studio'));
-  }
-  function sync(){
-   if(paused||!visible||document.hidden){v.pause();return}
-   if(!v.querySelector('source')){
-    for(const format of [v.dataset.film.split('.').pop(),v.dataset.film.endsWith('.webm')?'mp4':'webm']){
-     const source=document.createElement('source');
-     source.type='video/'+format;
-     source.src=v.dataset.film.replace(/\.[^.]+$/,'.'+format);
-     v.append(source);
-    }
-    v.load();
-   }
-   v.muted=true;v.play().catch(label);
-  }
-  v.onplay=v.onpause=label;label();
-  b.onclick=()=>{paused=!v.paused;sync()};
-  document.addEventListener('visibilitychange',sync);
-  reduce.addEventListener?.('change',()=>{paused=reduce.matches;sync()});
-  if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(v);
-  else{visible=true;sync()}
- });
  const road=$('.road');
  if('IntersectionObserver' in window&&!reduce.matches){
   const io=new IntersectionObserver(entries=>entries.forEach(e=>{
@@ -2131,26 +2327,40 @@ document.getElementById('rdv-submit').disabled=false;
  $('#webquote').addEventListener('click',()=>{if(!project)return;const s=state(),m=model();let prior=project.value;if(last&&prior.startsWith(last))prior=prior.slice(last.length);const summary=['MON SITE PERSONNALISÉ',m.label+' — '+(s.name.trim()||m.brand),'Titre : '+(s.title.trim()||m.title),'Thème : '+selectedText('builder-theme'),'Typographie : '+selectedText('builder-font'),'Couleur : '+s.accent.toUpperCase(),'Mise en page : '+selectedText('builder-layout'),'Finitions : '+selectedText('builder-radius'),'Bouton : '+cta(),'Options : '+(m.modules.filter(([k])=>s.modules[k]).map(([,label])=>label).join(', ')||'Aucune'),...(s.logo||s.photo?['Visuels personnalisés : à joindre à l’e-mail.']:[])].join('\n')+'\n\n';if(project.maxLength<0||summary.length+prior.length<=project.maxLength){last=summary;project.value=summary+prior;}else{message('Votre demande est presque complète : copiez vos préférences dans le champ projet, qui ne peut contenir davantage de texte.');}if(offer)offer.value='Création de site — sur devis';});
  syncControls();setView('both');draw();
 })();
-/* Une capture lumineuse douce, unique à l'entrée dans la section, puis à la demande. */
 (()=>{
- const camera=document.getElementById('eah-camera'),trigger=document.getElementById('camera-trigger');if(!camera||!trigger)return;
- const reduce=matchMedia('(prefers-reduced-motion: reduce)');let last=-Infinity,timer;
- function capture(){const now=performance.now();if(now-last<2600)return;last=now;camera.classList.remove('is-captured');void camera.offsetWidth;camera.classList.add('is-captured');clearTimeout(timer);timer=setTimeout(()=>camera.classList.remove('is-captured'),800);}
- trigger.addEventListener('click',capture);if('IntersectionObserver' in window&&!reduce.matches){const io=new IntersectionObserver(([e])=>{if(e.isIntersecting){io.disconnect();capture();}},{threshold:.45});io.observe(camera);}
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const projects=[...document.querySelectorAll('#realisations .project')];
  if('IntersectionObserver' in window&&!reduce.matches){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const delay=(projects.indexOf(e.target)%3)*100;e.target.animate?.([{opacity:.2,transform:'translateY(25px) scale(.98)'},{opacity:1,transform:'translateY(0) scale(1)'}],{duration:680,delay,easing:'cubic-bezier(.2,.7,.25,1)',fill:'backwards'});}),{threshold:.12});projects.forEach(p=>io.observe(p));}
  projects.forEach(p=>{const img=p.querySelector('.project-art img');if(!img)return;const fallback=()=>{img.hidden=true;const el=p.querySelector('.project-art-fallback');if(el)el.hidden=false;};img.addEventListener('error',fallback);if(img.complete&&!img.naturalWidth)fallback();});
 })();
-/* Film principal : lecture native, MP4 en priorité, alternative WebM, message explicite en cas de fichier absent. */
 (()=>{
- const reel=document.querySelector('#showreel video'),play=document.getElementById('reel-play'),status=document.getElementById('reel-state'),link=document.getElementById('reel-link');if(!reel||!play||!status||!link)return;
- const sources=[...reel.querySelectorAll('source')];let failures=0;play.hidden=false;
- function unavailable(){play.hidden=true;status.textContent='Vidéo indisponible pour le moment. Le film sera accessible dès que le fichier presentation.mp4 (ou presentation.webm) sera publié.';link.setAttribute('aria-disabled','true');link.removeAttribute('href');}
- sources.forEach(src=>src.addEventListener('error',()=>{failures++;if(failures>=sources.length)unavailable();}));reel.addEventListener('error',unavailable);
- reel.addEventListener('loadedmetadata',()=>{status.textContent='';link.href=reel.currentSrc;link.removeAttribute('aria-disabled');});
- reel.addEventListener('playing',()=>{play.hidden=true;status.textContent='';});
- reel.addEventListener('ended',()=>{play.hidden=false;play.querySelector('span').textContent='Revoir le film';});
- play.addEventListener('click',()=>{play.hidden=true;status.textContent='Chargement du film…';reel.play().catch(e=>{if(e.name==='NotSupportedError'||failures>=sources.length)unavailable();else{status.textContent='Appuyez sur lecture dans le lecteur vidéo.';play.hidden=true;}});});
+ const all=s=>document.querySelectorAll(s);
+ all('[data-panel]').forEach(btn=>btn.onclick=()=>document.getElementById(btn.dataset.panel).showModal());
+ all('.demo-panel [data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+ const card=['BEGIN:VCARD','VERSION:3.0','N:Goin;Emeric;;;','FN:Emeric Goin','ORG:EAH Conformité','TEL;TYPE=CELL:+33633959785','EMAIL:goin.eah@gmail.com','URL:https://eah-conformit.pages.dev/','END:VCARD',''].join('\r\n');
+ document.getElementById('vcard-eah').href='data:text/vcard;charset=utf-8,'+encodeURIComponent(card);
+ document.getElementById('avis-prive').onsubmit=e=>{
+  e.preventDefault();
+  const data=new FormData(e.target);
+  location.href='mailto:goin.eah@gmail.com?subject='+encodeURIComponent('Avis EAH Conformité '+data.get('note'))+'&body='+encodeURIComponent(data.get('avis'));
+ };
+ const reel=document.querySelector('#showreel video');
+ const update=()=>{if(reel.currentSrc)document.getElementById('reel-link').href=reel.currentSrc};
+ reel.addEventListener('loadedmetadata',update);update();
+ const waiting=new Set();
+ function start(v){
+   if(!v.paused||v.error)return;
+   v.muted=true;
+   v.play().then(()=>waiting.delete(v)).catch(()=>waiting.add(v));
+ }
+ all('video[autoplay]').forEach(v=>{
+   v.addEventListener('playing',()=>waiting.delete(v));
+   start(v);
+ });
+ for(const event of ['pointerdown','keydown','touchend'])document.addEventListener(event,()=>waiting.forEach(start),{passive:true});
+ function resume(){if(!document.hidden)all('#film-eah,.film-loop').forEach(start)}
+ document.addEventListener('visibilitychange',resume);
+ window.addEventListener('pageshow',resume);
 })();
 </script>
 </body>
